@@ -1,0 +1,119 @@
+/**
+ * frontend/js/main.js — M5
+ */
+
+const CITY_DISTRICT = {
+  "Beverly Hills":"West District","Santa Monica":"West District",
+  "West Hollywood":"West District","Culver City":"West District",
+  "Burbank":"North District","Pasadena":"North District","Glendale":"North District",
+  "Long Beach":"South District","Torrance":"South District","Inglewood":"South District",
+  "Hawthorne":"South District","Compton":"South District","Lynwood":"South District",
+  "El Monte":"East District","Alhambra":"East District","Norwalk":"East District",
+  "Downey":"East District","Bell Gardens":"East District","Paramount":"East District",
+};
+
+let lastProjectCost  = null;
+let lastEstimateData   = null;
+let lastEstimateInputs = null;
+
+function updateDistrict() {
+  const city = document.getElementById('i-city').value;
+  const dist = CITY_DISTRICT[city] || '';
+  document.getElementById('district-display').textContent = dist;
+}
+
+function readInputs() {
+  return {
+    project_type:    document.getElementById('i-type').value,
+    city:            document.getElementById('i-city').value,
+    pipe_length:     document.getElementById('i-len').value,
+    pipe_diameter:   document.getElementById('i-diam').value,
+    num_digs:        document.getElementById('i-digs').value,
+    contingency_pct: document.getElementById('i-cont').value,
+  };
+}
+
+async function handleRun() {
+  const btn = document.getElementById('run-btn');
+  btn.disabled = true;
+  btn.textContent = '◌  Running…';
+  setApiStatus('loading');
+  showLoading();
+  try {
+    const inputs = readInputs();
+    const data   = await runEstimate(inputs);
+    lastProjectCost    = data.costs.project_cost;
+    lastEstimateData   = data;
+    lastEstimateInputs = inputs;
+    renderEstimate(data, inputs);
+    setApiStatus('ok');
+    attachContListener();
+  } catch (err) {
+    hideLoading();
+    document.getElementById('est-empty').style.display = 'block';
+    showApiError(err.message);
+    setApiStatus('error');
+    console.error('[estimate]', err);
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = '▶ &nbsp;RUN ESTIMATE';
+  }
+}
+
+function attachContListener() {
+  const sl = document.getElementById('i-cont');
+  sl._liveHandler = async () => {
+    updateContSliderFill();
+    updateContPreview(lastProjectCost);
+    const result = document.getElementById('est-result');
+    if (!result || result.style.display === 'none') return;
+    try {
+      const inputs = readInputs();
+      const data   = await runEstimate(inputs);
+      lastProjectCost    = data.costs.project_cost;
+      lastEstimateData   = data;
+      lastEstimateInputs = inputs;
+      renderEstimate(data, inputs);
+      attachContListener();
+    } catch (_) {}
+  };
+  sl.removeEventListener('input', sl._liveHandler);
+  sl.addEventListener('input', sl._liveHandler);
+}
+
+async function init() {
+  // Length slider
+  document.getElementById('i-len').addEventListener('input', () => {
+    const ft = parseFloat(document.getElementById('i-len').value);
+    document.getElementById('lbl-len').textContent =
+      Number(ft).toLocaleString() + ' ft · ' + (ft/5280).toFixed(2) + ' mi';
+  });
+  // Digs slider
+  document.getElementById('i-digs').addEventListener('input', () =>
+    updateSliderLabel('i-digs', 'lbl-digs'));
+  // Contingency slider
+  document.getElementById('i-cont').addEventListener('input', () => {
+    document.getElementById('lbl-cont').textContent =
+      document.getElementById('i-cont').value + '%';
+    updateContSliderFill();
+    updateContPreview(lastProjectCost);
+  });
+
+  document.getElementById('run-btn').addEventListener('click', handleRun);
+  updateDistrict();
+  updateContSliderFill();
+  updateContPreview(null);
+
+  const initFt = parseFloat(document.getElementById('i-len').value);
+  document.getElementById('lbl-len').textContent =
+    Number(initFt).toLocaleString() + ' ft · ' + (initFt/5280).toFixed(2) + ' mi';
+
+  try {
+    const h = await checkHealth();
+    setApiStatus(h.model_loaded ? 'ok' : 'error');
+  } catch (_) { setApiStatus('error'); }
+
+  await loadDataset();
+}
+
+document.addEventListener('DOMContentLoaded', init);

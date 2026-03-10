@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# Model artefacts — deploy separately, never commit large binaries
+api/shared/model/pipeline.joblib
+api/shared/model/model_metadata.json
+
+# Local dev
+.env
+local.settings.json
