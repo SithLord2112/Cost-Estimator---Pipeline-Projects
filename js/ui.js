@@ -121,7 +121,11 @@ function renderEstimate(data, inp) {
     <div class="mcard m1">
       <div class="mcard-lbl">Project Cost — Regression Model</div>
       <div class="mcard-amt">${fmtS(costs.project_cost)}</div>
-      <div class="mcard-sub">±$44K (MAE) · MAPE 19.0%<br>${inp.pipe_diameter}" × ${Number(inp.pipe_length).toLocaleString()} ft · ${inp.project_type}<br><span style="color:var(--teal);font-size:10px">Expressed in 2025 dollars</span></div>
+      <div class="mcard-sub">±$44K (MAE) · MAPE 19.0%<br>${inp.pipe_diameter}" × ${Number(inp.pipe_length).toLocaleString()} ft · ${inp.project_type}<br>
+      ${data.escalation.years_from_base > 0
+        ? `<span style="color:var(--amber);font-size:10px">Base (2025 $): ${fmtS(costs.base_cost_2025)} → Escalated to ${data.escalation.construction_year} ${data.escalation.construction_quarter} ×${data.escalation.escalation_factor}</span>`
+        : `<span style="color:var(--teal);font-size:10px">Expressed in 2025 dollars · no escalation applied</span>`
+      }</div>
     </div>
     <div class="mcard m2">
       <div class="mcard-lbl">Contingency Reserve — User-Defined</div>
@@ -138,6 +142,20 @@ function renderEstimate(data, inp) {
     </div>
     <div class="total-amt">${fmtS(costs.total_budget)}</div>
   </div>
+
+  ${data.escalation.years_from_base > 0 ? `
+  <!-- ESCALATION CARD -->
+  <div class="esc-card">
+    <div class="esc-card-title">📈 Cost Escalation Applied</div>
+    <div class="esc-grid">
+      <div class="esc-item"><div class="esc-lbl">Base Estimate (2025 $)</div><div class="esc-val">${fmtS(costs.base_cost_2025)}</div></div>
+      <div class="esc-item"><div class="esc-lbl">Construction Start</div><div class="esc-val">${data.escalation.construction_year} ${data.escalation.construction_quarter}</div></div>
+      <div class="esc-item"><div class="esc-lbl">Years from Base</div><div class="esc-val">${data.escalation.years_from_base} yrs</div></div>
+      <div class="esc-item"><div class="esc-lbl">Inflation Rate</div><div class="esc-val">${data.escalation.inflation_rate_pct}% / year</div></div>
+      <div class="esc-item"><div class="esc-lbl">Escalation Factor</div><div class="esc-val highlight">×${data.escalation.escalation_factor}</div></div>
+      <div class="esc-item"><div class="esc-lbl">Escalated Project Cost</div><div class="esc-val green">${fmtS(costs.project_cost)}</div></div>
+    </div>
+  </div>` : ''}
 
   <!-- UNIT COST METRICS -->
   <div class="sec-metrics">
@@ -579,7 +597,7 @@ function getScopeSegmentTable(inp, district) {
 }
 
 function renderBOE(data, inp) {
-  const tic      = data.costs.project_cost;
+  const tic = data.costs.base_cost_2025;
   const cont     = data.costs.contingency_amt;
   const total    = data.costs.total_budget;
   const contPct  = parseFloat(inp.contingency_pct);
@@ -720,7 +738,7 @@ function renderBOE(data, inp) {
   <div class="boe-card">
     <div class="boe-card-hdr">
       <span class="boe-card-title">3 — Cost Summary</span>
-      <span class="boe-card-tag">2025 Dollars · ~69 Historical Projects · Median % Normalised to 100%</span>
+      <span class="boe-card-tag">${data.escalation.years_from_base > 0 ? `2025 Base Dollars · escalated to ${data.escalation.construction_year} ${data.escalation.construction_quarter} below` : '2025 Dollars'} · ~69 Historical Projects · Median % Normalised to 100%</span>
     </div>
     <table class="boe-cost-tbl">
       <thead>
@@ -743,14 +761,29 @@ function renderBOE(data, inp) {
           <td></td>
           <td class="boe-tfoot-cont">${fmtD(cont)}</td>
         </tr>
+        ${data.escalation.years_from_base > 0 ? `
+        <tr class="boe-tr-esc">
+          <td colspan="3" class="boe-tfoot-lbl">Base Estimate <span class="boe-tfoot-sub">— 2025 dollars · pre-escalation</span></td>
+          <td></td>
+          <td class="boe-tfoot-muted">${fmtD(data.costs.base_cost_2025)}</td>
+        </tr>
+        <tr class="boe-tr-esc">
+          <td colspan="3" class="boe-tfoot-lbl">Escalation to ${data.escalation.construction_year} ${data.escalation.construction_quarter} <span class="boe-tfoot-sub">— ×${data.escalation.escalation_factor} · 4%/yr · ${data.escalation.years_from_base} yrs</span></td>
+          <td></td>
+          <td class="boe-tfoot-esc">${fmtD(data.costs.project_cost - data.costs.base_cost_2025)}</td>
+        </tr>` : ''}
         <tr class="boe-tr-total boe-total-norepeat">
-          <td colspan="4">TOTAL PROJECT BUDGET</td>
+          <td colspan="4">TOTAL PROJECT BUDGET${data.escalation.years_from_base > 0 ? ` — ${data.escalation.construction_year} ${data.escalation.construction_quarter} $` : ''}</td>
           <td>${fmtD(total)}</td>
         </tr>
       </tbody>
     </table>
     <div class="boe-unit-note">
-      Unit cost: <strong>${unitFt}/ft</strong> &nbsp;·&nbsp; <strong>${unitMi}/mi</strong> &nbsp;·&nbsp; ${inp.city}, ${district} &nbsp;·&nbsp; All values in 2025 dollars
+      Unit cost: <strong>${unitFt}/ft</strong> &nbsp;·&nbsp; <strong>${unitMi}/mi</strong> &nbsp;·&nbsp; ${inp.city}, ${district} &nbsp;·&nbsp; 
+      ${data.escalation.years_from_base > 0
+        ? `Values escalated to <strong>${data.escalation.construction_year} ${data.escalation.construction_quarter}</strong> dollars (factor ×${data.escalation.escalation_factor} · 4% annual inflation)`
+        : `All values in 2025 dollars`
+      }
     </div>
   </div>
 

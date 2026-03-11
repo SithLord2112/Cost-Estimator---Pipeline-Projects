@@ -12,7 +12,7 @@ const CITY_DISTRICT = {
   "Downey":"East District","Bell Gardens":"East District","Paramount":"East District",
 };
 
-let lastProjectCost  = null;
+let lastProjectCost    = null;
 let lastEstimateData   = null;
 let lastEstimateInputs = null;
 
@@ -24,13 +24,33 @@ function updateDistrict() {
 
 function readInputs() {
   return {
-    project_type:    document.getElementById('i-type').value,
-    city:            document.getElementById('i-city').value,
-    pipe_length:     document.getElementById('i-len').value,
-    pipe_diameter:   document.getElementById('i-diam').value,
-    num_digs:        document.getElementById('i-digs').value,
-    contingency_pct: document.getElementById('i-cont').value,
+    project_type:         document.getElementById('i-type').value,
+    city:                 document.getElementById('i-city').value,
+    pipe_length:          document.getElementById('i-len').value,
+    pipe_diameter:        document.getElementById('i-diam').value,
+    num_digs:             document.getElementById('i-digs').value,
+    contingency_pct:      document.getElementById('i-cont').value,
+    construction_year:    parseInt(document.getElementById('i-year').value),
+    construction_quarter: parseInt(document.getElementById('i-quarter').value),
   };
+}
+
+function updateEscalationPreview(baseCost) {
+  const year    = parseInt(document.getElementById('i-year').value);
+  const quarter = parseInt(document.getElementById('i-quarter').value);
+  const label   = document.getElementById('esc-label');
+  const val     = document.getElementById('esc-preview-factor');
+
+  const yearsFromBase = (year - 2025) + (quarter - 1) * 0.25;
+  const factor        = Math.pow(1.04, yearsFromBase);
+
+  if (yearsFromBase === 0) {
+    label.textContent = '2025 Q1 — no adjustment';
+    val.textContent   = '×1.000';
+    return;
+  }
+  label.textContent = `Escalated to ${year} Q${quarter}`;
+  val.textContent   = `×${factor.toFixed(4)}`;
 }
 
 async function handleRun() {
@@ -48,6 +68,7 @@ async function handleRun() {
     renderEstimate(data, inputs);
     setApiStatus('ok');
     attachContListener();
+    updateEscalationPreview(lastProjectCost);
   } catch (err) {
     hideLoading();
     document.getElementById('est-empty').style.display = 'block';
@@ -75,6 +96,7 @@ function attachContListener() {
       lastEstimateInputs = inputs;
       renderEstimate(data, inputs);
       attachContListener();
+      updateEscalationPreview(lastProjectCost);
     } catch (_) {}
   };
   sl.removeEventListener('input', sl._liveHandler);
@@ -88,9 +110,11 @@ async function init() {
     document.getElementById('lbl-len').textContent =
       Number(ft).toLocaleString() + ' ft · ' + (ft/5280).toFixed(2) + ' mi';
   });
+
   // Digs slider
   document.getElementById('i-digs').addEventListener('input', () =>
     updateSliderLabel('i-digs', 'lbl-digs'));
+
   // Contingency slider
   document.getElementById('i-cont').addEventListener('input', () => {
     document.getElementById('lbl-cont').textContent =
@@ -99,10 +123,18 @@ async function init() {
     updateContPreview(lastProjectCost);
   });
 
+  // Escalation listeners
+  document.getElementById('i-year').addEventListener('change', () =>
+    updateEscalationPreview(lastProjectCost));
+  document.getElementById('i-quarter').addEventListener('change', () =>
+    updateEscalationPreview(lastProjectCost));
+
   document.getElementById('run-btn').addEventListener('click', handleRun);
+
   updateDistrict();
   updateContSliderFill();
   updateContPreview(null);
+  updateEscalationPreview(null);
 
   const initFt = parseFloat(document.getElementById('i-len').value);
   document.getElementById('lbl-len').textContent =

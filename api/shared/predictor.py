@@ -125,9 +125,10 @@ CITY_ORDER = [
 _pipeline = None
 
 def _download_model_if_needed():
+    print("[DEBUG] ENV KEYS:", list(os.environ.keys()))
     _TMP_DIR.mkdir(parents=True, exist_ok=True)
     conn_str = os.environ["AZURE_STORAGE_CONNECTION_STRING"]
-    container = os.environ("BLOB_CONTAINER_NAME", "model-artifacts")
+    container = os.environ.get("BLOB_CONTAINER_NAME", "model-artifacts")
     client = BlobServiceClient.from_connection_string(conn_str)
 
     for blob_name, local_path in [
@@ -169,6 +170,8 @@ def run_estimate(
     project_type: str,
     city: str,
     contingency_pct: float,
+    construction_year: int = 2025,
+    construction_quarter: int = 1,
 ) -> dict:
     pipeline = get_pipeline()
     district = CITY_DISTRICT[city]
@@ -188,9 +191,20 @@ def run_estimate(
     contingency_amt = project_cost * contingency_pct / 100
     total_budget    = project_cost + contingency_amt
 
+    # ── Escalation ────────────────────────────────────────────────────────────────
+    BASE_YEAR         = 2025
+    INFLATION_RATE    = 0.04
+    quarter_offset    = (construction_quarter - 1) * 0.25
+    years_from_base   = (construction_year - BASE_YEAR) + quarter_offset
+    escalation_factor = (1 + INFLATION_RATE) ** years_from_base
+
+    escalated_cost          = project_cost    * escalation_factor
+    escalated_contingency   = contingency_amt * escalation_factor
+    escalated_total         = total_budget    * escalation_factor
+
     miles         = pipe_length / 5280
-    cost_per_mile = project_cost / miles if miles > 0 else 0.0
-    cost_per_ft   = project_cost / pipe_length if pipe_length > 0 else 0.0
+    cost_per_mile = escalated_cost / miles if miles > 0 else 0.0
+    cost_per_ft   = escalated_cost / pipe_length if pipe_length > 0 else 0.0
 
     # Trace
     digs_x_diam_v = num_digs * pipe_diameter
@@ -212,14 +226,23 @@ def run_estimate(
 
     return {
         "costs": {
-            "project_cost":    round(project_cost, 2),
-            "contingency_amt": round(contingency_amt, 2),
-            "total_budget":    round(total_budget, 2),
+            "project_cost":    round(escalated_cost, 2),
+            "contingency_amt": round(escalated_contingency, 2),
+            "total_budget":    round(escalated_total, 2),
             "contingency_pct": contingency_pct,
+            "base_cost_2025":  round(project_cost, 2),
         },
         "secondary_metrics": {
             "cost_per_mile": round(cost_per_mile, 2),
             "cost_per_ft":   round(cost_per_ft, 4),
+        },
+        "escalation": {
+            "base_year":          BASE_YEAR,
+            "construction_year":  construction_year,
+            "construction_quarter": f"Q{construction_quarter}",
+            "years_from_base":    round(years_from_base, 2),
+            "escalation_factor":  round(escalation_factor, 4),
+            "inflation_rate_pct": INFLATION_RATE * 100,
         },
         "trace": {
             "intercept":          INTERCEPT,

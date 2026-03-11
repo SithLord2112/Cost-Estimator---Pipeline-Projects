@@ -89,7 +89,7 @@ function dtRender() {
       <td>${r['Pipe Diameter (inches)']}″</td>
       <td>${r['No. Of Digs']}</td>
       <td class="tc-cost">$${Math.round(r['Actuals']).toLocaleString()}</td>
-      <td class="tc-cont">$${Math.round(r['Contingency - MGMT Reserve'] || 0).toLocaleString()}</td>
+      
     </tr>`).join('');
 
   let pHtml = `<button class="pg-b" onclick="dtGo(${dtPage-1})" ${dtPage<=1?'disabled':''}>‹</button>`;

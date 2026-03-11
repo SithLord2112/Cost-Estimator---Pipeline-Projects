@@ -5,12 +5,14 @@ const API_BASE = '/api';
 
 async function runEstimate(inputs) {
   const body = {
-    pipe_diameter:   parseFloat(inputs.pipe_diameter),
-    pipe_length:     parseFloat(inputs.pipe_length),
-    num_digs:        parseInt(inputs.num_digs, 10),
-    project_type:    inputs.project_type,
-    city:            inputs.city,
-    contingency_pct: parseFloat(inputs.contingency_pct),
+    pipe_diameter:        parseFloat(inputs.pipe_diameter),
+    pipe_length:          parseFloat(inputs.pipe_length),
+    num_digs:             parseInt(inputs.num_digs, 10),
+    project_type:         inputs.project_type,
+    city:                 inputs.city,
+    contingency_pct:      parseFloat(inputs.contingency_pct),
+    construction_year:    parseInt(inputs.construction_year),
+    construction_quarter: parseInt(inputs.construction_quarter),
   };
   const res = await fetch(`${API_BASE}/predict`, {
     method: 'POST',

@@ -417,7 +417,7 @@ input[type=range]:focus { outline: none; }
 .dtbl tbody td { padding: 9px 14px; border-bottom: 1px solid var(--border); color: var(--text2); }
 .dtbl tbody tr:hover td { background: var(--blue-lt); color: var(--text); }
 .dtbl td.tc-type { color: var(--blue); font-weight: 600; }
-.dtbl td.tc-year { font-family: var(--mono); color: var(--muted); text-align: center; }
+.dtbl td.tc-year { font-family: var(--mono); color: var(--muted) }
 .dtbl td.tc-cost { color: var(--green); font-family: var(--mono); font-weight: 600; }
 .dtbl td.tc-cont { color: var(--amber); font-family: var(--mono); }
 .pager { display: flex; align-items: center; gap: 5px; margin-top: 14px; justify-content: flex-end; }
@@ -1060,3 +1060,32 @@ input[type=range]:focus { outline: none; }
   color: var(--muted); letter-spacing: .1em; text-transform: uppercase;
   padding: 10px 0 8px; border-top: 1px solid var(--border); margin-top: 2px;
 }
+
+/* ── Escalation Card ─────────────────────────────────────────── */
+.esc-card {
+  background: var(--surface2);
+  border: 1px solid var(--amber);
+  border-radius: 8px;
+  padding: 14px 18px;
+  margin-bottom: 14px;
+}
+.esc-card-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--amber);
+  letter-spacing: .06em;
+  margin-bottom: 10px;
+}
+.esc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px 16px;
+}
+.esc-lbl { font-size: 10px; color: var(--text2); margin-bottom: 2px; }
+.esc-val { font-size: 13px; font-weight: 600; color: var(--text); font-family: var(--mono); }
+.esc-val.muted    { color: var(--muted); text-decoration: line-through; }
+.esc-val.highlight { color: var(--amber); }
+.esc-val.green    { color: var(--green); }
+.boe-tfoot-muted  { color: var(--muted); font-family: var(--mono); text-align: right; text-decoration: line-through; }
+.boe-tfoot-esc    { color: var(--amber); font-family: var(--mono); text-align: right; }
+.boe-tr-esc td    { padding: 4px 10px; font-size: 11px; border-top: 1px solid var(--surface3); }

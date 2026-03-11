@@ -35,6 +35,8 @@ def main(req: func.HttpRequest) -> func.HttpResponse:
     project_type  = body.get("project_type")
     city          = body.get("city")
     contingency_pct = body.get("contingency_pct", 10.0)
+    construction_year    = body.get("construction_year", 2025)
+    construction_quarter = body.get("construction_quarter", 1)
 
     if pipe_diameter is None or not (0 < float(pipe_diameter) <= 48):
         errors.append("pipe_diameter must be > 0 and <= 48")
@@ -49,19 +51,26 @@ def main(req: func.HttpRequest) -> func.HttpResponse:
     if not (0 <= float(contingency_pct) <= 25):
         errors.append("contingency_pct must be 0–25")
 
+    if not (2025 <= int(construction_year) <= 2035):
+        errors.append("construction_year must be 2025–2035")
+    if not (1 <= int(construction_quarter) <= 4):
+        errors.append("construction_quarter must be 1–4")
+
     if errors:
         return _error(422, "; ".join(errors))
 
     # ── Predict ───────────────────────────────────────────────────────────────
     try:
         result = run_estimate(
-            pipe_diameter   = float(pipe_diameter),
-            pipe_length     = float(pipe_length),
-            num_digs        = int(num_digs),
-            num_valves      = int(num_valves),
-            project_type    = project_type,
-            city            = city,
-            contingency_pct = float(contingency_pct),
+            pipe_diameter        = float(pipe_diameter),
+            pipe_length          = float(pipe_length),
+            num_digs             = int(num_digs),
+            num_valves           = int(num_valves),
+            project_type         = project_type,
+            city                 = city,
+            contingency_pct      = float(contingency_pct),
+            construction_year    = int(construction_year),
+            construction_quarter = int(construction_quarter),
         )
     except RuntimeError as e:
         logging.error(f"Model not loaded: {e}")
