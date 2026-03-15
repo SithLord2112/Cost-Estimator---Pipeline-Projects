@@ -5,7 +5,7 @@ Azure Function — GET /api/health
 import json
 import logging
 
-import azure.functions as func
+import azure.functions as func 
 from shared.predictor import get_pipeline, get_metadata
 
 

@@ -1,6 +1,6 @@
 """
 api/predict/__init__.py
-Azure Function — POST /api/predict
+Azure Function — POST /api/predict 
 """
 import json
 import logging
