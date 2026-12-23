@@ -111,7 +111,7 @@ function renderEstimate(data, inp) {
   <!-- BANNER -->
   <div class="dual-banner">
     <div class="db-title">ESTIMATE GENERATED</div>
-    <p>Project cost estimated using <strong style="color:var(--green)">Regression model</strong> trained on 418 LA Basin pipeline projects.
+    <p>Project cost estimated using <strong style="color:var(--green)">Regression model</strong> built on a 2,493-record Texas dataset (synthetic placeholders plus TxDOT bid items); placeholder-grade until real Texas gas project actuals are added.
     A contingency buffer of <strong style="color:var(--amber)">${inp.contingency_pct}%</strong> is added on top.</p>
     <div class="infl-badge">📈 Inflation-Adjusted · 2025 Dollars · BLS PPI WPUIP2311001</div>
   </div>
@@ -121,7 +121,7 @@ function renderEstimate(data, inp) {
     <div class="mcard m1">
       <div class="mcard-lbl">Project Cost — Regression Model</div>
       <div class="mcard-amt">${fmtS(costs.project_cost)}</div>
-      <div class="mcard-sub">±$44K (MAE) · MAPE 19.0%<br>${inp.pipe_diameter}" × ${Number(inp.pipe_length).toLocaleString()} ft · ${inp.project_type}<br>
+      <div class="mcard-sub">±$31K (MAE) · MAPE 14.7%<br>${inp.pipe_diameter}" × ${Number(inp.pipe_length).toLocaleString()} ft · ${inp.project_type}<br>
       ${data.escalation.years_from_base > 0
         ? `<span style="color:var(--amber);font-size:10px">Base (2025 $): ${fmtS(costs.base_cost_2025)} → Escalated to ${data.escalation.construction_year} ${data.escalation.construction_quarter} ×${data.escalation.escalation_factor}</span>`
         : `<span style="color:var(--teal);font-size:10px">Expressed in 2025 dollars · no escalation applied</span>`
@@ -141,6 +141,10 @@ function renderEstimate(data, inp) {
       <div class="total-sub">AACE Class 5 · ${inp.city}, ${district} · ${fmtS(costs.project_cost)} + ${fmtS(costs.contingency_amt)}</div>
     </div>
     <div class="total-amt">${fmtS(costs.total_budget)}</div>
+  </div>
+
+  <div style="margin:10px 0 4px;text-align:right">
+    <button type="button" class="boe-pdf-btn" onclick="exportToExcel()">⬇ Export Excel</button>
   </div>
 
   ${data.escalation.years_from_base > 0 ? `
@@ -223,8 +227,8 @@ function renderEstimate(data, inp) {
 <span class="ck">Work type</span>         →  <span class="cv">[${trace.scaled_values.slice(3,8).join(', ')}]</span>  <span class="cc">(${inp.project_type})</span>
 
 <span class="cc"># City + District flags</span>
-<span class="ck">City</span>              →  <span class="cv">[${trace.scaled_values.slice(8,22).join(', ')}]</span>  <span class="cc">(${inp.city})</span>
-<span class="ck">District</span>          →  <span class="cv">[${trace.scaled_values.slice(22).join(', ')}]</span>  <span class="cc">(${district})</span></div>
+<span class="ck">City</span>              →  <span class="cv">[${trace.scaled_values.slice(8,29).join(', ')}]</span>  <span class="cc">(${inp.city})</span>
+<span class="ck">District</span>          →  <span class="cv">[${trace.scaled_values.slice(29).join(', ')}]</span>  <span class="cc">(${district})</span></div>
           </div>
         </div>
 
@@ -280,7 +284,7 @@ function renderEstimate(data, inp) {
           <th style="text-align:right">Impact</th>
         </tr></thead>
         <tbody>
-          <tr><td colspan="3" style="color:var(--muted);font-size:9px;padding:5px 10px">Baseline (average LA Basin project)</td><td class="num pos">+${ff(trace.intercept)}</td></tr>
+          <tr><td colspan="3" style="color:var(--muted);font-size:9px;padding:5px 10px">Baseline (average training-set project)</td><td class="num pos">+${ff(trace.intercept)}</td></tr>
           ${crows}
           <tr class="total-row-tr">
             <td colspan="3" style="font-size:9px">Combined log-score</td>
@@ -302,20 +306,16 @@ function renderEstimate(data, inp) {
 // ── Coefficient chart ──────────────────────────────────────────────────────────
 function buildCoefChart() {
   const data = [
-    { n: 'District: West',          v:  0.3862, grp: 'loc'  },
-    { n: 'District: North',         v:  0.1731, grp: 'loc'  },
-    { n: 'City: Beverly Hills',     v:  0.0326, grp: 'loc'  },
     { n: 'Work type: Pipe Replace', v:  0.0352, grp: 'type' },
     { n: 'Pipe Length (log)',        v:  0.0128, grp: 'num'  },
     { n: 'No. of Digs (log)',        v:  0.0244, grp: 'num'  },
     { n: 'Digs × Diameter',         v: -0.0263, grp: 'num'  },
     { n: 'Work type: Svc Replace',  v: -0.0348, grp: 'type' },
     { n: 'Work type: Svc Pressure', v: -0.0328, grp: 'type' },
-    { n: 'City: Culver City',       v: -0.1050, grp: 'loc'  },
-    { n: 'City: Compton',           v: -0.1968, grp: 'loc'  },
-    { n: 'City: Paramount',         v: -0.1992, grp: 'loc'  },
-    { n: 'City: Bell Gardens',      v: -0.2405, grp: 'loc'  },
-    { n: 'City: Lynwood',           v: -0.2460, grp: 'loc'  },
+    { n: 'City: Austin (prov.)',      v:  0.0385, grp: 'loc' },
+    { n: 'City: Dallas (prov.)',      v:  0.0291, grp: 'loc' },
+    { n: 'City: Houston (prov.)',     v:  0.0196, grp: 'loc' },
+    { n: 'City: San Antonio (prov.)', v: -0.0256, grp: 'loc' },
   ].sort((a, b) => b.v - a.v);
 
   const maxAbs = Math.max(...data.map(d => Math.abs(d.v)));
@@ -360,7 +360,7 @@ function getScopeNarrative(inp, district) {
   const city = inp.city;
   const digs = parseInt(inp.num_digs);
   const ds   = `<strong>${digs} dig location${digs !== 1 ? 's' : ''}</strong>`;
-  const loc  = `<strong>${city}</strong>, CA (${district})`;
+  const loc  = `<strong>${city}</strong>, TX (${district})`;
   const pipe = `<strong>${ft} ft (${mi} mi)</strong> of <strong>${dia}-inch</strong>`;
 
   const pt = inp.project_type;
@@ -435,12 +435,16 @@ function getScopeInclusions(inp, district) {
   const rowExclusion = X('After-Hours Work', 'Emergency, after-hours, or weekend premium labour not included');
   const rowROW       = X('ROW / Land',       'Right-of-way acquisition and permanent or temporary easement costs excluded');
 
+  // Texas regulatory context: RRC (16 TAC Ch. 8 / 49 CFR 192), Texas811 (Util. Code Ch. 251), TCEQ
+  const TX_PERMIT = `municipal ROW/excavation permits, Texas811 one-call notification (Tex. Util. Code Ch. 251), and Railroad Commission of Texas pipeline safety compliance (16 TAC Ch. 8)`;
+  const TX_ENV    = `TCEQ environmental and stormwater requirements where applicable (no CEQA review)`;
+
   if (pt === 'Pipe Replacement') {
     return [
       T('Pipe & Fittings',      'New pipe, fittings, couplings, and appurtenances per current material specifications'),
       T('Pipe Removal',         `Removal and disposal of existing pipe at all ${digs} dig location${digs !== 1 ? 's' : ''}`),
       T('Construction Labor',   `Field construction labor, equipment, and supervision for all ${digs} dig location${digs !== 1 ? 's' : ''}`),
-      T('Permits & Env.',       `Standard permitting and environmental review costs for ${city} jurisdiction`),
+      T('Permits & Env.',       `${city}: ${TX_PERMIT}; ${TX_ENV}; replacement scheduled under the operator's RRC risk-based program (16 TAC §8.209)`),
       T('Traffic Control',      `Standard traffic control and MOT for ${city} right-of-way conditions`),
       rowROW,
       rowExclusion,
@@ -451,7 +455,7 @@ function getScopeInclusions(inp, district) {
       T('Pipe & Fittings',      'New pipe, fittings, couplings, and appurtenances per current material specifications'),
       T('Trench & Backfill',    `Open-trench installation and backfill at all ${digs} dig location${digs !== 1 ? 's' : ''}`),
       T('Construction Labor',   `Field construction labor, equipment, and supervision for all ${digs} dig location${digs !== 1 ? 's' : ''}`),
-      T('Permits & Env.',       `Standard permitting and environmental review costs for ${city} jurisdiction`),
+      T('Permits & Env.',       `${city}: ${TX_PERMIT}; ${TX_ENV}`),
       T('Traffic Control',      `Standard traffic control and MOT for ${city} right-of-way conditions`),
       rowROW,
       rowExclusion,
@@ -462,7 +466,7 @@ function getScopeInclusions(inp, district) {
       T('Service Materials',    'New service pipe, risers, fittings, and connection hardware per current specifications'),
       T('Service Removal',      `Retirement and removal of existing service lines at all ${digs} location${digs !== 1 ? 's' : ''}`),
       T('Construction Labor',   `Field labor, equipment, and supervision for all ${digs} service location${digs !== 1 ? 's' : ''}`),
-      T('Permits & Env.',       `Standard permitting costs for ${city} jurisdiction`),
+      T('Permits & Env.',       `${city}: ${TX_PERMIT}`),
       T('Traffic Control',      `Standard traffic control for ${city} right-of-way conditions`),
       X('Main Line Work',       'Gas main replacement or modification not included in this estimate'),
       rowROW,
@@ -473,7 +477,7 @@ function getScopeInclusions(inp, district) {
     return [
       T('Service Materials',    'New service pipe, risers, fittings, meter sets, and connection hardware'),
       T('Construction Labor',   `Field labor, equipment, and supervision for all ${digs} new service installation${digs !== 1 ? 's' : ''}`),
-      T('Permits & Env.',       `Standard permitting and service installation approvals for ${city} jurisdiction`),
+      T('Permits & Env.',       `${city}: ${TX_PERMIT}`),
       T('Traffic Control',      `Standard traffic control for ${city} right-of-way conditions`),
       X('Main Line Work',       'Gas main work not included in this estimate'),
       X('Meter & Reg. Sets',    'Customer meter sets and regulator installations excluded unless specified'),
@@ -486,7 +490,7 @@ function getScopeInclusions(inp, district) {
       T('Purging & Isolation',  `Gas purging, isolation valve operations, and line blowing at all ${digs} location${digs !== 1 ? 's' : ''}`),
       T('Capping & Sealing',    'Permanent end caps, plugs, and sealing per abandonment specifications'),
       T('Construction Labor',   `Field labor and equipment for all ${digs} dig location${digs !== 1 ? 's' : ''}`),
-      T('Permits & Env.',       `Standard abandonment permitting for ${city} jurisdiction`),
+      T('Permits & Env.',       `${city}: ${TX_PERMIT}; deactivation per 49 CFR 192.727`),
       T('Traffic Control',      `Standard traffic control for ${city} right-of-way conditions`),
       X('Pipe Removal',         'Physical pipe extraction and disposal not included unless specified'),
       X('Site Restoration',     'Full site restoration and pavement replacement excluded'),
@@ -500,7 +504,7 @@ function getScopeInclusions(inp, district) {
       T('Monitoring & Docs',    'Continuous pressure monitoring, recording, and test documentation package'),
       T('Dewatering',           'Post-test dewatering, drying, and return to service operations'),
       T('Construction Labor',   `Field labor and supervision for all ${digs} test location${digs !== 1 ? 's' : ''}`),
-      T('Permits',              `Standard hydrostatic test permits for ${city} jurisdiction`),
+      T('Permits',              `${city}: municipal permits, Texas811 notification, and RRC-compliant hydrostatic test records (49 CFR 192 Subpart J)`),
       X('Main Line Repair',     'Any pipe repair or replacement resulting from test failures not included'),
       rowExclusion,
     ].join('');
@@ -509,7 +513,7 @@ function getScopeInclusions(inp, district) {
     return [
       T('Valve Assembly',       'New valve body, actuator, fittings, and connection hardware per current specifications'),
       T('Construction Labor',   `Field labor and supervision for all ${digs} valve installation${digs !== 1 ? 's' : ''}`),
-      T('Permits',              `Standard permitting for valve installation in ${city} jurisdiction`),
+      T('Permits',              `${city}: ${TX_PERMIT}`),
       T('Traffic Control',      `Standard traffic control for ${city} right-of-way conditions`),
       X('Main Line Work',       'Gas main modification or replacement not included'),
       rowROW,
@@ -521,7 +525,7 @@ function getScopeInclusions(inp, district) {
       T('Valve Assembly',       'Replacement valve body, actuator, fittings, and connection hardware per current specifications'),
       T('Valve Removal',        `Removal and disposal of existing valve assemblies at all ${digs} location${digs !== 1 ? 's' : ''}`),
       T('Construction Labor',   `Field labor and supervision for all ${digs} valve replacement${digs !== 1 ? 's' : ''}`),
-      T('Permits',              `Standard permitting for valve work in ${city} jurisdiction`),
+      T('Permits',              `${city}: ${TX_PERMIT}`),
       T('Traffic Control',      `Standard traffic control for ${city} right-of-way conditions`),
       X('Main Line Work',       'Gas main modification or replacement not included'),
       rowROW,
@@ -534,7 +538,7 @@ function getScopeInclusions(inp, district) {
       T('Pressurisation',       'Pressurisation to test pressure and hold period per applicable test procedure'),
       T('Monitoring & Docs',    'Pressure monitoring, pass/fail recording, and compliance documentation'),
       T('Construction Labor',   `Field labor and supervision for all ${digs} test location${digs !== 1 ? 's' : ''}`),
-      T('Permits',              `Standard pressure test notifications for ${city} jurisdiction`),
+      T('Permits',              `${city}: RRC-compliant pressure test records (49 CFR 192 Subpart J) and Texas811 notification where excavation is required`),
       X('Service Repair',       'Any service line repair or replacement resulting from test failure not included'),
       rowExclusion,
     ].join('');
@@ -543,7 +547,7 @@ function getScopeInclusions(inp, district) {
   return [
     T('Construction Labor',   `Field labor, equipment, and supervision for all ${digs} location${digs !== 1 ? 's' : ''}`),
     T('Materials',            'Required pipe, fittings, and appurtenances per project specifications'),
-    T('Permits & Env.',       `Standard permitting for ${city} jurisdiction`),
+    T('Permits & Env.',       `${city}: ${TX_PERMIT}`),
     T('Traffic Control',      `Standard traffic control for ${city} right-of-way conditions`),
     rowROW,
     rowExclusion,
@@ -588,7 +592,7 @@ function getScopeSegmentTable(inp, district) {
           <td class="boe-seg-right">${ft} ft</td>
           <td class="boe-seg-right">${mi} mi</td>
           <td class="boe-seg-center">${inp.num_digs}</td>
-          <td class="boe-seg-text">${inp.city}, CA</td>
+          <td class="boe-seg-text">${inp.city}, TX</td>
           <td class="boe-seg-text">${district}</td>
         </tr>
       </tbody>
@@ -679,7 +683,7 @@ function renderBOE(data, inp) {
     <div class="boe-id-grid">
       <div class="boe-id-cell boe-span2">
         <div class="boe-id-lbl">Work Description</div>
-        <div class="boe-id-val boe-id-blue">${inp.pipe_diameter}" ${inp.project_type} — ${inp.city}, CA</div>
+        <div class="boe-id-val boe-id-blue">${inp.pipe_diameter}" ${inp.project_type} — ${inp.city}, TX</div>
       </div>
       <div class="boe-id-cell">
         <div class="boe-id-lbl">Estimate Date</div>
@@ -798,14 +802,14 @@ function renderBOE(data, inp) {
         <div class="boe-method-item">
           <div class="boe-method-lbl">Estimating Method</div>
           <div class="boe-method-val">
-            Parametric regression model trained on completed pipeline projects. Project inputs are transformed into engineered features and selected via Lasso regularisation to produce a cost estimate on a log scale, converted back to dollars.
+            Parametric regression model fit on the Texas dataset. Project inputs are transformed into engineered features and fit with ridge regularisation to produce a cost estimate on a log scale, converted back to dollars.
             <div class="boe-mtag-row"><span class="boe-mtag">Parametric · AACE Class 5</span></div>
           </div>
         </div>
         <div class="boe-method-item">
           <div class="boe-method-lbl">Training Dataset</div>
           <div class="boe-method-val">
-            418 completed LA Basin gas distribution pipeline projects across 19 cities and 4 operational districts, spanning fiscal years 2023–2024.
+            2,493-record Texas dataset (440 synthetic placeholder projects and 2,053 TxDOT pipe bid items; 1 malformed row excluded). Weights were refit on it across 21 cities in 6 pipeline regions. The synthetic rows were generated from the earlier provisional model (circular), and the TxDOT rows are non-gas pipe items fitted separately, so estimates remain placeholder-grade until real Texas gas project actuals are added.
             <div class="boe-mtag-row"><span class="boe-mtag boe-mtag-g">Historical Project Data</span></div>
           </div>
         </div>
@@ -820,12 +824,12 @@ function renderBOE(data, inp) {
           <div class="boe-method-lbl">Model Accuracy</div>
           <div class="boe-method-val">
             <div class="boe-perf-row">
-              <span class="boe-perf-chip">R² = 0.888</span>
-              <span class="boe-perf-chip">MAE ±$44K</span>
-              <span class="boe-perf-chip">MAPE 19%</span>
-              <span class="boe-perf-chip">CV R² = 0.899 ± 0.015</span>
+              <span class="boe-perf-chip">R² = −0.14 (synthetic test)</span>
+              <span class="boe-perf-chip">MAE ±$31K</span>
+              <span class="boe-perf-chip">MAPE 14.7%</span>
+              <span class="boe-perf-chip">CV R² = 0.819 ± 0.028 (pooled, mostly TxDOT)</span>
             </div>
-            <div class="boe-perf-note">5-fold stratified cross-validation · log-scale regression with exp() inverse transform</div>
+            <div class="boe-perf-note">5-fold cross-validation · log-scale ridge regression with expm1() inverse transform · not a measure of gas-project accuracy</div>
           </div>
         </div>
         <div class="boe-method-item">

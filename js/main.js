@@ -3,23 +3,34 @@
  */
 
 const CITY_DISTRICT = {
-  "Beverly Hills":"West District","Santa Monica":"West District",
-  "West Hollywood":"West District","Culver City":"West District",
-  "Burbank":"North District","Pasadena":"North District","Glendale":"North District",
-  "Long Beach":"South District","Torrance":"South District","Inglewood":"South District",
-  "Hawthorne":"South District","Compton":"South District","Lynwood":"South District",
-  "El Monte":"East District","Alhambra":"East District","Norwalk":"East District",
-  "Downey":"East District","Bell Gardens":"East District","Paramount":"East District",
+  "Midland":"Permian Basin","Odessa":"Permian Basin",
+  "Amarillo":"Panhandle & South Plains","Lubbock":"Panhandle & South Plains",
+  "Arlington":"DFW Metroplex","Dallas":"DFW Metroplex","Fort Worth":"DFW Metroplex","Plano":"DFW Metroplex",
+  "Austin":"South & Central Texas","Corpus Christi":"South & Central Texas","Laredo":"South & Central Texas",
+  "McAllen":"South & Central Texas","San Antonio":"South & Central Texas","Victoria":"South & Central Texas",
+  "Baytown":"Gulf Coast","Beaumont":"Gulf Coast","Galveston":"Gulf Coast","Houston":"Gulf Coast","Sugar Land":"Gulf Coast",
+  "Longview":"East Texas","Tyler":"East Texas",
 };
 
 let lastProjectCost    = null;
 let lastEstimateData   = null;
 let lastEstimateInputs = null;
 
+function updateCities(preferred) {
+  const dist = document.getElementById('i-district').value;
+  const sel  = document.getElementById('i-city');
+  const cities = Object.keys(CITY_DISTRICT).filter(c => CITY_DISTRICT[c] === dist).sort();
+  sel.innerHTML = '';
+  cities.forEach(c => {
+    const o = document.createElement('option');
+    o.value = o.textContent = c;
+    sel.appendChild(o);
+  });
+  sel.value = cities.includes(preferred) ? preferred : cities[0];
+}
+
 function updateDistrict() {
-  const city = document.getElementById('i-city').value;
-  const dist = CITY_DISTRICT[city] || '';
-  document.getElementById('district-display').textContent = dist;
+  updateCities('Dallas');
 }
 
 function readInputs() {
@@ -60,6 +71,12 @@ async function handleRun() {
   setApiStatus('loading');
   showLoading();
   try {
+    if (document.body.dataset.mode === 'interstate') {
+      runInterstateEstimate();
+      setApiStatus('ok');
+      attachContListener();
+      return;
+    }
     const inputs = readInputs();
     const data   = await runEstimate(inputs);
     lastProjectCost    = data.costs.project_cost;
@@ -81,6 +98,14 @@ async function handleRun() {
   }
 }
 
+function runInterstateEstimate() {
+  const inp = readInterstateInputs();
+  const r = computeInterstate(inp);
+  lastProjectCost = r.cost * 1e6;
+  renderInterstate(inp, r);
+  updateContPreview(lastProjectCost);
+}
+
 function attachContListener() {
   const sl = document.getElementById('i-cont');
   sl._liveHandler = async () => {
@@ -88,6 +113,10 @@ function attachContListener() {
     updateContPreview(lastProjectCost);
     const result = document.getElementById('est-result');
     if (!result || result.style.display === 'none') return;
+    if (document.body.dataset.mode === 'interstate') {
+      try { runInterstateEstimate(); } catch (_) {}
+      return;
+    }
     try {
       const inputs = readInputs();
       const data   = await runEstimate(inputs);
@@ -130,6 +159,8 @@ async function init() {
     updateEscalationPreview(lastProjectCost));
 
   document.getElementById('run-btn').addEventListener('click', handleRun);
+  document.querySelectorAll('input[name="mode"]').forEach(r =>
+    r.addEventListener('change', () => { if (r.checked) setMode(r.value); }));
 
   updateDistrict();
   updateContSliderFill();

@@ -1,0 +1,3280 @@
+{
+  "id" : "de7b-7dna",
+  "name" : "Bid Tabulations",
+  "assetType" : "dataset",
+  "attribution" : "TxDOT",
+  "averageRating" : 0,
+  "createdAt" : 1739386590,
+  "description" : "Bid Tabulations dataset displays advertisement and bidding information for the State and Local Lettings from the official sources of The Electronic State Business Daily (ESBD), the Electronic Bidding System, and the project proposal. Bidders should bid the project using the information found therein, including any addenda. These sources take precedence over information from other sources, including TxDOT webpages, which are unofficial and intended for informational purposes only.\nBid Tabulations dataset includes data in previous 24 months.\n\nTHE INFORMATION IS ONLY THE TOTALS OF THE BIDS AS RECEIVED AND DOES NOT REPRESENT THAT A CONTRACT HAS BEEN OR WILL BE AWARDED.",
+  "diciBackend" : false,
+  "displayType" : "table",
+  "downloadCount" : 18716,
+  "hideFromCatalog" : false,
+  "hideFromDataJson" : false,
+  "locked" : false,
+  "newBackend" : true,
+  "numberOfComments" : 0,
+  "oid" : 41136075,
+  "provenance" : "official",
+  "publicationAppendEnabled" : false,
+  "publicationDate" : 1739387209,
+  "publicationGroup" : 19780779,
+  "publicationStage" : "published",
+  "rowsUpdatedAt" : 1797946743,
+  "rowsUpdatedBy" : "3rur-zpbm",
+  "tableId" : 19780779,
+  "totalTimesRated" : 0,
+  "viewCount" : 35244,
+  "viewLastModified" : 1797946573,
+  "viewType" : "tabular",
+  "approvals" : [ {
+    "reviewedAt" : 1740675403,
+    "reviewedAutomatically" : true,
+    "state" : "approved",
+    "submissionId" : 6772184,
+    "submissionObject" : "public_audience_request",
+    "submissionOutcome" : "change_audience",
+    "submittedAt" : 1740675403,
+    "targetAudience" : "public",
+    "workflowId" : 1858,
+    "submissionDetails" : {
+      "permissionType" : "READ"
+    },
+    "submissionOutcomeApplication" : {
+      "endedAt" : 1740675403,
+      "failureCount" : 0,
+      "startedAt" : 1740675403,
+      "status" : "success"
+    },
+    "submitter" : {
+      "id" : "5bth-ceie",
+      "displayName" : "Brian Chiu"
+    }
+  } ],
+  "clientContext" : {
+    "clientContextVariables" : [ ],
+    "inheritedVariables" : { }
+  },
+  "columns" : [ {
+    "id" : 605693131,
+    "name" : "A+B ENGINEER'S ESTIMATE AMOUNT",
+    "dataTypeName" : "number",
+    "description" : "Indicates A+B portion of the Engineer's Estimate Amount. The amount is the Road User Cost multiplied by the Max Days.",
+    "fieldName" : "a_b_engineer_s_estimate_amount",
+    "position" : 1,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775288,
+    "cachedContents" : {
+      "non_null" : "33300",
+      "largest" : "196315000.0",
+      "null" : "956245",
+      "top" : [ {
+        "item" : "196315000.0",
+        "count" : "3784"
+      }, {
+        "item" : "11414991.0",
+        "count" : "3186"
+      }, {
+        "item" : "58335000.0",
+        "count" : "3165"
+      }, {
+        "item" : "27120000.0",
+        "count" : "2549"
+      }, {
+        "item" : "146040000.0",
+        "count" : "2403"
+      }, {
+        "item" : "48873500.0",
+        "count" : "2398"
+      }, {
+        "item" : "10930000.0",
+        "count" : "1915"
+      }, {
+        "item" : "8810985.0",
+        "count" : "1794"
+      }, {
+        "item" : "22257430.0",
+        "count" : "1489"
+      }, {
+        "item" : "10023000.0",
+        "count" : "1487"
+      }, {
+        "item" : "28633950.0",
+        "count" : "1472"
+      }, {
+        "item" : "58800000.0",
+        "count" : "1421"
+      }, {
+        "item" : "1607848.0",
+        "count" : "859"
+      }, {
+        "item" : "1254925.0",
+        "count" : "725"
+      }, {
+        "item" : "30825000.0",
+        "count" : "611"
+      }, {
+        "item" : "190950.0",
+        "count" : "566"
+      }, {
+        "item" : "685080.0",
+        "count" : "542"
+      }, {
+        "item" : "909675.0",
+        "count" : "393"
+      }, {
+        "item" : "330880.0",
+        "count" : "388"
+      }, {
+        "item" : "327420.0",
+        "count" : "382"
+      } ],
+      "smallest" : "88750.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605693180,
+    "name" : "ALTERNATIVE BID CODE",
+    "dataTypeName" : "text",
+    "description" : "Alternative bid code that can be used to bid on the project.",
+    "fieldName" : "alternative_bid_code",
+    "position" : 2,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775337,
+    "cachedContents" : {
+      "non_null" : "2524",
+      "largest" : "8A",
+      "null" : "987021",
+      "top" : [ {
+        "item" : "1A",
+        "count" : "903"
+      }, {
+        "item" : "1",
+        "count" : "777"
+      }, {
+        "item" : "1B",
+        "count" : "200"
+      }, {
+        "item" : "2",
+        "count" : "129"
+      }, {
+        "item" : "2A",
+        "count" : "127"
+      }, {
+        "item" : "3",
+        "count" : "82"
+      }, {
+        "item" : "3A",
+        "count" : "82"
+      }, {
+        "item" : "4A",
+        "count" : "53"
+      }, {
+        "item" : "4",
+        "count" : "53"
+      }, {
+        "item" : "5",
+        "count" : "32"
+      }, {
+        "item" : "5A",
+        "count" : "32"
+      }, {
+        "item" : "6",
+        "count" : "16"
+      }, {
+        "item" : "6A",
+        "count" : "16"
+      }, {
+        "item" : "7",
+        "count" : "6"
+      }, {
+        "item" : "7A",
+        "count" : "6"
+      }, {
+        "item" : "8",
+        "count" : "5"
+      }, {
+        "item" : "8A",
+        "count" : "5"
+      } ],
+      "smallest" : "1",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693197,
+    "name" : "BID CODE",
+    "dataTypeName" : "text",
+    "description" : "Bid Code is comprised with the first 3-4 digits of Standard Codes to identify general groups of bid items used to build a roadway or construction project. It's followed by the last 4 digits of Item Codes that describe the bid item. However, projects will have no Bid Item Code if the Category of Work is set to Force Account.",
+    "fieldName" : "bid_code",
+    "position" : 3,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775350,
+    "cachedContents" : {
+      "non_null" : "984069",
+      "largest" : "9606-7019",
+      "null" : "5476",
+      "top" : [ {
+        "item" : "505-7001",
+        "count" : "10295"
+      }, {
+        "item" : "500-7001",
+        "count" : "10212"
+      }, {
+        "item" : "502-7001",
+        "count" : "9268"
+      }, {
+        "item" : "672-7004",
+        "count" : "5831"
+      }, {
+        "item" : "505-7003",
+        "count" : "5187"
+      }, {
+        "item" : "6185-6002",
+        "count" : "5111"
+      }, {
+        "item" : "500-6001",
+        "count" : "5076"
+      }, {
+        "item" : "502-6001",
+        "count" : "4828"
+      }, {
+        "item" : "506-7041",
+        "count" : "4015"
+      }, {
+        "item" : "503-7001",
+        "count" : "3992"
+      }, {
+        "item" : "506-7039",
+        "count" : "3973"
+      }, {
+        "item" : "168-7001",
+        "count" : "3856"
+      }, {
+        "item" : "506-7046",
+        "count" : "3839"
+      }, {
+        "item" : "662-7114",
+        "count" : "3480"
+      }, {
+        "item" : "672-7002",
+        "count" : "3457"
+      }, {
+        "item" : "503-7002",
+        "count" : "3429"
+      }, {
+        "item" : "544-7001",
+        "count" : "3428"
+      }, {
+        "item" : "644-7073",
+        "count" : "3066"
+      }, {
+        "item" : "666-7423",
+        "count" : "2989"
+      }, {
+        "item" : "100-7002",
+        "count" : "2987"
+      } ],
+      "smallest" : "1000-6001",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605692926,
+    "name" : "BID ITEM DESCRIPTION",
+    "dataTypeName" : "text",
+    "description" : "Full description for the Bid Item.",
+    "fieldName" : "bid_item_description",
+    "position" : 4,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775263,
+    "cachedContents" : {
+      "non_null" : "984069",
+      "largest" : "ZINC-COAT STL WIRE STRAND (5/16\")",
+      "null" : "5476",
+      "top" : [ {
+        "item" : "TMA (STATIONARY)",
+        "count" : "15406"
+      }, {
+        "item" : "MOBILIZATION",
+        "count" : "15288"
+      }, {
+        "item" : "BARRICADES, SIGNS AND TRAFFIC HANDLING",
+        "count" : "14485"
+      }, {
+        "item" : "PORTABLE CHANGEABLE MESSAGE SIGN",
+        "count" : "11312"
+      }, {
+        "item" : "TMA (MOBILE OPERATION)",
+        "count" : "9820"
+      }, {
+        "item" : "REFL PAV MRKR TY II-A-A",
+        "count" : "8068"
+      }, {
+        "item" : "TEMP SEDMT CONT FENCE (REMOVE)",
+        "count" : "6161"
+      }, {
+        "item" : "TEMP SEDMT CONT FENCE (INSTALL)",
+        "count" : "6104"
+      }, {
+        "item" : "VEGETATIVE WATERING",
+        "count" : "6026"
+      }, {
+        "item" : "BIODEG EROSN CONT LOGS (REMOVE)",
+        "count" : "5918"
+      }, {
+        "item" : "GUARDRAIL END TREATMENT (INSTALL)",
+        "count" : "5139"
+      }, {
+        "item" : "PREPARING ROW",
+        "count" : "4976"
+      }, {
+        "item" : "REFL PAV MRKR TY I-C",
+        "count" : "4925"
+      }, {
+        "item" : "REMOVE SM RD SN SUP&AM",
+        "count" : "4853"
+      }, {
+        "item" : "WK ZN PAV MRK SHT TERM (TAB)TY Y-2",
+        "count" : "4470"
+      }, {
+        "item" : "RIPRAP (MOW STRIP)(4 IN)",
+        "count" : "4300"
+      }, {
+        "item" : "REFL PAV MRK TY I (W)8\"(SLD)(100MIL)",
+        "count" : "4160"
+      }, {
+        "item" : "IN SM RD SN SUP&AM TY10BWG(1)SA(P)",
+        "count" : "4103"
+      }, {
+        "item" : "REMOVE METAL BEAM GUARD FENCE",
+        "count" : "3914"
+      }, {
+        "item" : "REFL PAV MRK TY I (W)24\"(SLD)(100MIL)",
+        "count" : "3890"
+      } ],
+      "smallest" : "10” DRY BORE",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693191,
+    "name" : "BID ITEM QUANTITY",
+    "dataTypeName" : "number",
+    "description" : "Indicates the quantity of items to the nearest 0.001.",
+    "fieldName" : "bid_item_quantity",
+    "position" : 5,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775347,
+    "cachedContents" : {
+      "non_null" : "984069",
+      "largest" : "16613560.0",
+      "null" : "5476",
+      "top" : [ {
+        "item" : "1.0",
+        "count" : "72853"
+      }, {
+        "item" : "2.0",
+        "count" : "54426"
+      }, {
+        "item" : "4.0",
+        "count" : "31688"
+      }, {
+        "item" : "3.0",
+        "count" : "20375"
+      }, {
+        "item" : "5.0",
+        "count" : "19028"
+      }, {
+        "item" : "6.0",
+        "count" : "17760"
+      }, {
+        "item" : "10.0",
+        "count" : "17142"
+      }, {
+        "item" : "8.0",
+        "count" : "15398"
+      }, {
+        "item" : "100.0",
+        "count" : "13870"
+      }, {
+        "item" : "12.0",
+        "count" : "11364"
+      }, {
+        "item" : "20.0",
+        "count" : "11022"
+      }, {
+        "item" : "50.0",
+        "count" : "10673"
+      }, {
+        "item" : "200.0",
+        "count" : "7956"
+      }, {
+        "item" : "7.0",
+        "count" : "7873"
+      }, {
+        "item" : "30.0",
+        "count" : "7131"
+      }, {
+        "item" : "24.0",
+        "count" : "6810"
+      }, {
+        "item" : "16.0",
+        "count" : "6694"
+      }, {
+        "item" : "500.0",
+        "count" : "6672"
+      }, {
+        "item" : "40.0",
+        "count" : "6532"
+      }, {
+        "item" : "25.0",
+        "count" : "6504"
+      } ],
+      "smallest" : "0.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605692924,
+    "name" : "BID ITEM SEQUENCE NUMBER",
+    "dataTypeName" : "number",
+    "description" : "Indicates the order in which the bid codes are processed on the day of the letting.",
+    "fieldName" : "bid_item_sequence_number",
+    "position" : 6,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775261,
+    "cachedContents" : {
+      "non_null" : "980192",
+      "largest" : "882.0",
+      "null" : "9353",
+      "top" : [ {
+        "item" : "1.0",
+        "count" : "25098"
+      }, {
+        "item" : "2.0",
+        "count" : "23699"
+      }, {
+        "item" : "3.0",
+        "count" : "22787"
+      }, {
+        "item" : "4.0",
+        "count" : "21519"
+      }, {
+        "item" : "5.0",
+        "count" : "20587"
+      }, {
+        "item" : "6.0",
+        "count" : "19602"
+      }, {
+        "item" : "7.0",
+        "count" : "18912"
+      }, {
+        "item" : "8.0",
+        "count" : "18302"
+      }, {
+        "item" : "9.0",
+        "count" : "18088"
+      }, {
+        "item" : "10.0",
+        "count" : "17361"
+      }, {
+        "item" : "11.0",
+        "count" : "16987"
+      }, {
+        "item" : "12.0",
+        "count" : "16435"
+      }, {
+        "item" : "13.0",
+        "count" : "15787"
+      }, {
+        "item" : "14.0",
+        "count" : "15139"
+      }, {
+        "item" : "15.0",
+        "count" : "14775"
+      }, {
+        "item" : "16.0",
+        "count" : "14253"
+      }, {
+        "item" : "17.0",
+        "count" : "13964"
+      }, {
+        "item" : "18.0",
+        "count" : "13544"
+      }, {
+        "item" : "19.0",
+        "count" : "13180"
+      }, {
+        "item" : "20.0",
+        "count" : "12640"
+      } ],
+      "smallest" : "1.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605693196,
+    "name" : "BID ITEM UNIT PRICE AMOUNT",
+    "dataTypeName" : "number",
+    "description" : "This indicates the cost per unit of the bid item.",
+    "fieldName" : "bid_item_unit_price_amount",
+    "position" : 7,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775349,
+    "cachedContents" : {
+      "non_null" : "984069",
+      "largest" : "273500000.0",
+      "null" : "5476",
+      "top" : [ {
+        "item" : "1.0",
+        "count" : "26994"
+      }, {
+        "item" : "100.0",
+        "count" : "15512"
+      }, {
+        "item" : "5.0",
+        "count" : "13732"
+      }, {
+        "item" : "50.0",
+        "count" : "12913"
+      }, {
+        "item" : "250.0",
+        "count" : "12017"
+      }, {
+        "item" : "10.0",
+        "count" : "11842"
+      }, {
+        "item" : "200.0",
+        "count" : "11828"
+      }, {
+        "item" : "2.0",
+        "count" : "11826"
+      }, {
+        "item" : "500.0",
+        "count" : "11236"
+      }, {
+        "item" : "20.0",
+        "count" : "10174"
+      }, {
+        "item" : "300.0",
+        "count" : "9892"
+      }, {
+        "item" : "1000.0",
+        "count" : "9696"
+      }, {
+        "item" : "25.0",
+        "count" : "9475"
+      }, {
+        "item" : "150.0",
+        "count" : "9365"
+      }, {
+        "item" : "3.0",
+        "count" : "9319"
+      }, {
+        "item" : "4.0",
+        "count" : "8749"
+      }, {
+        "item" : "30.0",
+        "count" : "8653"
+      }, {
+        "item" : "6.0",
+        "count" : "7834"
+      }, {
+        "item" : "1500.0",
+        "count" : "7264"
+      }, {
+        "item" : "15.0",
+        "count" : "7262"
+      } ],
+      "smallest" : "0.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605693178,
+    "name" : "BID RANK SEQUENCE NUMBER",
+    "dataTypeName" : "text",
+    "description" : "The bids are listed from the lowest bid amount to the highest bid amount, with the winning bid at the top as number one. \"EE\" refers to the Engineer's Estimate. \"0\" or \"901\" refer to the bid is tossed or rejected by Commision.",
+    "fieldName" : "bid_rank_sequence_number",
+    "position" : 8,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775335,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "EE",
+      "null" : "0",
+      "top" : [ {
+        "item" : "EE",
+        "count" : "251825"
+      }, {
+        "item" : "1",
+        "count" : "168936"
+      }, {
+        "item" : "2",
+        "count" : "155831"
+      }, {
+        "item" : "3",
+        "count" : "130363"
+      }, {
+        "item" : "4",
+        "count" : "99408"
+      }, {
+        "item" : "5",
+        "count" : "70941"
+      }, {
+        "item" : "6",
+        "count" : "48114"
+      }, {
+        "item" : "7",
+        "count" : "29193"
+      }, {
+        "item" : "8",
+        "count" : "17174"
+      }, {
+        "item" : "9",
+        "count" : "9175"
+      }, {
+        "item" : "10",
+        "count" : "4777"
+      }, {
+        "item" : "11",
+        "count" : "2241"
+      }, {
+        "item" : "12",
+        "count" : "1087"
+      }, {
+        "item" : "13",
+        "count" : "316"
+      }, {
+        "item" : "14",
+        "count" : "69"
+      }, {
+        "item" : "15",
+        "count" : "39"
+      }, {
+        "item" : "19",
+        "count" : "14"
+      }, {
+        "item" : "16",
+        "count" : "14"
+      }, {
+        "item" : "17",
+        "count" : "14"
+      }, {
+        "item" : "18",
+        "count" : "14"
+      } ],
+      "smallest" : "1",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605692962,
+    "name" : "BID SUBMIT SEQUENCE NUMBER",
+    "dataTypeName" : "text",
+    "description" : "The order of the bids that are submitted.",
+    "fieldName" : "bid_submit_sequence_number",
+    "position" : 9,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775265,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "EE",
+      "null" : "0",
+      "top" : [ {
+        "item" : "EE",
+        "count" : "251825"
+      }, {
+        "item" : "1",
+        "count" : "168936"
+      }, {
+        "item" : "2",
+        "count" : "155831"
+      }, {
+        "item" : "3",
+        "count" : "130363"
+      }, {
+        "item" : "4",
+        "count" : "99408"
+      }, {
+        "item" : "5",
+        "count" : "70941"
+      }, {
+        "item" : "6",
+        "count" : "48114"
+      }, {
+        "item" : "7",
+        "count" : "29193"
+      }, {
+        "item" : "8",
+        "count" : "17174"
+      }, {
+        "item" : "9",
+        "count" : "9175"
+      }, {
+        "item" : "10",
+        "count" : "4777"
+      }, {
+        "item" : "11",
+        "count" : "2241"
+      }, {
+        "item" : "12",
+        "count" : "1087"
+      }, {
+        "item" : "13",
+        "count" : "316"
+      }, {
+        "item" : "14",
+        "count" : "69"
+      }, {
+        "item" : "15",
+        "count" : "39"
+      }, {
+        "item" : "19",
+        "count" : "14"
+      }, {
+        "item" : "16",
+        "count" : "14"
+      }, {
+        "item" : "17",
+        "count" : "14"
+      }, {
+        "item" : "18",
+        "count" : "14"
+      } ],
+      "smallest" : "1",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693177,
+    "name" : "BID TOTAL AMOUNT",
+    "dataTypeName" : "number",
+    "description" : "This is summation of the unit prices for all the bid codes for both the Vendor and the Engineer's Estimate at the contract level. Excludes A+B amount.",
+    "fieldName" : "bid_total_amount",
+    "position" : 10,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775334,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "1254095112.14",
+      "null" : "0",
+      "top" : [ {
+        "item" : "957119962.59",
+        "count" : "1764"
+      }, {
+        "item" : "739259135.79",
+        "count" : "1246"
+      }, {
+        "item" : "564497404.2588",
+        "count" : "1198"
+      }, {
+        "item" : "482134094.98",
+        "count" : "998"
+      }, {
+        "item" : "302860000.0",
+        "count" : "986"
+      }, {
+        "item" : "612726320.5845",
+        "count" : "903"
+      }, {
+        "item" : "888696937.15",
+        "count" : "882"
+      }, {
+        "item" : "746387730.84",
+        "count" : "875"
+      }, {
+        "item" : "1126331944.86",
+        "count" : "875"
+      }, {
+        "item" : "747746999.8",
+        "count" : "875"
+      }, {
+        "item" : "895227169.33",
+        "count" : "875"
+      }, {
+        "item" : "163515554.17",
+        "count" : "866"
+      }, {
+        "item" : "552537888.9595",
+        "count" : "773"
+      }, {
+        "item" : "698120714.5",
+        "count" : "714"
+      }, {
+        "item" : "1035599750.06",
+        "count" : "714"
+      }, {
+        "item" : "344977611.52",
+        "count" : "701"
+      }, {
+        "item" : "95599999.99",
+        "count" : "698"
+      }, {
+        "item" : "447117263.129",
+        "count" : "693"
+      }, {
+        "item" : "221734000.6",
+        "count" : "686"
+      }, {
+        "item" : "158644826.6985",
+        "count" : "650"
+      } ],
+      "smallest" : "1.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605692929,
+    "name" : "CONTROL SECTION JOB (CSJ)",
+    "dataTypeName" : "text",
+    "description" : "The key identifier representing a specific part of a highway by its defined Control Section and Job number.",
+    "fieldName" : "control_section_job_csj",
+    "position" : 11,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775264,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "7774-01-006",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0015-13-428",
+        "count" : "4698"
+      }, {
+        "item" : "0024-07-059",
+        "count" : "4495"
+      }, {
+        "item" : "0009-11-254",
+        "count" : "3892"
+      }, {
+        "item" : "0113-13-168",
+        "count" : "3825"
+      }, {
+        "item" : "0017-10-292",
+        "count" : "3567"
+      }, {
+        "item" : "0049-12-110",
+        "count" : "3339"
+      }, {
+        "item" : "2452-03-087",
+        "count" : "3248"
+      }, {
+        "item" : "0495-07-074",
+        "count" : "2984"
+      }, {
+        "item" : "0195-02-081",
+        "count" : "2973"
+      }, {
+        "item" : "0265-03-043",
+        "count" : "2958"
+      }, {
+        "item" : "0231-19-003",
+        "count" : "2906"
+      }, {
+        "item" : "0323-01-028",
+        "count" : "2884"
+      }, {
+        "item" : "0117-03-024",
+        "count" : "2699"
+      }, {
+        "item" : "0196-01-109",
+        "count" : "2665"
+      }, {
+        "item" : "0151-10-001",
+        "count" : "2442"
+      }, {
+        "item" : "0034-01-130",
+        "count" : "2426"
+      }, {
+        "item" : "0196-02-126",
+        "count" : "2344"
+      }, {
+        "item" : "0211-06-059",
+        "count" : "2109"
+      }, {
+        "item" : "0015-13-433",
+        "count" : "2072"
+      }, {
+        "item" : "0271-01-083",
+        "count" : "2066"
+      } ],
+      "smallest" : "0001-01-071",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693200,
+    "name" : "CONTROLLING PROJECT ID (CCSJ)",
+    "dataTypeName" : "text",
+    "description" : "The primary CSJ identify as the main project for the contract.",
+    "fieldName" : "controlling_project_id_ccsj",
+    "position" : 12,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775353,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "7774-01-006",
+      "null" : "0",
+      "top" : [ {
+        "item" : "0024-07-059",
+        "count" : "4783"
+      }, {
+        "item" : "0015-13-428",
+        "count" : "4698"
+      }, {
+        "item" : "0113-13-168",
+        "count" : "4036"
+      }, {
+        "item" : "0009-11-254",
+        "count" : "3911"
+      }, {
+        "item" : "0049-12-110",
+        "count" : "3784"
+      }, {
+        "item" : "0017-10-292",
+        "count" : "3567"
+      }, {
+        "item" : "0231-19-003",
+        "count" : "3277"
+      }, {
+        "item" : "2452-03-087",
+        "count" : "3248"
+      }, {
+        "item" : "0265-03-043",
+        "count" : "3207"
+      }, {
+        "item" : "0117-03-024",
+        "count" : "3186"
+      }, {
+        "item" : "0271-01-083",
+        "count" : "3165"
+      }, {
+        "item" : "0495-07-074",
+        "count" : "2984"
+      }, {
+        "item" : "0195-02-081",
+        "count" : "2973"
+      }, {
+        "item" : "0196-02-126",
+        "count" : "2915"
+      }, {
+        "item" : "0323-01-028",
+        "count" : "2884"
+      }, {
+        "item" : "0196-01-109",
+        "count" : "2665"
+      }, {
+        "item" : "0034-01-130",
+        "count" : "2566"
+      }, {
+        "item" : "0195-03-087",
+        "count" : "2549"
+      }, {
+        "item" : "0151-10-001",
+        "count" : "2442"
+      }, {
+        "item" : "0047-05-057",
+        "count" : "2423"
+      } ],
+      "smallest" : "0001-02-079",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693164,
+    "name" : "COUNTY",
+    "dataTypeName" : "text",
+    "description" : "The county(s) where the project location is identified. The project can be across the counties, while it is within the same control section.",
+    "fieldName" : "county",
+    "position" : 13,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775321,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "Zavala",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Harris",
+        "count" : "59395"
+      }, {
+        "item" : "Dallas",
+        "count" : "44340"
+      }, {
+        "item" : "Bexar",
+        "count" : "39803"
+      }, {
+        "item" : "Travis",
+        "count" : "31116"
+      }, {
+        "item" : "Denton",
+        "count" : "24702"
+      }, {
+        "item" : "Collin",
+        "count" : "22537"
+      }, {
+        "item" : "Tarrant",
+        "count" : "20867"
+      }, {
+        "item" : "Hidalgo",
+        "count" : "18953"
+      }, {
+        "item" : "El Paso",
+        "count" : "16405"
+      }, {
+        "item" : "Montgomery",
+        "count" : "15788"
+      }, {
+        "item" : "McLennan",
+        "count" : "14857"
+      }, {
+        "item" : "Ellis",
+        "count" : "13954"
+      }, {
+        "item" : "Galveston",
+        "count" : "12136"
+      }, {
+        "item" : "Brazos",
+        "count" : "12032"
+      }, {
+        "item" : "Williamson",
+        "count" : "11748"
+      }, {
+        "item" : "Nueces",
+        "count" : "10968"
+      }, {
+        "item" : "Jefferson",
+        "count" : "10860"
+      }, {
+        "item" : "Bastrop",
+        "count" : "10845"
+      }, {
+        "item" : "Grayson",
+        "count" : "10702"
+      }, {
+        "item" : "Kaufman",
+        "count" : "10698"
+      } ],
+      "smallest" : "Anderson",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693000,
+    "name" : "DBE GOAL PERCENT",
+    "dataTypeName" : "number",
+    "description" : "Percentage of a contract's funds to be allocated to subcontractors who are designated by the department as minorities.",
+    "fieldName" : "dbe_goal_percent",
+    "position" : 14,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775267,
+    "cachedContents" : {
+      "non_null" : "988278",
+      "largest" : "12.0",
+      "null" : "1267",
+      "top" : [ {
+        "item" : "0.0",
+        "count" : "635462"
+      }, {
+        "item" : "5.0",
+        "count" : "52427"
+      }, {
+        "item" : "6.0",
+        "count" : "46393"
+      }, {
+        "item" : "4.0",
+        "count" : "39243"
+      }, {
+        "item" : "7.0",
+        "count" : "30376"
+      }, {
+        "item" : "3.0",
+        "count" : "29380"
+      }, {
+        "item" : "8.0",
+        "count" : "29295"
+      }, {
+        "item" : "8.5",
+        "count" : "21125"
+      }, {
+        "item" : "2.0",
+        "count" : "17815"
+      }, {
+        "item" : "9.0",
+        "count" : "16547"
+      }, {
+        "item" : "7.5",
+        "count" : "14905"
+      }, {
+        "item" : "5.5",
+        "count" : "14819"
+      }, {
+        "item" : "6.5",
+        "count" : "8934"
+      }, {
+        "item" : "3.5",
+        "count" : "7226"
+      }, {
+        "item" : "9.5",
+        "count" : "6239"
+      }, {
+        "item" : "11.0",
+        "count" : "5110"
+      }, {
+        "item" : "4.5",
+        "count" : "4628"
+      }, {
+        "item" : "2.5",
+        "count" : "2773"
+      }, {
+        "item" : "10.0",
+        "count" : "2712"
+      }, {
+        "item" : "12.0",
+        "count" : "2442"
+      } ],
+      "smallest" : "0.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605693188,
+    "name" : "DISTRICT/ DIVISION",
+    "dataTypeName" : "text",
+    "description" : "The district where the project (CSJ) is to be conducted. The project (CSJ) must be within the boundary of the district. Division has a statewide responsibility in a specialized function or asset.",
+    "fieldName" : "district_division",
+    "position" : 15,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775344,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "Yoakum",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Dallas",
+        "count" : "125249"
+      }, {
+        "item" : "Houston",
+        "count" : "106753"
+      }, {
+        "item" : "Austin",
+        "count" : "72160"
+      }, {
+        "item" : "San Antonio",
+        "count" : "68320"
+      }, {
+        "item" : "Yoakum",
+        "count" : "60427"
+      }, {
+        "item" : "Fort Worth",
+        "count" : "48005"
+      }, {
+        "item" : "Bryan",
+        "count" : "47928"
+      }, {
+        "item" : "Waco",
+        "count" : "39505"
+      }, {
+        "item" : "Pharr",
+        "count" : "38943"
+      }, {
+        "item" : "Tyler",
+        "count" : "38027"
+      }, {
+        "item" : "Paris",
+        "count" : "34678"
+      }, {
+        "item" : "Corpus Christi",
+        "count" : "30955"
+      }, {
+        "item" : "Beaumont",
+        "count" : "28041"
+      }, {
+        "item" : "Lufkin",
+        "count" : "26076"
+      }, {
+        "item" : "Odessa",
+        "count" : "25984"
+      }, {
+        "item" : "Abilene",
+        "count" : "24988"
+      }, {
+        "item" : "Amarillo",
+        "count" : "24433"
+      }, {
+        "item" : "Wichita Falls",
+        "count" : "22637"
+      }, {
+        "item" : "Atlanta",
+        "count" : "20926"
+      }, {
+        "item" : "El Paso",
+        "count" : "20609"
+      } ],
+      "smallest" : "Abilene",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693187,
+    "name" : "ENGINEER'S ESTIMATE UNIT PRICE",
+    "dataTypeName" : "number",
+    "description" : "This indicates the Engineer's Estimated cost per unit of the bid item.",
+    "fieldName" : "engineer_s_estimate_unit",
+    "position" : 16,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775343,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "75000000.0",
+      "null" : "0",
+      "top" : [ {
+        "item" : "1.0",
+        "count" : "20105"
+      }, {
+        "item" : "5.0",
+        "count" : "16014"
+      }, {
+        "item" : "100.0",
+        "count" : "15729"
+      }, {
+        "item" : "200.0",
+        "count" : "15412"
+      }, {
+        "item" : "2.0",
+        "count" : "14714"
+      }, {
+        "item" : "50.0",
+        "count" : "14294"
+      }, {
+        "item" : "250.0",
+        "count" : "13910"
+      }, {
+        "item" : "300.0",
+        "count" : "12609"
+      }, {
+        "item" : "30.0",
+        "count" : "12211"
+      }, {
+        "item" : "150.0",
+        "count" : "12153"
+      }, {
+        "item" : "20.0",
+        "count" : "12050"
+      }, {
+        "item" : "1000.0",
+        "count" : "11840"
+      }, {
+        "item" : "10.0",
+        "count" : "11790"
+      }, {
+        "item" : "25.0",
+        "count" : "11532"
+      }, {
+        "item" : "500.0",
+        "count" : "11009"
+      }, {
+        "item" : "3.0",
+        "count" : "10272"
+      }, {
+        "item" : "40.0",
+        "count" : "10000"
+      }, {
+        "item" : "4.0",
+        "count" : "9969"
+      }, {
+        "item" : "15.0",
+        "count" : "9740"
+      }, {
+        "item" : "1500.0",
+        "count" : "9014"
+      } ],
+      "smallest" : "0.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605693150,
+    "name" : "FEDERAL PROJECT NUMBER",
+    "dataTypeName" : "text",
+    "description" : "Number assigned to federally funded projects for identification purposes to track federal fundings.",
+    "fieldName" : "federal_project_number",
+    "position" : 17,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775307,
+    "cachedContents" : {
+      "non_null" : "558481",
+      "largest" : "STP 2B25(338)TAPS",
+      "null" : "431064",
+      "top" : [ {
+        "item" : "F 2024(833)",
+        "count" : "4698"
+      }, {
+        "item" : "F 2025(365)",
+        "count" : "3892"
+      }, {
+        "item" : "F 2026(116)",
+        "count" : "3825"
+      }, {
+        "item" : "F 2025(732)",
+        "count" : "3567"
+      }, {
+        "item" : "F 2025(274)",
+        "count" : "3339"
+      }, {
+        "item" : "F 2B24(168)",
+        "count" : "3248"
+      }, {
+        "item" : "F 2024(527)",
+        "count" : "3207"
+      }, {
+        "item" : "F 2025(609)",
+        "count" : "2973"
+      }, {
+        "item" : "NH 2B20(290)",
+        "count" : "2936"
+      }, {
+        "item" : "F 2B25(189)",
+        "count" : "2906"
+      }, {
+        "item" : "F 2025(346)",
+        "count" : "2785"
+      }, {
+        "item" : "F 2025(801)",
+        "count" : "2665"
+      }, {
+        "item" : "F 2024(944)",
+        "count" : "2549"
+      }, {
+        "item" : "STP 2B23(127)MM",
+        "count" : "2442"
+      }, {
+        "item" : "F 2024(845)",
+        "count" : "2352"
+      }, {
+        "item" : "STP 2B24(253)MM",
+        "count" : "2239"
+      }, {
+        "item" : "F 2024(576)",
+        "count" : "2109"
+      }, {
+        "item" : "F 2B24(075)",
+        "count" : "2066"
+      }, {
+        "item" : "F 2024(994)",
+        "count" : "2036"
+      }, {
+        "item" : "F 2025(303)",
+        "count" : "2021"
+      } ],
+      "smallest" : "BOR 2002(633)",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693160,
+    "name" : "FORCE ACCOUNT AMOUNT",
+    "dataTypeName" : "text",
+    "description" : "Total Force Account Amount (Project cost that are not associated with the actual construction of the project).",
+    "fieldName" : "force_account_amount",
+    "position" : 18,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775317,
+    "cachedContents" : {
+      "non_null" : "5476",
+      "largest" : "99950.8",
+      "null" : "984069",
+      "top" : [ {
+        "item" : "5000.0",
+        "count" : "683"
+      }, {
+        "item" : "1000.0",
+        "count" : "649"
+      }, {
+        "item" : "10000.0",
+        "count" : "629"
+      }, {
+        "item" : "500.0",
+        "count" : "252"
+      }, {
+        "item" : "3000.0",
+        "count" : "237"
+      }, {
+        "item" : "2000.0",
+        "count" : "213"
+      }, {
+        "item" : "50000.0",
+        "count" : "189"
+      }, {
+        "item" : "15000.0",
+        "count" : "184"
+      }, {
+        "item" : "20000.0",
+        "count" : "178"
+      }, {
+        "item" : "25000.0",
+        "count" : "141"
+      }, {
+        "item" : "2500.0",
+        "count" : "119"
+      }, {
+        "item" : "100000.0",
+        "count" : "100"
+      }, {
+        "item" : "1500.0",
+        "count" : "98"
+      }, {
+        "item" : "30000.0",
+        "count" : "64"
+      }, {
+        "item" : "4000.0",
+        "count" : "55"
+      }, {
+        "item" : "40000.0",
+        "count" : "42"
+      }, {
+        "item" : "35000.0",
+        "count" : "40"
+      }, {
+        "item" : "4320.0",
+        "count" : "36"
+      }, {
+        "item" : "7500.0",
+        "count" : "33"
+      }, {
+        "item" : "200000.0",
+        "count" : "30"
+      } ],
+      "smallest" : "0.01",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605692923,
+    "name" : "FORCE ACCOUNT DESCRIPTION",
+    "dataTypeName" : "text",
+    "description" : "Full description for the Force Account (Project cost that are not associated with the actual construction of the project).",
+    "fieldName" : "force_account_description",
+    "position" : 19,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775260,
+    "cachedContents" : {
+      "non_null" : "5476",
+      "largest" : "TRAFFIC SIGNAL CONTROLLER (PARTICIPATING)",
+      "null" : "984069",
+      "top" : [ {
+        "item" : "EROSION CONTROL MAINTENANCE: CONTRACTOR FORCE ACCOUNT WORK (PART)",
+        "count" : "1360"
+      }, {
+        "item" : "SAFETY CONTINGENCY: CONTRACTOR FORCE ACCOUNT WORK (PART)",
+        "count" : "835"
+      }, {
+        "item" : "SAFETY CONTINGENCY: CONTRACTOR FORCE ACCOUNT WORK (PARTICIPATING)",
+        "count" : "530"
+      }, {
+        "item" : "LAW ENFORCEMENT: CONTRACTOR FORCE ACCOUNT WORK (PART)",
+        "count" : "387"
+      }, {
+        "item" : "SAFETY CONTINGENCY: CONTRACTOR FORCE ACCOUNT WORK (NON-PART)",
+        "count" : "304"
+      }, {
+        "item" : "EROSION CONTROL MAINTENANCE: CONTRACTOR FORCE ACCOUNT WORK (NON-PART)",
+        "count" : "291"
+      }, {
+        "item" : "LAW ENFORCEMENT: CONTRACTOR FORCE ACCOUNT WORK (PARTICIPATING)",
+        "count" : "204"
+      }, {
+        "item" : "CONTRACTOR FORCE ACCOUNT SAFETY CONTINGENCY (NON-PARTICIPATING)",
+        "count" : "204"
+      }, {
+        "item" : "CONTRACTOR FORCE ACCOUNT EROSION CONTROL MAINTENANCE (NON-PARTICIPATING)",
+        "count" : "203"
+      }, {
+        "item" : "LAW ENFORCEMENT: CONTRACTOR FORCE ACCOUNT WORK (NON-PART)",
+        "count" : "136"
+      }, {
+        "item" : "RAILROAD FLAGGING: RAILROAD FORCE ACCOUNT WORK (PART)",
+        "count" : "111"
+      }, {
+        "item" : "CONTRACTOR FORCE ACCOUNT LAW ENFORCEMENT (NON-PARTICIPATING)",
+        "count" : "106"
+      }, {
+        "item" : "PUBLIC UTILITY FORCE ACCT WORK (PART)",
+        "count" : "91"
+      }, {
+        "item" : "RAILROAD FLAGGING: RAILROAD FORCE ACCOUNT WORK (NON-PART)",
+        "count" : "54"
+      }, {
+        "item" : "MATERIALS FURNISHED BY CITY (PART)",
+        "count" : "50"
+      }, {
+        "item" : "PUBLIC UTILITY FORCE ACCT WORK (PARTICIPATING)",
+        "count" : "37"
+      }, {
+        "item" : "CONTRACTOR FORCE ACCOUNT WORK (PART)",
+        "count" : "36"
+      }, {
+        "item" : "RAILROAD FORCE ACCOUNT WORK (PART)",
+        "count" : "35"
+      }, {
+        "item" : "MATERIAL FURNISHED BY THE STATE (PART)",
+        "count" : "33"
+      }, {
+        "item" : "ELECTRICAL: CONTRACTOR FORCE ACCOUNT WORK (PARTICIPATING)",
+        "count" : "30"
+      } ],
+      "smallest" : "BLUETOOTH READER (PART)",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693179,
+    "name" : "HIGHWAY",
+    "dataTypeName" : "text",
+    "description" : "Represents the highway type and number.",
+    "fieldName" : "highway",
+    "position" : 20,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775336,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "ZARZAMORA ST",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Various",
+        "count" : "69599"
+      }, {
+        "item" : "IH 35",
+        "count" : "25331"
+      }, {
+        "item" : "IH 20",
+        "count" : "16855"
+      }, {
+        "item" : "US 90",
+        "count" : "15827"
+      }, {
+        "item" : "IH 10",
+        "count" : "15626"
+      }, {
+        "item" : "IH 35E",
+        "count" : "12039"
+      }, {
+        "item" : "IH0010",
+        "count" : "10612"
+      }, {
+        "item" : "US 190",
+        "count" : "10380"
+      }, {
+        "item" : "US0059",
+        "count" : "10068"
+      }, {
+        "item" : "US 77",
+        "count" : "9870"
+      }, {
+        "item" : "US 83",
+        "count" : "9573"
+      }, {
+        "item" : "IH0020",
+        "count" : "9095"
+      }, {
+        "item" : "IH0045",
+        "count" : "8723"
+      }, {
+        "item" : "US 183",
+        "count" : "8584"
+      }, {
+        "item" : "IH 45",
+        "count" : "8280"
+      }, {
+        "item" : "US 287",
+        "count" : "8133"
+      }, {
+        "item" : "IH 30",
+        "count" : "7951"
+      }, {
+        "item" : "US 87",
+        "count" : "7871"
+      }, {
+        "item" : "US 75",
+        "count" : "7323"
+      }, {
+        "item" : "IH 69",
+        "count" : "7189"
+      } ],
+      "smallest" : "1 MILE RD W",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693199,
+    "name" : "LOW BIDDER FLAG",
+    "dataTypeName" : "checkbox",
+    "description" : "Indicate the low bidder",
+    "fieldName" : "low_bidder_flag",
+    "position" : 21,
+    "renderTypeName" : "checkbox",
+    "tableColumnId" : 156775352,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "null" : "0",
+      "top" : [ {
+        "item" : false,
+        "count" : "820609"
+      }, {
+        "item" : true,
+        "count" : "168936"
+      } ],
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693017,
+    "name" : "MAXIMUM NUMBER OF WORKING DAYS",
+    "dataTypeName" : "number",
+    "description" : "Number of day for the contract depending on WORKING DAY TYPE.",
+    "fieldName" : "maximum_number_of_working",
+    "position" : 22,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775271,
+    "cachedContents" : {
+      "non_null" : "956245",
+      "largest" : "2452.0",
+      "null" : "33300",
+      "top" : [ {
+        "item" : "365.0",
+        "count" : "91388"
+      }, {
+        "item" : "730.0",
+        "count" : "25413"
+      }, {
+        "item" : "180.0",
+        "count" : "20084"
+      }, {
+        "item" : "120.0",
+        "count" : "18099"
+      }, {
+        "item" : "240.0",
+        "count" : "11145"
+      }, {
+        "item" : "90.0",
+        "count" : "10737"
+      }, {
+        "item" : "150.0",
+        "count" : "8387"
+      }, {
+        "item" : "75.0",
+        "count" : "8111"
+      }, {
+        "item" : "60.0",
+        "count" : "7635"
+      }, {
+        "item" : "80.0",
+        "count" : "6995"
+      }, {
+        "item" : "158.0",
+        "count" : "6694"
+      }, {
+        "item" : "132.0",
+        "count" : "6117"
+      }, {
+        "item" : "100.0",
+        "count" : "5751"
+      }, {
+        "item" : "30.0",
+        "count" : "5480"
+      }, {
+        "item" : "160.0",
+        "count" : "4949"
+      }, {
+        "item" : "170.0",
+        "count" : "4926"
+      }, {
+        "item" : "102.0",
+        "count" : "4925"
+      }, {
+        "item" : "195.0",
+        "count" : "4882"
+      }, {
+        "item" : "1303.0",
+        "count" : "4783"
+      }, {
+        "item" : "68.0",
+        "count" : "4779"
+      } ],
+      "smallest" : "5.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605693119,
+    "name" : "MEASUREMENT UNIT",
+    "dataTypeName" : "text",
+    "description" : "Abbreviation of unit of work measure for the bid item.",
+    "fieldName" : "measurement_unit",
+    "position" : 23,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775283,
+    "cachedContents" : {
+      "non_null" : "984069",
+      "largest" : "VF",
+      "null" : "5476",
+      "top" : [ {
+        "item" : "EA",
+        "count" : "337352"
+      }, {
+        "item" : "LF",
+        "count" : "312676"
+      }, {
+        "item" : "SY",
+        "count" : "79743"
+      }, {
+        "item" : "CY",
+        "count" : "66685"
+      }, {
+        "item" : "TON",
+        "count" : "29373"
+      }, {
+        "item" : "DAY",
+        "count" : "29360"
+      }, {
+        "item" : "SF",
+        "count" : "20003"
+      }, {
+        "item" : "GAL",
+        "count" : "19297"
+      }, {
+        "item" : "LS",
+        "count" : "17067"
+      }, {
+        "item" : "MO",
+        "count" : "16142"
+      }, {
+        "item" : "CYC",
+        "count" : "13789"
+      }, {
+        "item" : "AC",
+        "count" : "9746"
+      }, {
+        "item" : "HR",
+        "count" : "9720"
+      }, {
+        "item" : "STA",
+        "count" : "8811"
+      }, {
+        "item" : "TGL",
+        "count" : "3960"
+      }, {
+        "item" : "MI",
+        "count" : "3041"
+      }, {
+        "item" : "LB",
+        "count" : "2344"
+      }, {
+        "item" : "MG",
+        "count" : "2222"
+      }, {
+        "item" : "BAG",
+        "count" : "1256"
+      }, {
+        "item" : "LMI",
+        "count" : "520"
+      } ],
+      "smallest" : "AC",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693155,
+    "name" : "NBI NUMBER",
+    "dataTypeName" : "text",
+    "description" : "This field contains the unique National Bridge Inventory (NBI) number.",
+    "fieldName" : "nbi_number",
+    "position" : 24,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775312,
+    "cachedContents" : {
+      "non_null" : "18636",
+      "largest" : "U00017599",
+      "null" : "970909",
+      "top" : [ {
+        "item" : "130450027101866.0",
+        "count" : "33"
+      }, {
+        "item" : "201240030603015.0",
+        "count" : "32"
+      }, {
+        "item" : "201240002813538",
+        "count" : "31"
+      }, {
+        "item" : "130450027101868.0",
+        "count" : "29"
+      }, {
+        "item" : "252420027512110.0",
+        "count" : "29"
+      }, {
+        "item" : "201240002813537",
+        "count" : "29"
+      }, {
+        "item" : "130450027101867.0",
+        "count" : "28"
+      }, {
+        "item" : "150150001710402.0",
+        "count" : "28"
+      }, {
+        "item" : "051850046106005",
+        "count" : "28"
+      }, {
+        "item" : "252420027512064.0",
+        "count" : "28"
+      }, {
+        "item" : "130450002701001.0",
+        "count" : "28"
+      }, {
+        "item" : "240720212101406.0",
+        "count" : "27"
+      }, {
+        "item" : "150150052106420",
+        "count" : "26"
+      }, {
+        "item" : "121020027107856.0",
+        "count" : "26"
+      }, {
+        "item" : "121020027107854.0",
+        "count" : "26"
+      }, {
+        "item" : "150150001710401.0",
+        "count" : "25"
+      }, {
+        "item" : "240720212101403.0",
+        "count" : "25"
+      }, {
+        "item" : "180610019503319.0",
+        "count" : "25"
+      }, {
+        "item" : "180610019503241.0",
+        "count" : "25"
+      }, {
+        "item" : "121020002713614.0",
+        "count" : "24"
+      } ],
+      "smallest" : "000000000000001",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693172,
+    "name" : "PROJECT ACTUAL LET DATE",
+    "dataTypeName" : "calendar_date",
+    "description" : "Indicates the date that a CSJ went though letting or date project received construction concurrent memo.",
+    "fieldName" : "project_actual_let_date",
+    "position" : 25,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 156775329,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "2026-01-20T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2024-06-06T00:00:00.000",
+        "count" : "27888"
+      }, {
+        "item" : "2024-06-05T00:00:00.000",
+        "count" : "23887"
+      }, {
+        "item" : "2025-06-04T13:00:00.000",
+        "count" : "23531"
+      }, {
+        "item" : "2024-08-02T00:00:00.000",
+        "count" : "23477"
+      }, {
+        "item" : "2025-09-05T13:00:00.000",
+        "count" : "22900"
+      }, {
+        "item" : "2025-06-05T13:00:00.000",
+        "count" : "22057"
+      }, {
+        "item" : "2024-05-03T00:00:00.000",
+        "count" : "22043"
+      }, {
+        "item" : "2025-07-01T13:00:00.000",
+        "count" : "20975"
+      }, {
+        "item" : "2025-09-04T13:00:00.000",
+        "count" : "19654"
+      }, {
+        "item" : "2024-09-06T00:00:00.000",
+        "count" : "19592"
+      }, {
+        "item" : "2024-09-05T00:00:00.000",
+        "count" : "19496"
+      }, {
+        "item" : "2024-02-02T00:00:00.000",
+        "count" : "19445"
+      }, {
+        "item" : "2024-08-01T00:00:00.000",
+        "count" : "19198"
+      }, {
+        "item" : "2025-08-07T13:00:00.000",
+        "count" : "19048"
+      }, {
+        "item" : "2025-08-08T13:00:00.000",
+        "count" : "18899"
+      }, {
+        "item" : "2025-05-02T13:00:00.000",
+        "count" : "18796"
+      }, {
+        "item" : "2025-10-08T13:00:00.000",
+        "count" : "18520"
+      }, {
+        "item" : "2024-02-01T00:00:00.000",
+        "count" : "18454"
+      }, {
+        "item" : "2026-01-06T13:00:00.000",
+        "count" : "18409"
+      }, {
+        "item" : "2024-10-02T00:00:00.000",
+        "count" : "18319"
+      } ],
+      "smallest" : "2024-01-03T00:00:00.000",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693146,
+    "name" : "PROJECT CLASSIFICATION",
+    "dataTypeName" : "text",
+    "description" : "Indicates the type of work included in the transportation project.",
+    "fieldName" : "project_classification",
+    "position" : 26,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775303,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "Widen Non-Freeway",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Safety Improvement Projects",
+        "count" : "138692"
+      }, {
+        "item" : "Routine Maintenance Project - Sealed",
+        "count" : "115354"
+      }, {
+        "item" : "Bridge Replacement",
+        "count" : "103636"
+      }, {
+        "item" : "Rehabilitation of Existing Road",
+        "count" : "79994"
+      }, {
+        "item" : "Overlay",
+        "count" : "73985"
+      }, {
+        "item" : "Widen Freeway",
+        "count" : "50406"
+      }, {
+        "item" : "Widen Non-Freeway",
+        "count" : "44848"
+      }, {
+        "item" : "Traffic Control Devices",
+        "count" : "42670"
+      }, {
+        "item" : "Interchange (New or Reconstructed)",
+        "count" : "36646"
+      }, {
+        "item" : "Bridge Maintenance",
+        "count" : "35060"
+      }, {
+        "item" : "Pedestrian, Sidewalks & Curb Ramps",
+        "count" : "32874"
+      }, {
+        "item" : "Seal Coat",
+        "count" : "28648"
+      }, {
+        "item" : "Intersection & Operational Imprv",
+        "count" : "24289"
+      }, {
+        "item" : "Routine Maintenance Project",
+        "count" : "21707"
+      }, {
+        "item" : "Bridge Preventative Maintenance - Sealed",
+        "count" : "20823"
+      }, {
+        "item" : "Super-2 Highway",
+        "count" : "19350"
+      }, {
+        "item" : "Material Maintenance Project",
+        "count" : "17432"
+      }, {
+        "item" : "Freeway Operational Improvements",
+        "count" : "16013"
+      }, {
+        "item" : "Restoration",
+        "count" : "12528"
+      }, {
+        "item" : "State Use Project",
+        "count" : "11332"
+      } ],
+      "smallest" : "Bicycle Infrastructure Improvements",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693183,
+    "name" : "PROJECT ESTIMATED LET DATE",
+    "dataTypeName" : "calendar_date",
+    "description" : "Indicates the date that a district anticipates a project going to letting or to be obligated in the case of non-let projects.",
+    "fieldName" : "project_estimated_let_date",
+    "position" : 27,
+    "renderTypeName" : "calendar_date",
+    "tableColumnId" : 156775340,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "2026-01-20T00:00:00.000",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2024-06-05T00:00:00.000",
+        "count" : "48189"
+      }, {
+        "item" : "2025-06-04T00:00:00.000",
+        "count" : "46164"
+      }, {
+        "item" : "2025-09-04T00:00:00.000",
+        "count" : "42598"
+      }, {
+        "item" : "2025-07-01T00:00:00.000",
+        "count" : "39330"
+      }, {
+        "item" : "2024-08-01T00:00:00.000",
+        "count" : "39117"
+      }, {
+        "item" : "2024-09-05T00:00:00.000",
+        "count" : "38488"
+      }, {
+        "item" : "2025-08-07T00:00:00.000",
+        "count" : "37947"
+      }, {
+        "item" : "2024-05-02T00:00:00.000",
+        "count" : "36955"
+      }, {
+        "item" : "2025-10-08T00:00:00.000",
+        "count" : "36449"
+      }, {
+        "item" : "2025-03-04T00:00:00.000",
+        "count" : "35824"
+      }, {
+        "item" : "2025-11-05T00:00:00.000",
+        "count" : "34835"
+      }, {
+        "item" : "2024-02-01T00:00:00.000",
+        "count" : "34442"
+      }, {
+        "item" : "2025-02-06T00:00:00.000",
+        "count" : "34322"
+      }, {
+        "item" : "2026-01-06T00:00:00.000",
+        "count" : "33899"
+      }, {
+        "item" : "2025-05-01T00:00:00.000",
+        "count" : "33634"
+      }, {
+        "item" : "2025-12-02T00:00:00.000",
+        "count" : "33021"
+      }, {
+        "item" : "2025-01-07T00:00:00.000",
+        "count" : "32859"
+      }, {
+        "item" : "2024-10-01T00:00:00.000",
+        "count" : "32465"
+      }, {
+        "item" : "2024-11-06T00:00:00.000",
+        "count" : "32095"
+      }, {
+        "item" : "2024-01-04T00:00:00.000",
+        "count" : "30407"
+      } ],
+      "smallest" : "2024-01-03T00:00:00.000",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693181,
+    "name" : "PROJECT ID",
+    "dataTypeName" : "text",
+    "description" : "Project Identification number will be assigned by TxDOTCONNECT.",
+    "fieldName" : "project_id",
+    "position" : 28,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775338,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "A00219640",
+      "null" : "0",
+      "top" : [ {
+        "item" : "A00183200",
+        "count" : "4698"
+      }, {
+        "item" : "A00011238",
+        "count" : "4495"
+      }, {
+        "item" : "A00132721",
+        "count" : "3892"
+      }, {
+        "item" : "A00062085",
+        "count" : "3825"
+      }, {
+        "item" : "A00186339",
+        "count" : "3567"
+      }, {
+        "item" : "A00123795",
+        "count" : "3339"
+      }, {
+        "item" : "A00054778",
+        "count" : "3248"
+      }, {
+        "item" : "A00059128",
+        "count" : "2984"
+      }, {
+        "item" : "A00138368",
+        "count" : "2973"
+      }, {
+        "item" : "A00060771",
+        "count" : "2958"
+      }, {
+        "item" : "A00004604",
+        "count" : "2906"
+      }, {
+        "item" : "A00063966",
+        "count" : "2884"
+      }, {
+        "item" : "A00075554",
+        "count" : "2699"
+      }, {
+        "item" : "A00064825",
+        "count" : "2665"
+      }, {
+        "item" : "A00064247",
+        "count" : "2442"
+      }, {
+        "item" : "A00062536",
+        "count" : "2426"
+      }, {
+        "item" : "A00064403",
+        "count" : "2344"
+      }, {
+        "item" : "A00125489",
+        "count" : "2109"
+      }, {
+        "item" : "A00185024",
+        "count" : "2072"
+      }, {
+        "item" : "A00134436",
+        "count" : "2066"
+      } ],
+      "smallest" : "A00002046",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693061,
+    "name" : "PROJECT LIMITS FROM",
+    "dataTypeName" : "text",
+    "description" : "Beginning location of the project.",
+    "fieldName" : "project_limits_from",
+    "position" : 29,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775277,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "ZAVALA/DIMMIT CO LINE",
+      "null" : "0",
+      "top" : [ {
+        "item" : "VARIOUS LOCATIONS",
+        "count" : "17423"
+      }, {
+        "item" : "Various",
+        "count" : "14045"
+      }, {
+        "item" : "VARIOUS LOCATIONS IN",
+        "count" : "12270"
+      }, {
+        "item" : "Various Locations",
+        "count" : "11514"
+      }, {
+        "item" : "VARIOUS",
+        "count" : "10538"
+      }, {
+        "item" : "Various locations in",
+        "count" : "8415"
+      }, {
+        "item" : "VARIOUS ROADWAYS",
+        "count" : "7067"
+      }, {
+        "item" : "Various locations",
+        "count" : "6738"
+      }, {
+        "item" : "Districtwide",
+        "count" : "6701"
+      }, {
+        "item" : "IH 45",
+        "count" : "5156"
+      }, {
+        "item" : "Holly Street",
+        "count" : "4698"
+      }, {
+        "item" : "LP 1604",
+        "count" : "4581"
+      }, {
+        "item" : "DISTRICTWIDE",
+        "count" : "4435"
+      }, {
+        "item" : "DISTRICT WIDE",
+        "count" : "4313"
+      }, {
+        "item" : "Various Roadways in the",
+        "count" : "4102"
+      }, {
+        "item" : "Various Locations Districtwide",
+        "count" : "4087"
+      }, {
+        "item" : "IH 35E",
+        "count" : "4075"
+      }, {
+        "item" : "AT COURTYARD DRIVE",
+        "count" : "3825"
+      }, {
+        "item" : "SH 21",
+        "count" : "3633"
+      }, {
+        "item" : "N. Walters St.",
+        "count" : "3567"
+      } ],
+      "smallest" : ".",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693136,
+    "name" : "PROJECT LIMITS TO",
+    "dataTypeName" : "text",
+    "description" : "Ending location of the project.",
+    "fieldName" : "project_limits_to",
+    "position" : 30,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775293,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "ZAVALA COUNTY LINE",
+      "null" : "0",
+      "top" : [ {
+        "item" : ".",
+        "count" : "160529"
+      }, {
+        "item" : "VARIOUS LOCATIONS",
+        "count" : "16504"
+      }, {
+        "item" : "Various",
+        "count" : "12163"
+      }, {
+        "item" : "IH 45",
+        "count" : "8493"
+      }, {
+        "item" : "VARIOUS",
+        "count" : "7823"
+      }, {
+        "item" : "In the City of Dallas",
+        "count" : "6657"
+      }, {
+        "item" : "VARIOUS ROADWAYS",
+        "count" : "6151"
+      }, {
+        "item" : "US 290W / SH 71",
+        "count" : "4698"
+      }, {
+        "item" : "Districtwide",
+        "count" : "4607"
+      }, {
+        "item" : "0.8 MILES W OF IH 410",
+        "count" : "4495"
+      }, {
+        "item" : "THE AUSTIN DISTRICT",
+        "count" : "4473"
+      }, {
+        "item" : "COUNTY MAINTENANCE SECTION",
+        "count" : "3638"
+      }, {
+        "item" : "IH 410 S",
+        "count" : "3567"
+      }, {
+        "item" : "BS-6R SOUTH",
+        "count" : "3339"
+      }, {
+        "item" : "Various Locations",
+        "count" : "3314"
+      }, {
+        "item" : "Judson Rd.",
+        "count" : "3248"
+      }, {
+        "item" : "IH 35",
+        "count" : "3168"
+      }, {
+        "item" : "Various Hwys in Houston Metro Area",
+        "count" : "3001"
+      }, {
+        "item" : "1.14 MI EAST OF SH 31 (MM 590)",
+        "count" : "2984"
+      }, {
+        "item" : "North of View Rd",
+        "count" : "2973"
+      } ],
+      "smallest" : "-",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605692925,
+    "name" : "PROJECT NAME",
+    "dataTypeName" : "text",
+    "description" : "The name of the project.",
+    "fieldName" : "project_name",
+    "position" : 31,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775262,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "Zavala County ROW Mowing",
+      "null" : "0",
+      "top" : [ {
+        "item" : "CapEx-C - Holly Street to US 290 / SH 71",
+        "count" : "4698"
+      }, {
+        "item" : "US 90: 0024-07-059; WF",
+        "count" : "4495"
+      }, {
+        "item" : "IH 30 Canyon from IH 35E to IH 45",
+        "count" : "3892"
+      }, {
+        "item" : "SL 360 AT COURTYARD DRIVE",
+        "count" : "3825"
+      }, {
+        "item" : "IH 35 NEX South: 0017-10-292; WF.",
+        "count" : "3567"
+      }, {
+        "item" : "SH 6 F:SH 21 T:BS-6R S - WF",
+        "count" : "3339"
+      }, {
+        "item" : "SL 1604: 2452-03-087; WF",
+        "count" : "3248"
+      }, {
+        "item" : "IH20,US259-SH31,LEINTCH",
+        "count" : "2984"
+      }, {
+        "item" : "IH 35 from N of FM 455 to N of View Rd",
+        "count" : "2973"
+      }, {
+        "item" : "SH 71 - TRAVIS C/L to E. of TUCKER HILL",
+        "count" : "2958"
+      }, {
+        "item" : "WF | US 190 | LAMPASAS CL | CLARK RD",
+        "count" : "2906"
+      }, {
+        "item" : "SH 95 from SL 230 to South of FM 535",
+        "count" : "2884"
+      }, {
+        "item" : "US 190 F:BRAZOS CO LN T:1 Mi E OF FM 39",
+        "count" : "2699"
+      }, {
+        "item" : "IH 35E AT MAYHILL ROAD.",
+        "count" : "2665"
+      }, {
+        "item" : "US 183 from RM 1431 to AVERY RANCH BLVD.",
+        "count" : "2442"
+      }, {
+        "item" : "US 83/84 Y INTERCHANGE",
+        "count" : "2426"
+      }, {
+        "item" : "IH 35E AT CORPORATE DRIVE.",
+        "count" : "2344"
+      }, {
+        "item" : "US 77 WIDEN ROAD - ADD LANES 2309",
+        "count" : "2109"
+      }, {
+        "item" : "N/S East Drainage Tunnel",
+        "count" : "2072"
+      }, {
+        "item" : "IH 10 WIDEN FREEWAY 2309",
+        "count" : "2066"
+      } ],
+      "smallest" : "0017-08, IH35 SBML",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693186,
+    "name" : "PROJECT NUMBER",
+    "dataTypeName" : "text",
+    "description" : "Number assigned to the project for identification purposes to track funds based on State Project or Federal Project.",
+    "fieldName" : "project_number",
+    "position" : 32,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775342,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "TMC - A00218552",
+      "null" : "0",
+      "top" : [ {
+        "item" : "F 2024(833)",
+        "count" : "4698"
+      }, {
+        "item" : "C 24-7-59",
+        "count" : "4495"
+      }, {
+        "item" : "F 2025(365)",
+        "count" : "3892"
+      }, {
+        "item" : "F 2026(116)",
+        "count" : "3825"
+      }, {
+        "item" : "F 2025(732)",
+        "count" : "3567"
+      }, {
+        "item" : "F 2025(274)",
+        "count" : "3339"
+      }, {
+        "item" : "F 2B24(168)",
+        "count" : "3248"
+      }, {
+        "item" : "F 2024(527)",
+        "count" : "3207"
+      }, {
+        "item" : "C 495-7-74",
+        "count" : "2984"
+      }, {
+        "item" : "F 2025(609)",
+        "count" : "2973"
+      }, {
+        "item" : "NH 2B20(290)",
+        "count" : "2936"
+      }, {
+        "item" : "F 2B25(189)",
+        "count" : "2906"
+      }, {
+        "item" : "C 323-1-28",
+        "count" : "2884"
+      }, {
+        "item" : "F 2025(346)",
+        "count" : "2785"
+      }, {
+        "item" : "F 2025(801)",
+        "count" : "2665"
+      }, {
+        "item" : "F 2024(944)",
+        "count" : "2549"
+      }, {
+        "item" : "STP 2B23(127)MM",
+        "count" : "2442"
+      }, {
+        "item" : "C 34-1-130",
+        "count" : "2426"
+      }, {
+        "item" : "F 2024(845)",
+        "count" : "2352"
+      }, {
+        "item" : "STP 2B24(253)MM",
+        "count" : "2239"
+      } ],
+      "smallest" : "BOR 2002(633)",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693189,
+    "name" : "PROJECT TYPE",
+    "dataTypeName" : "text",
+    "description" : "These are Construction, Non-Let, Special, Transfer, Maintenance and Other Project types.",
+    "fieldName" : "project_type",
+    "position" : 33,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775345,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "Maintenance",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Construction",
+        "count" : "794376"
+      }, {
+        "item" : "Maintenance",
+        "count" : "195169"
+      } ],
+      "smallest" : "Construction",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693168,
+    "name" : "SEALED ENGINEER'S ESTIMATE CONTRACT",
+    "dataTypeName" : "number",
+    "description" : "Indicates the sealed engineer's estimate for the entire contract.",
+    "fieldName" : "sealed_engineer_s_estimate",
+    "position" : 34,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775325,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "795333910.79",
+      "null" : "0",
+      "top" : [ {
+        "item" : "148315886.72",
+        "count" : "4783"
+      }, {
+        "item" : "564497404.26",
+        "count" : "4698"
+      }, {
+        "item" : "69364953.47",
+        "count" : "4036"
+      }, {
+        "item" : "795333910.79",
+        "count" : "3911"
+      }, {
+        "item" : "596100341.59",
+        "count" : "3784"
+      }, {
+        "item" : "279877583.81",
+        "count" : "3567"
+      }, {
+        "item" : "127915646.28",
+        "count" : "3277"
+      }, {
+        "item" : "158644826.69",
+        "count" : "3248"
+      }, {
+        "item" : "67216534.77",
+        "count" : "3207"
+      }, {
+        "item" : "267003508.61",
+        "count" : "3186"
+      }, {
+        "item" : "411634329.15",
+        "count" : "3165"
+      }, {
+        "item" : "220422253.24",
+        "count" : "2984"
+      }, {
+        "item" : "167578105.3",
+        "count" : "2973"
+      }, {
+        "item" : "202715257.6",
+        "count" : "2915"
+      }, {
+        "item" : "17087049.98",
+        "count" : "2884"
+      }, {
+        "item" : "147373180.67",
+        "count" : "2665"
+      }, {
+        "item" : "84918828.81",
+        "count" : "2566"
+      }, {
+        "item" : "490716770.28",
+        "count" : "2549"
+      }, {
+        "item" : "126574851.23",
+        "count" : "2442"
+      }, {
+        "item" : "188570914.69",
+        "count" : "2423"
+      } ],
+      "smallest" : "0.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605693182,
+    "name" : "SEALED ENGINEER'S ESTIMATE PROJECT",
+    "dataTypeName" : "number",
+    "description" : "Indicates the sealed engineer's estimate for the project.",
+    "fieldName" : "sealed_engineer_s_estimate_1",
+    "position" : 35,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775339,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "739259135.79",
+      "null" : "0",
+      "top" : [ {
+        "item" : "564497404.26",
+        "count" : "4698"
+      }, {
+        "item" : "125755685.47",
+        "count" : "4495"
+      }, {
+        "item" : "739259135.79",
+        "count" : "3892"
+      }, {
+        "item" : "65156317.97",
+        "count" : "3825"
+      }, {
+        "item" : "279877583.81",
+        "count" : "3567"
+      }, {
+        "item" : "493553755.02",
+        "count" : "3339"
+      }, {
+        "item" : "158644826.69",
+        "count" : "3248"
+      }, {
+        "item" : "220422253.24",
+        "count" : "2984"
+      }, {
+        "item" : "167578105.3",
+        "count" : "2973"
+      }, {
+        "item" : "41801243.0",
+        "count" : "2958"
+      }, {
+        "item" : "105692038.18",
+        "count" : "2906"
+      }, {
+        "item" : "17087049.98",
+        "count" : "2884"
+      }, {
+        "item" : "54031357.67",
+        "count" : "2699"
+      }, {
+        "item" : "147373180.67",
+        "count" : "2665"
+      }, {
+        "item" : "126574851.23",
+        "count" : "2442"
+      }, {
+        "item" : "66319558.15",
+        "count" : "2426"
+      }, {
+        "item" : "97956620.86",
+        "count" : "2344"
+      }, {
+        "item" : "114481796.41",
+        "count" : "2109"
+      }, {
+        "item" : "205681958.72",
+        "count" : "2072"
+      }, {
+        "item" : "143435436.6",
+        "count" : "2066"
+      } ],
+      "smallest" : "0.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605693141,
+    "name" : "SHORT DESCRIPTION",
+    "dataTypeName" : "text",
+    "description" : "Short description of the project.",
+    "fieldName" : "short_description",
+    "position" : 36,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775298,
+    "cachedContents" : {
+      "non_null" : "989498",
+      "largest" : "WINTER WEATHER MATERIAL",
+      "null" : "47",
+      "top" : [ {
+        "item" : "Bridge Replacement",
+        "count" : "102873"
+      }, {
+        "item" : "Hazard Elimination & Safety",
+        "count" : "81339"
+      }, {
+        "item" : "Widen Road - Add Lanes",
+        "count" : "76585"
+      }, {
+        "item" : "Rehabilitate Existing Roadway",
+        "count" : "58975"
+      }, {
+        "item" : "Surfacing/Roadway Restoration",
+        "count" : "44734"
+      }, {
+        "item" : "Highway Improvement",
+        "count" : "36703"
+      }, {
+        "item" : "Bridge Maintenance",
+        "count" : "32832"
+      }, {
+        "item" : "Resurface Roadway",
+        "count" : "31577"
+      }, {
+        "item" : "Preventive Maintenance",
+        "count" : "28874"
+      }, {
+        "item" : "Traffic Signal Improvements",
+        "count" : "28772"
+      }, {
+        "item" : "Construct Pedestrian Infrastructure",
+        "count" : "25934"
+      }, {
+        "item" : "METAL BEAM GUARD FENCE REPAIR",
+        "count" : "25347"
+      }, {
+        "item" : "Seal Coat",
+        "count" : "21663"
+      }, {
+        "item" : "Install Traffic Signal",
+        "count" : "17186"
+      }, {
+        "item" : "Widen Road - Add Shoulders",
+        "count" : "15304"
+      }, {
+        "item" : "BRIDGE PREVENTATIVE MAINTENANCE",
+        "count" : "15191"
+      }, {
+        "item" : "Intersection Improvements With Right And/Or Left Turn Lanes",
+        "count" : "12988"
+      }, {
+        "item" : "Construct New Roadway Lanes",
+        "count" : "12368"
+      }, {
+        "item" : "Construct Bridge",
+        "count" : "12314"
+      }, {
+        "item" : "Widen Road - Add Lanes And Shoulders",
+        "count" : "11970"
+      } ],
+      "smallest" : "ACP OVERLAY",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693176,
+    "name" : "SPEC BOOK YEAR",
+    "dataTypeName" : "number",
+    "description" : "Indicates the year of the Spec Book. Spec Books are release every ten years.",
+    "fieldName" : "spec_book_year",
+    "position" : 37,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775333,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "2024",
+      "null" : "0",
+      "top" : [ {
+        "item" : "2024",
+        "count" : "630906"
+      }, {
+        "item" : "2014",
+        "count" : "358639"
+      } ],
+      "smallest" : "2014",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605693190,
+    "name" : "SPECIFICATION CODE",
+    "dataTypeName" : "number",
+    "description" : "Specification Codes is the first 3-4 digits of Bid Codes to identify general groups of bid items used to build a roadway or construction project.",
+    "fieldName" : "specification_code",
+    "position" : 38,
+    "renderTypeName" : "number",
+    "tableColumnId" : 156775346,
+    "cachedContents" : {
+      "non_null" : "984069",
+      "largest" : "9606.0",
+      "null" : "5476",
+      "top" : [ {
+        "item" : "666.0",
+        "count" : "94969"
+      }, {
+        "item" : "506.0",
+        "count" : "40396"
+      }, {
+        "item" : "662.0",
+        "count" : "32138"
+      }, {
+        "item" : "644.0",
+        "count" : "28817"
+      }, {
+        "item" : "500.0",
+        "count" : "20895"
+      }, {
+        "item" : "677.0",
+        "count" : "20814"
+      }, {
+        "item" : "432.0",
+        "count" : "18613"
+      }, {
+        "item" : "672.0",
+        "count" : "18425"
+      }, {
+        "item" : "668.0",
+        "count" : "18099"
+      }, {
+        "item" : "505.0",
+        "count" : "17029"
+      }, {
+        "item" : "658.0",
+        "count" : "16391"
+      }, {
+        "item" : "678.0",
+        "count" : "15886"
+      }, {
+        "item" : "540.0",
+        "count" : "15726"
+      }, {
+        "item" : "467.0",
+        "count" : "15027"
+      }, {
+        "item" : "104.0",
+        "count" : "14983"
+      }, {
+        "item" : "682.0",
+        "count" : "14848"
+      }, {
+        "item" : "502.0",
+        "count" : "14502"
+      }, {
+        "item" : "618.0",
+        "count" : "12838"
+      }, {
+        "item" : "496.0",
+        "count" : "12586"
+      }, {
+        "item" : "164.0",
+        "count" : "12355"
+      } ],
+      "smallest" : "100.0",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : {
+      "decimalSeparator" : ".",
+      "groupSeparator" : ","
+    }
+  }, {
+    "id" : 605693194,
+    "name" : "STATE PROJECT NUMBER",
+    "dataTypeName" : "text",
+    "description" : "Number assigned to the State funded projects for identification purposes to track state fundings.",
+    "fieldName" : "state_project_number",
+    "position" : 39,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775348,
+    "cachedContents" : {
+      "non_null" : "430778",
+      "largest" : "TMC - A00218552",
+      "null" : "558767",
+      "top" : [ {
+        "item" : "C 24-7-59",
+        "count" : "4495"
+      }, {
+        "item" : "C 495-7-74",
+        "count" : "2984"
+      }, {
+        "item" : "C 323-1-28",
+        "count" : "2884"
+      }, {
+        "item" : "C 34-1-130",
+        "count" : "2426"
+      }, {
+        "item" : "C 3510-6-27",
+        "count" : "2045"
+      }, {
+        "item" : "C 47-18-88",
+        "count" : "1794"
+      }, {
+        "item" : "C 327-9-2",
+        "count" : "1772"
+      }, {
+        "item" : "C 2588-1-22",
+        "count" : "1601"
+      }, {
+        "item" : "C 27-7-47",
+        "count" : "1580"
+      }, {
+        "item" : "C 271-7-326",
+        "count" : "1545"
+      }, {
+        "item" : "CC 3510-5-50",
+        "count" : "1524"
+      }, {
+        "item" : "C 1209-1-30",
+        "count" : "1509"
+      }, {
+        "item" : "C 1068-1-214",
+        "count" : "1489"
+      }, {
+        "item" : "C 918-00-490",
+        "count" : "1481"
+      }, {
+        "item" : "C 5-14-94",
+        "count" : "1472"
+      }, {
+        "item" : "C 1133-2-30",
+        "count" : "1412"
+      }, {
+        "item" : "C 1161-2-14",
+        "count" : "1276"
+      }, {
+        "item" : "RMC - 646315001",
+        "count" : "1222"
+      }, {
+        "item" : "C 177-11-161",
+        "count" : "1215"
+      }, {
+        "item" : "C 2746-1-9",
+        "count" : "1213"
+      } ],
+      "smallest" : "BPM - 638899001",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605692922,
+    "name" : "SPECIFICATION DESCRIPTION",
+    "dataTypeName" : "text",
+    "description" : "Full description for Specification Codes to identify general groups of bid items used to build a roadway or construction project.",
+    "fieldName" : "specification_description",
+    "position" : 40,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775259,
+    "cachedContents" : {
+      "non_null" : "984065",
+      "largest" : "ZINC-COATED STEEL WIRE STRAND",
+      "null" : "5480",
+      "top" : [ {
+        "item" : "RETROREFLECTORIZED PAVEMENT MARKINGS",
+        "count" : "94969"
+      }, {
+        "item" : "TEMPORARY EROSION, SEDIMENTATION, AND ENVIRONMENTAL CONTROLS",
+        "count" : "40396"
+      }, {
+        "item" : "WORK ZONE PAVEMENT MARKINGS",
+        "count" : "32138"
+      }, {
+        "item" : "SMALL ROADSIDE SIGN ASSEMBLIES",
+        "count" : "28960"
+      }, {
+        "item" : "MOBILIZATION",
+        "count" : "20895"
+      }, {
+        "item" : "ELIMINATING EXISTING PAVEMENT MARKINGS AND MARKERS",
+        "count" : "20814"
+      }, {
+        "item" : "RIPRAP",
+        "count" : "18613"
+      }, {
+        "item" : "RAISED PAVEMENT MARKERS",
+        "count" : "18425"
+      }, {
+        "item" : "TRUCK-MOUNTED ATTENUATOR (TMA) AND TRAILER ATTENUATOR (TA)",
+        "count" : "17029"
+      }, {
+        "item" : "DELINEATOR AND OBJECT MARKER ASSEMBLIES",
+        "count" : "16391"
+      }, {
+        "item" : "PAVEMENT SURFACE PREPARATION FOR MARKINGS",
+        "count" : "15886"
+      }, {
+        "item" : "METAL BEAM GUARD FENCE",
+        "count" : "15726"
+      }, {
+        "item" : "SAFETY END TREATMENT",
+        "count" : "15027"
+      }, {
+        "item" : "REMOVING CONCRETE",
+        "count" : "14983"
+      }, {
+        "item" : "VEHICLE AND PEDESTRIAN SIGNAL HEADS",
+        "count" : "14848"
+      }, {
+        "item" : "BARRICADES, SIGNS, AND TRAFFIC HANDLING",
+        "count" : "14502"
+      }, {
+        "item" : "CONDUIT",
+        "count" : "12838"
+      }, {
+        "item" : "PREFABRICATED PAVEMENT MARKINGS AND RUMBLE STRIPS",
+        "count" : "12792"
+      }, {
+        "item" : "REMOVING STRUCTURES",
+        "count" : "12586"
+      }, {
+        "item" : "SEEDING FOR EROSION CONTROL",
+        "count" : "12355"
+      } ],
+      "smallest" : "5 GHZ ETHERNET RADIO",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693198,
+    "name" : "UTILITY ID",
+    "dataTypeName" : "text",
+    "description" : "Indicates unique system generated ID code for the utility.",
+    "fieldName" : "utility_id",
+    "position" : 41,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775351,
+    "cachedContents" : {
+      "non_null" : "1643",
+      "largest" : "U00025746",
+      "null" : "987902",
+      "top" : [ {
+        "item" : "U00015007",
+        "count" : "162"
+      }, {
+        "item" : "U00001377",
+        "count" : "141"
+      }, {
+        "item" : "U00012526",
+        "count" : "85"
+      }, {
+        "item" : "U00019963",
+        "count" : "75"
+      }, {
+        "item" : "U00014808",
+        "count" : "72"
+      }, {
+        "item" : "U00020375",
+        "count" : "69"
+      }, {
+        "item" : "U00007768",
+        "count" : "68"
+      }, {
+        "item" : "U00019000",
+        "count" : "61"
+      }, {
+        "item" : "U00014551",
+        "count" : "57"
+      }, {
+        "item" : "U00013026",
+        "count" : "54"
+      }, {
+        "item" : "U00020475",
+        "count" : "51"
+      }, {
+        "item" : "U00016642",
+        "count" : "50"
+      }, {
+        "item" : "U00016753",
+        "count" : "47"
+      }, {
+        "item" : "U00020544",
+        "count" : "42"
+      }, {
+        "item" : "U00006774",
+        "count" : "37"
+      }, {
+        "item" : "U00015027",
+        "count" : "32"
+      }, {
+        "item" : "U00014989",
+        "count" : "28"
+      }, {
+        "item" : "U00014609",
+        "count" : "26"
+      }, {
+        "item" : "U00019960",
+        "count" : "26"
+      }, {
+        "item" : "U00019234",
+        "count" : "25"
+      } ],
+      "smallest" : "U00001377",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  }, {
+    "id" : 605693184,
+    "name" : "VENDOR NAME",
+    "dataTypeName" : "text",
+    "description" : "The vendor name for the bid.",
+    "fieldName" : "vendor_name",
+    "position" : 42,
+    "renderTypeName" : "text",
+    "tableColumnId" : 156775341,
+    "cachedContents" : {
+      "non_null" : "989545",
+      "largest" : "ZACK BURKETT CO.",
+      "null" : "0",
+      "top" : [ {
+        "item" : "Txdot Engineer's Estimate",
+        "count" : "251825"
+      }, {
+        "item" : "TEXAS MATERIALS GROUP, INC.",
+        "count" : "25067"
+      }, {
+        "item" : "WEBBER, LLC",
+        "count" : "19124"
+      }, {
+        "item" : "GREY SKY CONSTRUCTION LLC",
+        "count" : "13886"
+      }, {
+        "item" : "HUNTER INDUSTRIES, LTD.",
+        "count" : "13544"
+      }, {
+        "item" : "CK NEWBERRY, LLC",
+        "count" : "12038"
+      }, {
+        "item" : "JAMES CONSTRUCTION GROUP, LLC",
+        "count" : "11820"
+      }, {
+        "item" : "RAGLE CONSTRUCTION, INC.",
+        "count" : "11587"
+      }, {
+        "item" : "A. L. HELMCAMP, INC.",
+        "count" : "11111"
+      }, {
+        "item" : "FNH CONSTRUCTION, LLC",
+        "count" : "10679"
+      }, {
+        "item" : "BIG CREEK CONSTRUCTION, LTD.",
+        "count" : "9130"
+      }, {
+        "item" : "PULICE CONSTRUCTION, INC.",
+        "count" : "8621"
+      }, {
+        "item" : "STX CIVIL",
+        "count" : "8422"
+      }, {
+        "item" : "GARRET SHIELDS INFRASTRUCTURE",
+        "count" : "8355"
+      }, {
+        "item" : "C. E. BARKER, LTD.",
+        "count" : "8352"
+      }, {
+        "item" : "KNIFE RIVER CORPORATION - SOUTH",
+        "count" : "8345"
+      }, {
+        "item" : "E-Z BEL CONSTRUCTION, LLC",
+        "count" : "7988"
+      }, {
+        "item" : "AUSTIN BRIDGE & ROAD SERVICES, LP",
+        "count" : "7501"
+      }, {
+        "item" : "ED BELL CONSTRUCTION COMPANY",
+        "count" : "7260"
+      }, {
+        "item" : "POSILLICO CIVIL, INC.",
+        "count" : "6882"
+      } ],
+      "smallest" : "12TWELVE ROAD AND BRIDGE LLC",
+      "count" : "989545",
+      "cardinality" : "989545"
+    },
+    "format" : { }
+  } ],
+  "grants" : [ {
+    "inherited" : false,
+    "type" : "viewer",
+    "flags" : [ "public" ]
+  } ],
+  "metadata" : {
+    "custom_fields" : {
+      "Dataset Category" : {
+        "Agency" : "Texas Department of Transportation",
+        "Category Tile" : "Transportation"
+      },
+      "Publishing Information" : {
+        "Update Frequency" : "Multiple per day"
+      }
+    },
+    "availableDisplayTypes" : [ "table", "fatrow", "page" ]
+  },
+  "owner" : {
+    "id" : "3zty-g6tt",
+    "displayName" : "Carrissa Cone",
+    "profileImageUrlLarge" : "/api/users/3zty-g6tt/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/3zty-g6tt/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/3zty-g6tt/profile_images/TINY",
+    "screenName" : "Carrissa Cone",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "query" : { },
+  "rights" : [ "read" ],
+  "tableAuthor" : {
+    "id" : "3zty-g6tt",
+    "displayName" : "Carrissa Cone",
+    "profileImageUrlLarge" : "/api/users/3zty-g6tt/profile_images/LARGE",
+    "profileImageUrlMedium" : "/api/users/3zty-g6tt/profile_images/THUMB",
+    "profileImageUrlSmall" : "/api/users/3zty-g6tt/profile_images/TINY",
+    "screenName" : "Carrissa Cone",
+    "type" : "interactive",
+    "flags" : [ "acceptedEula", "mayBeStoriesCoOwner" ]
+  },
+  "flags" : [ "default", "ownerMayBeContacted", "restorable", "restorePossibleForType" ]
+}

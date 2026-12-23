@@ -152,6 +152,44 @@ header {
   border-color: var(--blue);
   box-shadow: 0 0 0 3px rgba(37,99,235,.1);
 }
+.fld input[type="number"] {
+  width: 100%; background: var(--surface2);
+  border: 1.5px solid var(--border); border-radius: 6px;
+  color: var(--text); font-family: var(--sans); font-size: 13px;
+  padding: 9px 12px; outline: none;
+  transition: border-color .15s, box-shadow .15s;
+}
+.fld input[type="number"]:focus {
+  border-color: var(--blue); box-shadow: 0 0 0 3px rgba(37,99,235,.1);
+}
+
+/* mode switch */
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+}
+.mode-switch {
+  display: flex; gap: 4px; margin: 16px 20px 0; padding: 4px; min-width: 0; flex-shrink: 0;
+  background: var(--surface3); border: 1px solid var(--border); border-radius: 9px;
+}
+.mode-switch input { position: absolute; opacity: 0; pointer-events: none; }
+.mode-switch label {
+  flex: 1; text-align: center; padding: 8px 10px; border-radius: 6px;
+  font-family: var(--display); font-size: 12px; font-weight: 600;
+  color: var(--text2); cursor: pointer; letter-spacing: .02em;
+  transition: background .15s, color .15s;
+}
+.mode-switch label:hover { color: var(--navy); }
+.mode-switch input:checked + label {
+  background: var(--surface); color: var(--navy);
+  box-shadow: 0 1px 3px rgba(15,23,42,.12);
+}
+.mode-switch input:focus-visible + label {
+  outline: 2px solid var(--blue); outline-offset: 2px;
+}
+body[data-mode="interstate"] .mode-distribution { display: none; }
+body:not([data-mode="interstate"]) .mode-interstate { display: none; }
+body[data-mode="interstate"] .tabbar button:not([data-tab="estimate"]) { display: none; }
 .fld .hint { font-size: 11px; color: var(--text3); margin-top: 4px; }
 
 /* sliders */

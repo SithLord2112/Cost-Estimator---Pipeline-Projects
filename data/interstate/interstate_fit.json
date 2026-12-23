@@ -1,0 +1,16 @@
+{
+ "target": "ln(Est_Cost_adjusted)",
+ "n": 206,
+ "r2": 0.774,
+ "baseline_region": "Northeast",
+ "coefficients": {
+  "intercept": -1.8626,
+  "ln_miles": 0.5858,
+  "ln_diameter": 1.5065,
+  "West": -0.5924,
+  "Southwest": -0.7719,
+  "Central": -0.5143,
+  "Midwest": -0.5581,
+  "Southeast": -0.3597
+ }
+}
