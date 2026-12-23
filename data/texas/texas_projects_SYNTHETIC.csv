@@ -1,0 +1,441 @@
+Project Type,City,District,Pipe length - Ft.,Pipe Diameter (inches),No. Of Digs,No. Of Valves,Actuals,Contingency - MGMT Reserve,Year_Awarded,SYNTHETIC
+Abandonment,Sugar Land,Gulf Coast,1292,8,3,1,207365,49858,2023,True
+Hydrotest,Midland,Permian Basin,2016,10,2,2,178368,53510,2023,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,2710,12,10,2,262549,6419,2025,True
+Service Replacement,Baytown,Gulf Coast,164,0.5,5,3,201089,60327,2021,True
+Service Replacement,Houston,Gulf Coast,397,4,4,1,175540,34649,2021,True
+Pipe Replacement,Laredo,South & Central Texas,1009,24,12,5,191104,20376,2024,True
+Service Pressure Test,Beaumont,Gulf Coast,234,2,7,2,200303,60091,2023,True
+Pipe Replacement,Galveston,Gulf Coast,1255,4,3,5,234486,9462,2024,True
+Pipe Replacement,Sugar Land,Gulf Coast,2386,8,7,1,187926,46802,2021,True
+Pipe Replacement,Houston,Gulf Coast,2042,8,5,3,228270,37059,2023,True
+Service Replacement,Odessa,Permian Basin,267,0.5,4,4,173755,20806,2023,True
+Service Pressure Test,Houston,Gulf Coast,612,1,1,4,212742,63823,2022,True
+Service Replacement,Galveston,Gulf Coast,160,4,2,3,229447,29587,2021,True
+Pipe Replacement,Arlington,DFW Metroplex,2464,30,11,3,183265,24352,2021,True
+Pipe Replacement,Plano,DFW Metroplex,808,4,8,5,156644,29331,2021,True
+Service Pressure Test,Houston,Gulf Coast,305,2,5,5,158376,41238,2021,True
+Pipe Replacement,Corpus Christi,South & Central Texas,2945,20,9,4,239484,24939,2022,True
+Pipe Replacement,Midland,Permian Basin,2533,36,4,3,188788,37397,2022,True
+Service Pressure Test,Laredo,South & Central Texas,557,0.5,7,5,206715,62014,2024,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,2070,16,13,2,226819,68046,2025,True
+Hydrotest,McAllen,South & Central Texas,2570,10,14,3,214128,64238,2025,True
+Pipe Replacement,Odessa,Permian Basin,327,6,3,4,312383,39468,2025,True
+Hydrotest,Sugar Land,Gulf Coast,5466,36,8,2,169962,18889,2023,True
+Pipe Replacement,Odessa,Permian Basin,2147,12,11,3,202949,17775,2025,True
+Service Replacement,Amarillo,Panhandle & South Plains,246,4,5,3,220382,66115,2022,True
+Pipe Replacement,Houston,Gulf Coast,967,36,14,5,201759,10132,2021,True
+Pipe Installation,Odessa,Permian Basin,394,10,5,3,206369,39080,2023,True
+Pipe Replacement,Plano,DFW Metroplex,1924,6,12,1,183751,12887,2023,True
+Pipe Replacement,San Antonio,South & Central Texas,1449,36,3,1,179290,41461,2022,True
+Service Pressure Test,Odessa,Permian Basin,234,2,7,2,207172,62152,2022,True
+Hydrotest,Corpus Christi,South & Central Texas,5490,4,13,3,237398,12774,2024,True
+Pipe Replacement,Baytown,Gulf Coast,2533,36,4,3,222862,44146,2024,True
+Hydrotest,Tyler,East Texas,5192,16,9,3,218166,34211,2025,True
+Pipe Replacement,Tyler,East Texas,622,8,3,1,221192,12550,2022,True
+Service Pressure Test,Amarillo,Panhandle & South Plains,84,1,5,4,155988,46796,2022,True
+Pipe Installation,Baytown,Gulf Coast,394,10,5,3,317180,60064,2025,True
+Hydrotest,Victoria,South & Central Texas,3512,36,11,3,204263,17746,2021,True
+Hydrotest,Fort Worth,DFW Metroplex,5922,6,8,4,199275,59782,2021,True
+Hydrotest,Beaumont,Gulf Coast,4443,4,5,3,267559,37075,2025,True
+Pipe Installation,Odessa,Permian Basin,706,8,3,1,203529,10974,2024,True
+Service Pressure Test,Tyler,East Texas,369,2,3,4,220196,65636,2025,True
+Pipe Replacement,Arlington,DFW Metroplex,2147,12,11,3,204686,17927,2023,True
+Pipe Replacement,Beaumont,Gulf Coast,1697,24,7,2,224592,34132,2022,True
+Hydrotest,Odessa,Permian Basin,3202,4,11,5,162747,14519,2021,True
+Hydrotest,Austin,South & Central Texas,2635,16,6,5,237992,71398,2022,True
+Hydrotest,Houston,Gulf Coast,888,10,7,2,199083,29401,2024,True
+Pipe Replacement,Midland,Permian Basin,1360,30,8,2,213036,28047,2025,True
+Hydrotest,Amarillo,Panhandle & South Plains,4837,8,7,4,198138,36810,2023,True
+Hydrotest,Arlington,DFW Metroplex,2385,4,14,4,231861,50744,2023,True
+Service Pressure Test,Arlington,DFW Metroplex,424,2,3,5,227597,59280,2025,True
+Hydrotest,Houston,Gulf Coast,1668,6,7,2,207486,26380,2024,True
+Pipe Replacement,Odessa,Permian Basin,2253,30,14,3,212122,23411,2022,True
+Pipe Replacement,Baytown,Gulf Coast,2160,16,3,3,259204,25287,2025,True
+Pipe Replacement,Corpus Christi,South & Central Texas,1946,6,9,2,240466,45046,2024,True
+Service Replacement,Sugar Land,Gulf Coast,391,0.5,3,5,192704,55897,2022,True
+Pipe Installation,Amarillo,Panhandle & South Plains,2313,24,7,2,194218,26642,2022,True
+Pipe Replacement,Arlington,DFW Metroplex,366,12,7,2,227988,12793,2023,True
+Service Pressure Test,Houston,Gulf Coast,461,6,3,3,189887,56966,2024,True
+Hydrotest,Longview,East Texas,4429,12,2,1,259112,23806,2025,True
+Service Pressure Test,Amarillo,Panhandle & South Plains,305,2,5,5,245304,63872,2024,True
+Hydrotest,Fort Worth,DFW Metroplex,4532,36,10,4,230424,24321,2024,True
+Pipe Replacement,Midland,Permian Basin,2385,4,11,2,223381,22493,2022,True
+Service Replacement,Houston,Gulf Coast,332,6,6,3,180173,54052,2024,True
+Service Replacement,Longview,East Texas,148,0.5,5,5,184228,55268,2025,True
+Pipe Replacement,Odessa,Permian Basin,1877,6,13,4,225164,28413,2025,True
+Hydrotest,Midland,Permian Basin,5160,12,6,5,218071,12302,2025,True
+Hydrotest,Odessa,Permian Basin,3261,12,6,2,258964,28766,2023,True
+Pipe Replacement,Tyler,East Texas,2070,16,13,2,209319,62796,2023,True
+Hydrotest,Odessa,Permian Basin,2095,24,6,2,208783,17648,2022,True
+Service Replacement,Amarillo,Panhandle & South Plains,322,6,3,1,221776,66104,2023,True
+Hydrotest,Sugar Land,Gulf Coast,4105,4,12,4,208919,28851,2024,True
+Hydrotest,Lubbock,Panhandle & South Plains,3202,4,11,5,195448,17437,2021,True
+Service Replacement,Beaumont,Gulf Coast,307,4,1,3,186997,40483,2022,True
+Pipe Replacement,Victoria,South & Central Texas,1877,6,13,4,225365,28439,2025,True
+Pipe Replacement,Laredo,South & Central Texas,840,12,10,5,214467,19718,2022,True
+Pipe Replacement,Longview,East Texas,2245,24,10,2,232752,22215,2025,True
+Pipe Replacement,McAllen,South & Central Texas,2684,20,4,3,190332,57100,2024,True
+Hydrotest,San Antonio,South & Central Texas,4837,8,7,4,233210,43325,2025,True
+Pipe Replacement,Laredo,South & Central Texas,613,24,11,4,207094,12175,2024,True
+Service Replacement,Amarillo,Panhandle & South Plains,216,0.5,7,3,192439,54822,2022,True
+Pipe Replacement,Baytown,Gulf Coast,1449,36,3,1,195109,45119,2023,True
+Hydrotest,Plano,DFW Metroplex,3261,12,6,2,203130,22564,2024,True
+Service Replacement,Plano,DFW Metroplex,102,2,7,1,172615,51784,2021,True
+Pipe Replacement,Dallas,DFW Metroplex,656,12,6,3,217787,9631,2024,True
+Pipe Replacement,Fort Worth,DFW Metroplex,1858,16,2,2,258585,31228,2025,True
+Service Replacement,Sugar Land,Gulf Coast,317,4,6,1,229604,68881,2025,True
+Hydrotest,Dallas,DFW Metroplex,4829,4,12,4,260006,23158,2023,True
+Pipe Replacement,Dallas,DFW Metroplex,909,6,6,5,251843,46171,2025,True
+Service Replacement,Arlington,DFW Metroplex,243,6,5,2,164226,49268,2023,True
+Pipe Replacement,Laredo,South & Central Texas,1566,12,9,2,166921,10780,2024,True
+Service Pressure Test,San Antonio,South & Central Texas,84,1,5,4,175347,52604,2024,True
+Hydrotest,Houston,Gulf Coast,3565,16,4,2,240079,12116,2022,True
+Pipe Replacement,Victoria,South & Central Texas,2582,12,11,2,277010,44500,2021,True
+Service Pressure Test,Galveston,Gulf Coast,780,2,3,2,158655,47596,2021,True
+Service Replacement,Sugar Land,Gulf Coast,70,0.5,2,4,177503,51769,2025,True
+Hydrotest,Tyler,East Texas,1668,6,7,2,263191,33463,2021,True
+Service Replacement,Arlington,DFW Metroplex,102,2,7,1,194339,58302,2021,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,2704,24,12,1,266391,12855,2022,True
+Pipe Replacement,Victoria,South & Central Texas,2307,10,10,4,296749,13567,2025,True
+Service Replacement,Longview,East Texas,212,4,5,2,184108,55232,2021,True
+Pipe Replacement,Arlington,DFW Metroplex,315,20,5,2,214227,20391,2023,True
+Hydrotest,Beaumont,Gulf Coast,4434,4,9,4,220737,12186,2025,True
+Pipe Installation,Midland,Permian Basin,706,8,3,1,216574,11677,2025,True
+Hydrotest,Beaumont,Gulf Coast,5682,30,12,5,244102,73231,2022,True
+Pipe Replacement,Odessa,Permian Basin,1147,30,4,1,207893,27099,2024,True
+Service Replacement,Beaumont,Gulf Coast,271,6,3,5,191064,57319,2024,True
+Abandonment,Lubbock,Panhandle & South Plains,1292,8,3,1,246233,59203,2025,True
+Service Replacement,Dallas,DFW Metroplex,273,1,6,3,175890,52767,2021,True
+Pipe Replacement,Fort Worth,DFW Metroplex,918,30,13,4,209292,62788,2025,True
+Hydrotest,Arlington,DFW Metroplex,2635,16,6,5,240234,72070,2023,True
+Pipe Replacement,Baytown,Gulf Coast,1618,12,10,3,245077,29617,2024,True
+Service Installation,Sugar Land,Gulf Coast,196,1,2,5,193915,58174,2023,True
+Pipe Replacement,Dallas,DFW Metroplex,2291,10,5,1,188627,13227,2021,True
+Pipe Replacement,Longview,East Texas,1200,20,8,2,212901,43811,2025,True
+Abandonment,Beaumont,Gulf Coast,1428,0.5,6,4,239466,20020,2025,True
+Pipe Replacement,Austin,South & Central Texas,1167,36,7,4,255829,38889,2025,True
+Service Replacement,Plano,DFW Metroplex,307,1,4,4,187539,56262,2021,True
+Pipe Replacement,Tyler,East Texas,560,8,12,4,230987,67093,2022,True
+Pipe Replacement,Longview,East Texas,2160,16,3,3,205078,20006,2024,True
+Pipe Replacement,Beaumont,Gulf Coast,315,20,5,2,236822,22541,2022,True
+Service Replacement,Baytown,Gulf Coast,294,4,1,4,212756,20929,2025,True
+Service Installation,Fort Worth,DFW Metroplex,117,1,3,2,146951,18392,2024,True
+Pipe Replacement,Dallas,DFW Metroplex,366,12,7,2,216661,12157,2022,True
+Pipe Replacement,Arlington,DFW Metroplex,2523,36,11,3,183322,29148,2025,True
+Pipe Replacement,Fort Worth,DFW Metroplex,1298,12,9,2,165998,49799,2024,True
+Service Installation,Plano,DFW Metroplex,135,2,1,2,173641,52092,2021,True
+Pipe Replacement,Arlington,DFW Metroplex,2533,36,4,3,270178,53519,2025,True
+Service Replacement,Odessa,Permian Basin,148,0.5,5,5,202924,60877,2021,True
+Pipe Replacement,Galveston,Gulf Coast,2877,24,5,4,188841,7865,2021,True
+Pipe Replacement,Fort Worth,DFW Metroplex,2729,12,9,1,194935,58480,2025,True
+Pipe Replacement,Sugar Land,Gulf Coast,2214,20,2,2,180585,17347,2021,True
+Pipe Replacement,Victoria,South & Central Texas,2877,24,5,4,203874,8491,2021,True
+Service Pressure Test,Amarillo,Panhandle & South Plains,305,2,5,5,183848,47870,2023,True
+Hydrotest,Sugar Land,Gulf Coast,3231,24,13,4,236588,70976,2024,True
+Pipe Replacement,Plano,DFW Metroplex,1304,4,10,3,203565,31362,2022,True
+Service Replacement,Amarillo,Panhandle & South Plains,210,4,6,2,154377,33742,2023,True
+Pipe Installation,Arlington,DFW Metroplex,394,10,5,3,217462,41180,2025,True
+Pipe Replacement,Plano,DFW Metroplex,1278,10,12,5,261845,47417,2025,True
+Service Replacement,McAllen,South & Central Texas,306,4,7,5,197328,31394,2021,True
+Service Replacement,Fort Worth,DFW Metroplex,334,1,2,4,151084,45325,2021,True
+Hydrotest,Odessa,Permian Basin,2255,24,6,1,206865,62060,2024,True
+Pipe Replacement,Laredo,South & Central Texas,1765,30,8,5,225208,42974,2025,True
+Pipe Replacement,Fort Worth,DFW Metroplex,1309,8,13,4,197467,24529,2021,True
+Service Replacement,Austin,South & Central Texas,116,0.5,5,2,242336,72701,2025,True
+Service Replacement,Galveston,Gulf Coast,94,1,4,3,163006,48902,2021,True
+Pipe Replacement,Houston,Gulf Coast,2304,8,8,2,277071,25874,2023,True
+Pipe Replacement,Midland,Permian Basin,1661,36,12,5,215069,44682,2021,True
+Service Installation,San Antonio,South & Central Texas,94,1,2,1,228695,68608,2022,True
+Service Replacement,Dallas,DFW Metroplex,281,6,7,2,235304,70591,2023,True
+Service Replacement,Midland,Permian Basin,271,6,3,5,197731,59319,2025,True
+Pipe Replacement,Dallas,DFW Metroplex,1200,20,8,2,188393,38768,2025,True
+Service Pressure Test,Beaumont,Gulf Coast,387,2,6,5,178108,53432,2023,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,613,24,11,4,210399,12369,2023,True
+Pipe Replacement,Longview,East Texas,2533,36,4,3,189534,37544,2023,True
+Service Replacement,Arlington,DFW Metroplex,261,0.5,2,4,166065,49820,2022,True
+Service Replacement,Tyler,East Texas,294,4,1,4,192926,18979,2022,True
+Service Replacement,Sugar Land,Gulf Coast,374,2,4,1,187448,51026,2024,True
+Pipe Replacement,McAllen,South & Central Texas,1765,30,8,5,173453,33098,2022,True
+Service Pressure Test,Corpus Christi,South & Central Texas,207,4,4,5,182834,54850,2021,True
+Pipe Replacement,Galveston,Gulf Coast,939,16,5,2,225255,14295,2023,True
+Pipe Replacement,Fort Worth,DFW Metroplex,2099,8,14,3,261267,42243,2025,True
+Pipe Replacement,Sugar Land,Gulf Coast,1298,12,9,2,198034,59410,2021,True
+Pipe Replacement,Sugar Land,Gulf Coast,2307,10,10,4,169315,7741,2022,True
+Pipe Replacement,Galveston,Gulf Coast,1972,20,7,4,199588,5825,2021,True
+Pipe Replacement,Midland,Permian Basin,1990,24,2,2,240559,36576,2024,True
+Pipe Replacement,Longview,East Texas,1932,24,9,4,141419,21039,2022,True
+Service Replacement,San Antonio,South & Central Texas,271,6,3,5,188928,56678,2025,True
+Hydrotest,Sugar Land,Gulf Coast,2456,36,2,1,178272,23361,2024,True
+Hydrotest,Amarillo,Panhandle & South Plains,4264,20,6,5,205261,31717,2024,True
+Pipe Replacement,Galveston,Gulf Coast,918,30,13,4,162583,48775,2024,True
+Pipe Replacement,Arlington,DFW Metroplex,1193,4,14,1,244728,53913,2022,True
+Pipe Replacement,Tyler,East Texas,2704,24,12,1,206530,9966,2022,True
+Service Replacement,Beaumont,Gulf Coast,332,6,6,3,133285,39986,2021,True
+Service Replacement,Fort Worth,DFW Metroplex,151,1,1,5,203113,60934,2023,True
+Pipe Replacement,Austin,South & Central Texas,1877,6,13,4,274382,34624,2025,True
+Service Replacement,Longview,East Texas,289,6,5,5,188653,31455,2025,True
+Service Pressure Test,Austin,South & Central Texas,405,2,2,3,238188,71456,2021,True
+Hydrotest,Dallas,DFW Metroplex,3906,4,3,2,171487,31103,2021,True
+Service Replacement,Tyler,East Texas,296,6,3,3,215636,64691,2025,True
+Pipe Replacement,Houston,Gulf Coast,1618,12,10,3,247499,29910,2024,True
+Pipe Replacement,Dallas,DFW Metroplex,1107,8,9,5,237281,7704,2023,True
+Service Replacement,Plano,DFW Metroplex,334,6,1,5,166285,49886,2023,True
+Pipe Replacement,McAllen,South & Central Texas,1088,10,13,5,261371,31498,2022,True
+Pipe Replacement,Victoria,South & Central Texas,900,6,9,1,257549,13659,2025,True
+Pipe Replacement,Beaumont,Gulf Coast,1858,16,2,2,215307,26002,2025,True
+Service Replacement,Midland,Permian Basin,232,6,4,5,235049,70515,2022,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,1990,24,2,2,215479,32762,2022,True
+Pipe Replacement,Fort Worth,DFW Metroplex,900,6,9,1,195361,10361,2025,True
+Service Replacement,Sugar Land,Gulf Coast,77,6,5,4,214901,27240,2022,True
+Hydrotest,Odessa,Permian Basin,2385,4,14,4,279780,61231,2023,True
+Hydrotest,Odessa,Permian Basin,2156,12,7,2,238609,71583,2025,True
+Pipe Replacement,Longview,East Texas,1255,4,3,5,199728,8059,2023,True
+Service Replacement,Lubbock,Panhandle & South Plains,397,4,4,1,199849,39447,2021,True
+Hydrotest,Odessa,Permian Basin,4429,12,2,1,211472,19429,2025,True
+Pipe Replacement,Arlington,DFW Metroplex,2253,30,14,3,145158,16020,2021,True
+Service Replacement,Baytown,Gulf Coast,271,6,3,5,196481,58944,2023,True
+Pipe Replacement,Odessa,Permian Basin,2214,20,2,2,208054,19986,2023,True
+Pipe Replacement,Tyler,East Texas,2851,4,5,4,248192,74458,2023,True
+Hydrotest,Baytown,Gulf Coast,2255,24,6,1,240578,72173,2023,True
+Service Replacement,Houston,Gulf Coast,325,4,6,4,191011,12547,2025,True
+Hydrotest,Arlington,DFW Metroplex,4471,12,5,5,167318,32375,2023,True
+Hydrotest,Midland,Permian Basin,1177,6,11,2,209053,43184,2024,True
+Hydrotest,Midland,Permian Basin,1232,20,10,5,173520,13195,2022,True
+Pipe Replacement,Odessa,Permian Basin,1864,10,3,3,244152,19282,2023,True
+Pipe Replacement,Arlington,DFW Metroplex,656,12,6,3,240760,10647,2024,True
+Pipe Replacement,San Antonio,South & Central Texas,511,6,12,2,250154,27893,2023,True
+Service Pressure Test,Midland,Permian Basin,451,4,4,1,224300,67290,2024,True
+Pipe Replacement,Midland,Permian Basin,2945,20,9,4,198452,20666,2024,True
+Service Replacement,Galveston,Gulf Coast,324,0.5,5,1,148194,44458,2021,True
+Pipe Installation,Houston,Gulf Coast,2968,24,9,2,254121,76236,2024,True
+Service Pressure Test,Lubbock,Panhandle & South Plains,305,2,5,5,203190,52906,2021,True
+Service Replacement,Lubbock,Panhandle & South Plains,377,0.5,1,3,217619,65286,2023,True
+Pipe Replacement,Odessa,Permian Basin,1200,20,8,2,215051,44253,2022,True
+Pipe Replacement,Galveston,Gulf Coast,1485,10,11,2,236611,9069,2025,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,2147,12,11,3,176046,15419,2022,True
+Pipe Replacement,Galveston,Gulf Coast,1449,36,3,1,158618,36681,2021,True
+Hydrotest,San Antonio,South & Central Texas,2291,24,3,5,237687,9924,2023,True
+Pipe Replacement,McAllen,South & Central Texas,446,30,6,5,159905,45214,2022,True
+Pipe Replacement,Houston,Gulf Coast,2531,16,5,2,264738,61128,2025,True
+Service Replacement,Plano,DFW Metroplex,148,0.5,5,5,197798,59339,2024,True
+Pipe Replacement,Odessa,Permian Basin,2385,4,11,2,223788,22534,2023,True
+Pipe Replacement,Laredo,South & Central Texas,2296,16,3,4,228620,15516,2023,True
+Pipe Replacement,Austin,South & Central Texas,1934,16,11,3,190288,6352,2022,True
+Service Replacement,Midland,Permian Basin,169,6,1,2,162435,40263,2021,True
+Pipe Replacement,Corpus Christi,South & Central Texas,1924,6,12,1,227749,15973,2025,True
+Pipe Replacement,Beaumont,Gulf Coast,2959,30,3,1,206833,24837,2025,True
+Pipe Replacement,Odessa,Permian Basin,1324,36,3,5,225473,16365,2023,True
+Pipe Replacement,Austin,South & Central Texas,1028,10,10,3,208496,22721,2023,True
+Service Pressure Test,Houston,Gulf Coast,207,4,4,5,186935,56080,2023,True
+Pipe Replacement,Odessa,Permian Basin,1167,36,7,4,171015,25996,2025,True
+Pipe Replacement,Plano,DFW Metroplex,2408,16,13,2,194711,36050,2024,True
+Hydrotest,Corpus Christi,South & Central Texas,3367,30,4,2,297303,30506,2025,True
+Hydrotest,Midland,Permian Basin,4529,12,13,2,184888,55466,2023,True
+Pipe Replacement,Houston,Gulf Coast,943,30,14,3,259352,45463,2025,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,1324,36,3,5,211500,15350,2021,True
+Pipe Replacement,Tyler,East Texas,2464,30,11,3,159235,21159,2023,True
+Pipe Replacement,Baytown,Gulf Coast,1234,16,8,3,247167,20851,2025,True
+Service Replacement,Odessa,Permian Basin,315,1,6,4,221134,44277,2024,True
+Pipe Replacement,Beaumont,Gulf Coast,1809,24,7,1,160593,30928,2024,True
+Service Replacement,McAllen,South & Central Texas,397,4,4,1,168218,33203,2021,True
+Service Pressure Test,Baytown,Gulf Coast,207,4,4,5,172014,51604,2025,True
+Hydrotest,Houston,Gulf Coast,2547,10,7,3,318017,41943,2024,True
+Hydrotest,Odessa,Permian Basin,4264,20,6,5,210139,32471,2024,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,1703,24,9,2,229151,17060,2025,True
+Hydrotest,Corpus Christi,South & Central Texas,3231,24,13,4,171387,51416,2021,True
+Service Pressure Test,Arlington,DFW Metroplex,73,4,6,2,215438,64631,2025,True
+Pipe Replacement,Laredo,South & Central Texas,1038,4,12,2,264800,19159,2022,True
+Abandonment,Galveston,Gulf Coast,1172,24,7,1,140959,30895,2024,True
+Hydrotest,Victoria,South & Central Texas,1668,6,7,2,232524,29564,2025,True
+Service Pressure Test,McAllen,South & Central Texas,612,1,1,4,189886,56966,2025,True
+Hydrotest,Dallas,DFW Metroplex,5570,36,7,3,197477,11346,2025,True
+Pipe Replacement,Corpus Christi,South & Central Texas,812,6,13,1,187983,33415,2023,True
+Pipe Replacement,Arlington,DFW Metroplex,617,16,13,3,252576,21104,2023,True
+Pipe Replacement,Baytown,Gulf Coast,901,30,10,2,223241,40441,2024,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,1809,24,7,1,247374,47641,2025,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,1723,16,9,1,199055,59716,2021,True
+Service Replacement,Victoria,South & Central Texas,210,4,6,2,158841,34718,2021,True
+Hydrotest,Odessa,Permian Basin,1380,4,10,5,206523,14334,2025,True
+Pipe Replacement,Laredo,South & Central Texas,967,36,14,5,214763,10785,2025,True
+Service Replacement,Lubbock,Panhandle & South Plains,46,6,1,1,200866,21889,2025,True
+Pipe Replacement,Houston,Gulf Coast,943,30,14,3,181159,31757,2023,True
+Pipe Replacement,Corpus Christi,South & Central Texas,2565,20,4,5,178601,19810,2022,True
+Pipe Replacement,Galveston,Gulf Coast,2291,10,5,1,202627,14208,2025,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,366,12,7,2,173848,9755,2022,True
+Service Pressure Test,Plano,DFW Metroplex,765,6,3,2,249963,74989,2023,True
+Hydrotest,Lubbock,Panhandle & South Plains,5054,8,2,4,243921,53958,2025,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,943,30,14,3,208272,36509,2021,True
+Pipe Replacement,Baytown,Gulf Coast,2959,30,3,1,232955,27974,2022,True
+Hydrotest,Galveston,Gulf Coast,1041,16,12,2,185911,37663,2022,True
+Service Replacement,Galveston,Gulf Coast,191,0.5,7,1,164028,49208,2025,True
+Pipe Replacement,Austin,South & Central Texas,2533,36,4,3,231854,45927,2021,True
+Service Pressure Test,McAllen,South & Central Texas,345,6,3,5,219433,58037,2024,True
+Pipe Replacement,Austin,South & Central Texas,2386,8,7,1,166755,41529,2022,True
+Service Pressure Test,Dallas,DFW Metroplex,382,0.5,4,2,241870,72561,2025,True
+Hydrotest,Midland,Permian Basin,1177,6,11,2,193732,40019,2024,True
+Pipe Replacement,Odessa,Permian Basin,518,10,13,5,227295,62361,2021,True
+Pipe Replacement,Midland,Permian Basin,1566,12,9,2,236566,15278,2023,True
+Hydrotest,Baytown,Gulf Coast,4632,20,6,1,245151,28890,2023,True
+Pipe Replacement,Galveston,Gulf Coast,2710,12,10,2,192879,4716,2021,True
+Pipe Installation,Corpus Christi,South & Central Texas,1095,12,4,1,169336,38214,2023,True
+Hydrotest,Amarillo,Panhandle & South Plains,1177,6,11,2,205659,42483,2024,True
+Hydrotest,Sugar Land,Gulf Coast,1380,4,10,5,195345,13558,2021,True
+Service Pressure Test,Lubbock,Panhandle & South Plains,268,4,6,3,186116,28827,2024,True
+Hydrotest,Baytown,Gulf Coast,5834,12,13,4,190068,9287,2022,True
+Service Installation,Amarillo,Panhandle & South Plains,135,2,1,2,206588,61976,2025,True
+Pipe Replacement,Austin,South & Central Texas,2722,36,6,4,255085,38068,2023,True
+Service Replacement,Austin,South & Central Texas,230,6,2,3,183623,55087,2022,True
+Service Pressure Test,Lubbock,Panhandle & South Plains,387,2,6,5,209182,62755,2024,True
+Hydrotest,Baytown,Gulf Coast,2255,24,6,1,213885,64166,2025,True
+Pipe Replacement,Odessa,Permian Basin,367,20,3,4,140195,37944,2023,True
+Pipe Replacement,San Antonio,South & Central Texas,1589,8,10,5,268183,28746,2021,True
+Hydrotest,Victoria,South & Central Texas,810,20,6,4,227061,68118,2025,True
+Service Replacement,McAllen,South & Central Texas,70,0.5,2,4,199616,58219,2022,True
+Hydrotest,Dallas,DFW Metroplex,4334,16,8,5,203967,11212,2025,True
+Service Installation,Odessa,Permian Basin,117,1,3,2,174230,21806,2023,True
+Hydrotest,Tyler,East Texas,4615,8,9,2,215972,64792,2022,True
+Hydrotest,Corpus Christi,South & Central Texas,4443,4,5,3,200176,27738,2022,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,2042,8,5,3,221740,35999,2023,True
+Pipe Replacement,Tyler,East Texas,1357,24,11,4,195618,14326,2025,True
+Pipe Replacement,Plano,DFW Metroplex,2843,10,10,5,216501,64950,2023,True
+Service Installation,Midland,Permian Basin,117,1,3,2,203779,25505,2023,True
+Hydrotest,Amarillo,Panhandle & South Plains,2291,24,3,5,199469,8328,2025,True
+Abandonment,Austin,South & Central Texas,1292,8,3,1,203103,48833,2023,True
+Service Installation,Fort Worth,DFW Metroplex,257,1,4,2,163438,49031,2021,True
+Pipe Replacement,Midland,Permian Basin,1688,24,8,5,242346,34292,2024,True
+Pipe Replacement,Odessa,Permian Basin,2163,20,4,1,189766,56930,2024,True
+Pipe Replacement,Tyler,East Texas,2877,24,5,4,181258,7549,2023,True
+Service Pressure Test,Midland,Permian Basin,132,0.5,7,4,165112,49534,2025,True
+Service Replacement,Sugar Land,Gulf Coast,102,2,7,1,236239,70872,2024,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,1566,30,12,4,155755,24584,2023,True
+Pipe Replacement,Midland,Permian Basin,1357,24,11,4,150171,10998,2021,True
+Service Replacement,Sugar Land,Gulf Coast,377,0.5,1,3,222531,66759,2023,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,370,8,10,5,226440,8431,2023,True
+Pipe Replacement,Victoria,South & Central Texas,2163,20,4,1,203165,60950,2022,True
+Service Replacement,Galveston,Gulf Coast,165,4,4,4,187121,21984,2024,True
+Pipe Replacement,Houston,Gulf Coast,1234,16,8,3,253418,21378,2024,True
+Pipe Replacement,Fort Worth,DFW Metroplex,808,4,8,5,226493,42410,2023,True
+Pipe Replacement,Dallas,DFW Metroplex,485,30,6,2,225959,42223,2025,True
+Pipe Replacement,Corpus Christi,South & Central Texas,2010,6,2,3,163778,14414,2021,True
+Pipe Replacement,Baytown,Gulf Coast,599,20,3,4,173155,11419,2022,True
+Hydrotest,Arlington,DFW Metroplex,4586,10,4,3,262683,51339,2023,True
+Pipe Replacement,Houston,Gulf Coast,2485,20,14,1,145173,25005,2023,True
+Pipe Replacement,Tyler,East Texas,1946,36,9,3,207888,13111,2025,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,1136,10,8,4,193928,11730,2024,True
+Service Replacement,Houston,Gulf Coast,325,4,6,4,146310,9611,2021,True
+Hydrotest,Midland,Permian Basin,1232,20,10,5,171964,13076,2025,True
+Abandonment,Houston,Gulf Coast,529,20,13,3,240545,13671,2025,True
+Hydrotest,Amarillo,Panhandle & South Plains,2108,20,11,5,181894,12022,2022,True
+Hydrotest,San Antonio,South & Central Texas,3261,12,6,2,181397,20150,2024,True
+Service Pressure Test,Plano,DFW Metroplex,387,2,6,5,207181,62154,2024,True
+Hydrotest,Longview,East Texas,5570,36,7,3,150835,8667,2022,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,1723,16,9,1,185679,55704,2022,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,901,30,10,2,142953,25897,2021,True
+Service Pressure Test,Victoria,South & Central Texas,382,0.5,4,2,201639,60492,2024,True
+Pipe Replacement,Arlington,DFW Metroplex,897,24,8,4,225692,67708,2025,True
+Hydrotest,Odessa,Permian Basin,1026,10,13,5,178232,53470,2022,True
+Service Replacement,Lubbock,Panhandle & South Plains,151,1,1,5,240610,72183,2024,True
+Hydrotest,Amarillo,Panhandle & South Plains,3367,30,4,2,196706,20184,2024,True
+Hydrotest,Sugar Land,Gulf Coast,3231,24,13,4,200220,60066,2021,True
+Service Replacement,Midland,Permian Basin,332,6,6,3,176763,53029,2024,True
+Service Pressure Test,Corpus Christi,South & Central Texas,52,0.5,2,3,154713,46414,2021,True
+Pipe Replacement,Plano,DFW Metroplex,1028,10,10,3,247948,27020,2023,True
+Abandonment,Fort Worth,DFW Metroplex,1311,30,9,5,133922,27706,2022,True
+Abandonment,Baytown,Gulf Coast,1311,30,9,5,173212,35834,2025,True
+Service Replacement,Tyler,East Texas,129,6,7,2,160288,29697,2021,True
+Service Pressure Test,Amarillo,Panhandle & South Plains,557,0.5,7,5,198416,59525,2023,True
+Service Pressure Test,Baytown,Gulf Coast,369,2,3,4,255527,76167,2023,True
+Pipe Replacement,Midland,Permian Basin,1856,36,7,2,220333,50470,2021,True
+Pipe Replacement,Beaumont,Gulf Coast,1501,10,6,2,201454,60436,2022,True
+Pipe Replacement,San Antonio,South & Central Texas,1324,36,3,5,215364,15631,2025,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,2047,20,10,4,184684,22757,2022,True
+Hydrotest,Sugar Land,Gulf Coast,888,10,7,2,235534,34784,2024,True
+Hydrotest,McAllen,South & Central Texas,2570,10,14,3,193700,58110,2021,True
+Hydrotest,Beaumont,Gulf Coast,3512,36,11,3,145593,12649,2022,True
+Hydrotest,Laredo,South & Central Texas,4813,36,9,1,187871,20604,2023,True
+Service Replacement,McAllen,South & Central Texas,243,6,5,2,143217,42965,2023,True
+Pipe Replacement,Laredo,South & Central Texas,1304,4,10,3,226356,34873,2023,True
+Service Replacement,Dallas,DFW Metroplex,143,1,3,3,181142,13590,2021,True
+Pipe Replacement,Corpus Christi,South & Central Texas,744,8,13,2,134687,8454,2021,True
+Hydrotest,Odessa,Permian Basin,4124,36,10,4,230796,69239,2025,True
+Pipe Installation,McAllen,South & Central Texas,1374,4,2,2,215039,25369,2024,True
+Pipe Replacement,Arlington,DFW Metroplex,1660,16,5,3,193766,54113,2022,True
+Service Pressure Test,Arlington,DFW Metroplex,387,2,6,5,211198,63359,2024,True
+Pipe Replacement,Beaumont,Gulf Coast,2154,10,3,1,273034,44445,2025,True
+Hydrotest,San Antonio,South & Central Texas,5570,36,7,3,202590,11640,2021,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,2089,20,9,1,185409,39714,2024,True
+Service Replacement,McAllen,South & Central Texas,116,0.5,5,2,168430,50529,2024,True
+Service Replacement,Beaumont,Gulf Coast,273,1,6,3,181572,54472,2021,True
+Hydrotest,Arlington,DFW Metroplex,5260,8,7,4,223110,43089,2023,True
+Pipe Replacement,Midland,Permian Basin,446,30,6,5,172522,48781,2021,True
+Hydrotest,Sugar Land,Gulf Coast,1232,20,10,5,284827,21658,2022,True
+Service Replacement,Arlington,DFW Metroplex,261,0.5,2,4,218374,65512,2021,True
+Hydrotest,Fort Worth,DFW Metroplex,5330,36,13,4,204705,13459,2022,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,1589,8,10,5,152255,16320,2021,True
+Pipe Replacement,Baytown,Gulf Coast,1618,12,10,3,224066,27078,2025,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,2959,30,3,1,233007,27980,2023,True
+Service Replacement,Victoria,South & Central Texas,112,2,6,4,180058,54017,2021,True
+Service Replacement,Dallas,DFW Metroplex,165,4,4,4,164917,19376,2021,True
+Service Replacement,Plano,DFW Metroplex,322,6,6,4,156893,47068,2023,True
+Pipe Replacement,Arlington,DFW Metroplex,2473,24,12,5,227843,8240,2024,True
+Hydrotest,Galveston,Gulf Coast,1593,36,8,4,216823,24662,2024,True
+Pipe Replacement,Laredo,South & Central Texas,2284,16,3,3,265208,11454,2025,True
+Hydrotest,Baytown,Gulf Coast,4747,20,14,1,188592,56578,2023,True
+Hydrotest,Lubbock,Panhandle & South Plains,1380,4,10,5,171193,11882,2022,True
+Service Replacement,Lubbock,Panhandle & South Plains,218,2,4,2,215350,64605,2022,True
+Service Replacement,Midland,Permian Basin,397,4,4,1,200190,39514,2022,True
+Service Pressure Test,Midland,Permian Basin,424,2,3,5,203980,53128,2022,True
+Abandonment,Sugar Land,Gulf Coast,1311,30,9,5,197460,40850,2023,True
+Pipe Replacement,Plano,DFW Metroplex,1705,4,6,4,185044,15765,2024,True
+Pipe Replacement,Odessa,Permian Basin,2669,16,11,5,211602,18544,2023,True
+Pipe Replacement,Plano,DFW Metroplex,2533,36,4,3,209289,41458,2024,True
+Pipe Replacement,Sugar Land,Gulf Coast,485,16,6,2,194452,25432,2022,True
+Hydrotest,Lubbock,Panhandle & South Plains,4963,20,12,4,183557,19332,2025,True
+Pipe Replacement,San Antonio,South & Central Texas,370,8,10,5,226255,8424,2021,True
+Service Replacement,Midland,Permian Basin,112,1,6,4,220023,42776,2024,True
+Pipe Replacement,Odessa,Permian Basin,663,36,4,2,179929,18257,2022,True
+Pipe Replacement,McAllen,South & Central Texas,2049,6,3,4,162869,48861,2021,True
+Service Replacement,Austin,South & Central Texas,132,1,4,3,208796,62639,2025,True
+Pipe Replacement,Sugar Land,Gulf Coast,746,8,4,5,288708,24449,2023,True
+Hydrotest,Victoria,South & Central Texas,4632,20,6,1,175785,20715,2022,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,1946,36,9,3,183673,11584,2022,True
+Service Installation,McAllen,South & Central Texas,135,2,1,2,187077,56123,2023,True
+Pipe Replacement,Beaumont,Gulf Coast,808,4,8,5,205499,38479,2021,True
+Service Pressure Test,McAllen,South & Central Texas,362,1,4,2,220657,66197,2022,True
+Pipe Replacement,Tyler,East Texas,1877,6,13,4,240459,30343,2021,True
+Service Replacement,Plano,DFW Metroplex,132,1,4,3,184084,55225,2022,True
+Service Pressure Test,Corpus Christi,South & Central Texas,234,2,7,2,144325,43298,2022,True
+Pipe Replacement,Victoria,South & Central Texas,909,6,6,5,151559,27786,2024,True
+Service Pressure Test,Galveston,Gulf Coast,765,6,3,2,186052,55816,2022,True
+Abandonment,Sugar Land,Gulf Coast,529,20,13,3,215830,12266,2023,True
+Pipe Replacement,Sugar Land,Gulf Coast,1310,4,4,1,232403,69721,2022,True
+Service Pressure Test,Austin,South & Central Texas,405,2,2,3,221540,66462,2023,True
+Service Replacement,Tyler,East Texas,119,2,2,2,195793,58738,2023,True
+Service Replacement,Tyler,East Texas,377,0.5,1,3,154772,46432,2024,True
+Pipe Replacement,San Antonio,South & Central Texas,2729,12,9,1,218505,65552,2025,True
+Hydrotest,San Antonio,South & Central Texas,4434,4,9,4,249087,13751,2025,True
+Pipe Replacement,Victoria,South & Central Texas,2629,8,5,3,273767,36037,2021,True
+Service Replacement,McAllen,South & Central Texas,129,6,7,2,240842,44621,2024,True
+Service Replacement,Plano,DFW Metroplex,306,4,7,5,182294,29003,2025,True
+Pipe Replacement,Baytown,Gulf Coast,2829,20,5,3,213358,8201,2021,True
+Pipe Replacement,Houston,Gulf Coast,1449,36,3,1,213435,49357,2025,True
+Service Replacement,Dallas,DFW Metroplex,307,4,1,3,189006,40918,2021,True
+Service Pressure Test,Corpus Christi,South & Central Texas,488,0.5,4,3,221300,49373,2021,True
+Service Replacement,Houston,Gulf Coast,210,4,6,2,144544,31593,2021,True
+Pipe Replacement,Amarillo,Panhandle & South Plains,1485,10,11,2,182131,6981,2024,True
+Pipe Replacement,Midland,Permian Basin,2275,30,2,3,275302,24263,2022,True
+Abandonment,Fort Worth,DFW Metroplex,1986,12,10,2,233275,31446,2023,True
+Pipe Replacement,Lubbock,Panhandle & South Plains,2632,30,7,3,224436,14753,2023,True
+Service Replacement,Sugar Land,Gulf Coast,112,2,6,4,161109,48333,2024,True
+Pipe Replacement,Sugar Land,Gulf Coast,1136,10,8,4,230074,13916,2021,True
+Pipe Replacement,Fort Worth,DFW Metroplex,2160,16,3,3,200032,19514,2023,True
+Pipe Replacement,Houston,Gulf Coast,909,6,6,5,180103,33019,2023,True
+Pipe Replacement,Houston,Gulf Coast,2790,36,13,2,185603,30480,2022,True
+Pipe Replacement,Arlington,DFW Metroplex,2010,6,2,3,214803,18905,2021,True
+Abandonment,Fort Worth,DFW Metroplex,1986,12,10,2,203506,27433,2021,True
+Service Replacement,Dallas,DFW Metroplex,100,0.5,5,2,233257,69977,2024,True
+Service Replacement,Galveston,Gulf Coast,129,2,6,3,214752,49161,2022,True
+Pipe Replacement,Beaumont,Gulf Coast,840,12,10,5,203998,18755,2024,True
+Pipe Replacement,Beaumont,Gulf Coast,2047,20,10,4,262371,32329,2021,True
+Pipe Replacement,Odessa,Permian Basin,599,20,3,4,215792,14230,2025,True

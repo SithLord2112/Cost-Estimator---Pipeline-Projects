@@ -1,7 +1,7 @@
 """
 train/train.py — M5
 ====================
-Trains the M5 Linear Regression model on LA Basin pipeline project data.
+Trains the M5 Linear Regression model on Texas pipeline project data.
 
 Inflation adjustment:
   Actuals are normalized to BASE_YEAR dollars using the BLS PPI for
@@ -307,10 +307,10 @@ pipeline = Pipeline([
 
 # Smoke tests
 smoke_tests = [
-    ("Pipe Replacement",    "Beverly Hills", "West District",  8, 1360, 7),
-    ("Pipe Replacement",    "Glendale",      "North District", 8, 1360, 7),
-    ("Pipe Replacement",    "Compton",       "South District", 8, 1360, 7),
-    ("Service Replacement", "Lynwood",       "South District", 2,  200, 2),
+    ("Pipe Replacement",    "Houston",       "Gulf Coast",     8, 1360, 7),
+    ("Pipe Replacement",    "Dallas",        "DFW Metroplex",  8, 1360, 7),
+    ("Pipe Replacement",    "Midland",       "Permian Basin",  8, 1360, 7),
+    ("Service Replacement", "San Antonio",   "South & Central Texas", 2, 200, 2),
 ]
 
 print(f"\n  {'City':<20} {'Project Type':<25} {'Cost':>10}")
@@ -335,7 +335,7 @@ joblib.dump(pipeline, pipeline_path)
 print(f"  ✓ Pipeline saved  → {pipeline_path}")
 
 metadata = {
-    "model": "M5 Linear Regression — LA Basin Dataset",
+    "model": "M5 Linear Regression — Texas Dataset",
     "pipeline_steps": ["M5Transformer", "LinearRegression"],
     "inflation_adjustment": {
         "base_year":   BASE_YEAR,

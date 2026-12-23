@@ -1,0 +1,67 @@
+{
+  "columns": [
+    "Project Type",
+    "City",
+    "District",
+    "Pipe length - Ft.",
+    "Pipe Diameter (inches)",
+    "No. Of Digs",
+    "No. Of Valves",
+    "Actuals",
+    "Contingency - MGMT Reserve",
+    "Year_Awarded"
+  ],
+  "project_types": [
+    "Abandonment",
+    "Hydrotest",
+    "Pipe Installation",
+    "Pipe Replacement",
+    "Service Installation",
+    "Service Pressure Test",
+    "Service Replacement"
+  ],
+  "regions": {
+    "DFW Metroplex": [
+      "Arlington",
+      "Dallas",
+      "Fort Worth",
+      "Plano"
+    ],
+    "East Texas": [
+      "Longview",
+      "Tyler"
+    ],
+    "Gulf Coast": [
+      "Baytown",
+      "Beaumont",
+      "Galveston",
+      "Houston",
+      "Sugar Land"
+    ],
+    "Panhandle & South Plains": [
+      "Amarillo",
+      "Lubbock"
+    ],
+    "Permian Basin": [
+      "Midland",
+      "Odessa"
+    ],
+    "South & Central Texas": [
+      "Austin",
+      "Corpus Christi",
+      "Laredo",
+      "McAllen",
+      "San Antonio",
+      "Victoria"
+    ]
+  },
+  "targets_per_region": {
+    "Permian Basin": "60-80",
+    "Panhandle & South Plains": "40-50",
+    "DFW Metroplex": "80-100",
+    "South & Central Texas": "80-100",
+    "Gulf Coast": "100-120",
+    "East Texas": "30-40"
+  },
+  "notes": "Fill one row per completed project. Actuals and Contingency in USD; Year_Awarded 4-digit year."
+}

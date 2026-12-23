@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en"> 
 <head>
   <meta charset="UTF-8" />
@@ -15,15 +15,15 @@
     <div class="hdr-logo"><span class="logo-e">E</span><span class="logo-sep"></span><span class="logo-2">2</span></div>
     <div>
       <div class="hdr-title">PIPELINE COST ESTIMATOR</div>
-      <div class="hdr-sub">Project Cost + Contingency Reserve · LA Basin</div>
+      <div class="hdr-sub" id="hdr-sub">Project Cost + Contingency Reserve · Texas</div>
     </div>
     <div class="hdr-sep"></div>
     <span class="hdr-pill">Linear Regression</span>
-    <span class="hdr-pill">418 Training Records</span>
+    <span class="hdr-pill" id="hdr-pill2">2,493 Dataset Records</span>
     <div class="hdr-right">
-      <div class="hdr-stat"><div class="sv">$24K – $1.03M</div><div class="sl">Cost Range</div></div>
-      <div class="hdr-stat"><div class="sv">MAE $44K</div><div class="sl">Model Error</div></div>
-      <div class="hdr-stat"><div class="sv">CV R² 0.899</div><div class="sl">Accuracy</div></div>
+      <div class="hdr-stat"><div class="sv" id="hdr-s1">$133K – $318K</div><div class="sl">Cost Range</div></div>
+      <div class="hdr-stat"><div class="sv" id="hdr-s2">MAE $31K</div><div class="sl">Model Error</div></div>
+      <div class="hdr-stat"><div class="sv" id="hdr-s3">CV R² 0.819</div><div class="sl">Accuracy</div></div>
     </div>
   </header>
 
@@ -32,47 +32,75 @@
     <!-- ── LEFT PANEL ──────────────────────────────────────────────────────── -->
     <div class="lpanel">
 
-      <div class="lsec">
-        <div class="lsec-hdr">01 · Location</div>
+      <fieldset class="mode-switch">
+        <legend class="sr-only">Estimate mode</legend>
+        <input type="radio" name="mode" id="mode-dist" value="distribution" checked />
+        <label for="mode-dist">Distribution</label>
+        <input type="radio" name="mode" id="mode-inter" value="interstate" />
+        <label for="mode-inter">Interstate</label>
+      </fieldset>
+
+      <div class="lsec mode-interstate">
+        <div class="lsec-hdr">01 · Region</div>
         <div class="fld">
-          <label for="i-city">City</label>
-          <select id="i-city" onchange="updateDistrict()">
-            <optgroup label="West District — highest cost corridor">
-              <option value="Beverly Hills">Beverly Hills</option>
-              <option value="Culver City">Culver City</option>
-              <option value="Santa Monica">Santa Monica</option>
-              <option value="West Hollywood">West Hollywood</option>
-            </optgroup>
-            <optgroup label="North District">
-              <option value="Burbank">Burbank</option>
-              <option value="Glendale" selected>Glendale</option>
-              <option value="Pasadena">Pasadena</option>
-            </optgroup>
-            <optgroup label="South District">
-              <option value="Compton">Compton</option>
-              <option value="Hawthorne">Hawthorne</option>
-              <option value="Inglewood">Inglewood</option>
-              <option value="Long Beach">Long Beach</option>
-              <option value="Lynwood">Lynwood</option>
-              <option value="Torrance">Torrance</option>
-            </optgroup>
-            <optgroup label="East District">
-              <option value="Alhambra">Alhambra</option>
-              <option value="Bell Gardens">Bell Gardens</option>
-              <option value="Downey">Downey</option>
-              <option value="El Monte">El Monte</option>
-              <option value="Norwalk">Norwalk</option>
-              <option value="Paramount">Paramount</option>
-            </optgroup>
+          <label for="x-region">Pipeline Region</label>
+          <select id="x-region">
+            <option value="Northeast">Northeast</option>
+            <option value="Southeast">Southeast</option>
+            <option value="Central">Central</option>
+            <option value="Midwest">Midwest</option>
+            <option value="Southwest" selected>Southwest (includes Texas)</option>
+            <option value="West">West</option>
           </select>
-        </div>
-        <div class="fld">
-          <label>District <span style="opacity:.5;font-size:9px">(auto-assigned)</span></label>
-          <div id="district-display" class="district-badge">North District</div>
+          <div class="hint">Source data has no state field; Texas falls within Southwest.</div>
         </div>
       </div>
 
-      <div class="lsec">
+      <div class="lsec mode-interstate">
+        <div class="lsec-hdr">02 · Pipe Dimensions</div>
+        <div class="fld">
+          <label for="x-miles">Pipeline Length (miles)</label>
+          <input type="number" id="x-miles" min="0.1" max="1000" step="0.1" value="25" />
+          <div class="hint">Training range 0.05 – 887 mi · Median 34 mi</div>
+        </div>
+        <div class="fld">
+          <label for="x-diam">Pipe Diameter</label>
+          <select id="x-diam">
+            <option value="6">6 inches</option>
+            <option value="8">8 inches</option>
+            <option value="12">12 inches</option>
+            <option value="16">16 inches</option>
+            <option value="20">20 inches</option>
+            <option value="24" selected>24 inches</option>
+            <option value="30">30 inches</option>
+            <option value="36">36 inches</option>
+            <option value="42">42 inches</option>
+            <option value="48">48 inches</option>
+          </select>
+          <div class="hint">Training range 6 – 53 in · Median 27 in</div>
+        </div>
+      </div>
+
+      <div class="lsec mode-distribution">
+        <div class="lsec-hdr">01 · Location</div>
+        <div class="fld">
+          <label for="i-district">District</label>
+          <select id="i-district" onchange="updateCities()">
+            <option value="Permian Basin">Permian Basin</option>
+            <option value="Panhandle &amp; South Plains">Panhandle &amp; South Plains</option>
+            <option value="DFW Metroplex" selected>DFW Metroplex</option>
+            <option value="South &amp; Central Texas">South &amp; Central Texas</option>
+            <option value="Gulf Coast">Gulf Coast</option>
+            <option value="East Texas">East Texas</option>
+          </select>
+        </div>
+        <div class="fld">
+          <label for="i-city">City</label>
+          <select id="i-city"></select>
+        </div>
+      </div>
+
+      <div class="lsec mode-distribution">
         <div class="lsec-hdr">02 · Project Type</div>
         <div class="fld">
           <label for="i-type">Work Classification</label>
@@ -90,7 +118,7 @@
         </div>
       </div>
 
-      <div class="lsec">
+      <div class="lsec mode-distribution">
         <div class="lsec-hdr">03 · Pipe Dimensions</div>
         <div class="fld">
           <label for="i-len">Pipe Length</label>
@@ -118,7 +146,7 @@
         </div>
       </div>
 
-      <div class="lsec">
+      <div class="lsec mode-distribution">
         <div class="lsec-hdr">04 · Site Conditions</div>
         <div class="fld">
           <label for="i-digs">No. of Digs</label>
@@ -129,7 +157,7 @@
       </div>
 
       <div class="lsec cont-section">
-        <div class="lsec-hdr">05 · Contingency Reserve</div>
+        <div class="lsec-hdr"><span id="cont-num">05</span>&nbsp;· Contingency Reserve</div>
         <div class="fld">
           <label for="i-cont">Contingency Rate</label>
           <div class="sldr-row"><span class="sldr-unit">% of project cost</span><span class="sldr-val" id="lbl-cont">10%</span></div>
@@ -142,7 +170,7 @@
         </div>
       </div>
 
-      <div class="lsec">
+      <div class="lsec mode-distribution">
         <div class="lsec-hdr">06 · Cost Escalation</div>
         <div class="fld">
           <label for="i-year">Construction Year</label>
@@ -219,31 +247,32 @@
       <!-- PERFORMANCE TAB -->
       <div class="pane" id="pane-performance">
         <div class="perf-intro">
-          Linear regression model trained on 418 historical pipeline projects across 19 LA Basin cities.
-          It learned how pipe size, length, work type, digs, and city location jointly drive project cost.
-          Location is the strongest single signal — a West District job costs significantly more than the same scope in an East District city.
+          Linear regression refit on the 2,493-record Texas dataset (440 synthetic placeholders + 2,053 TxDOT bid items; 1 malformed TxDOT row excluded). <strong>Read the accuracy figures with care:</strong>
+          the synthetic placeholders were generated from the earlier provisional model, so fitting them is circular, and the TxDOT rows are mostly storm-sewer and culvert pipe items, not gas projects.
+          TxDOT rows are fitted with their own slopes so they do not influence gas-project estimates; estimates are therefore driven by the 440 synthetic rows.
+          The pooled R² and CV R² below mostly reflect TxDOT rows and are not a measure of gas-project accuracy. The synthetic-only metrics are the relevant ones.
         </div>
 
-        <div class="sec-hdr">Test Set Performance — 86 Held-Out Projects</div>
+        <div class="sec-hdr">Test Set Performance — 499 Held-Out Records (88 synthetic, 411 TxDOT)</div>
         <div class="metrics-grid">
-          <div class="mbox"><div class="ml">R² (log)</div><div class="mv">0.888</div><div class="ms">Variance explained</div></div>
-          <div class="mbox"><div class="ml">MAE</div><div class="mv">$44K</div><div class="ms">Mean absolute error</div></div>
-          <div class="mbox warn"><div class="ml">MAPE</div><div class="mv">19.0%</div><div class="ms">Mean abs. pct. error</div></div>
-          <div class="mbox"><div class="ml">RMSE</div><div class="mv">$64K</div><div class="ms">Root mean sq. error</div></div>
-          <div class="mbox"><div class="ml">Features</div><div class="mv">24</div><div class="ms">Lasso selected / 37</div></div>
-          <div class="mbox"><div class="ml">CV R²</div><div class="mv">0.899</div><div class="ms">5-fold mean ±0.015</div></div>
+          <div class="mbox"><div class="ml">R² (log), pooled</div><div class="mv">0.860</div><div class="ms">Driven by TxDOT rows</div></div>
+          <div class="mbox warn"><div class="ml">R² (log), synthetic</div><div class="mv">−0.14</div><div class="ms">Little signal left to fit</div></div>
+          <div class="mbox"><div class="ml">MAE, synthetic</div><div class="mv">$31K</div><div class="ms">Mean absolute error</div></div>
+          <div class="mbox warn"><div class="ml">MAPE, synthetic</div><div class="mv">14.7%</div><div class="ms">Mean abs. pct. error</div></div>
+          <div class="mbox"><div class="ml">Features</div><div class="mv">34</div><div class="ms">Ridge, all used</div></div>
+          <div class="mbox"><div class="ml">CV R² (pooled)</div><div class="mv">0.819</div><div class="ms">5-fold mean ±0.028</div></div>
         </div>
 
         <div class="sec-hdr">Cross-Validation — 5 Splits</div>
         <div class="cv-grid">
-          <div class="cv-box"><div class="cl">Split 1</div><div class="cvv">0.883</div></div>
-          <div class="cv-box"><div class="cl">Split 2</div><div class="cvv">0.928</div></div>
-          <div class="cv-box"><div class="cl">Split 3</div><div class="cvv">0.896</div></div>
-          <div class="cv-box"><div class="cl">Split 4</div><div class="cvv">0.900</div></div>
-          <div class="cv-box"><div class="cl">Split 5</div><div class="cvv">0.889</div></div>
+          <div class="cv-box"><div class="cl">Split 1</div><div class="cvv">0.803</div></div>
+          <div class="cv-box"><div class="cl">Split 2</div><div class="cvv">0.800</div></div>
+          <div class="cv-box"><div class="cl">Split 3</div><div class="cvv">0.808</div></div>
+          <div class="cv-box"><div class="cl">Split 4</div><div class="cvv">0.874</div></div>
+          <div class="cv-box"><div class="cl">Split 5</div><div class="cvv">0.812</div></div>
         </div>
         <p style="font-family:var(--mono);font-size:10px;color:var(--text2);margin-bottom:20px;line-height:1.6">
-          Mean <strong style="color:var(--text)">0.899 ± 0.015</strong> — tightest spread of all 5 model iterations.
+          Mean <strong style="color:var(--text)">0.819 ± 0.028</strong> — pooled across synthetic and TxDOT rows.
         </p>
 
         <div class="sec-hdr">Model Health</div>
@@ -258,31 +287,17 @@
       </div>
 
       <div class="pane" id="pane-data">
-        <div class="sec-hdr">Source Dataset — 418 LA Basin Pipeline Projects</div>
+        <div class="sec-hdr">Texas Dataset — Synthetic Placeholder Projects and TxDOT Pipe Bid Items</div>
         <div class="data-ctrl">
           <input  class="ctrl-in"  id="dt-search" type="text"  placeholder="Search…" />
           <select class="ctrl-sel" id="dt-type">
             <option value="">All Project Types</option>
-            <option>Pipe Replacement</option>
-            <option>Hydrotest</option>
-            <option>Service Replacement</option>
-            <option>Abandonment</option>
-            <option>Service Installation</option>
-            <option>Pipe Installation</option>
-            <option>Service Pressure Test</option>
           </select>
           <select class="ctrl-sel" id="dt-city">
-            <option value="">All Cities</option>
-            <option>Alhambra</option><option>Bell Gardens</option>
-            <option>Beverly Hills</option><option>Burbank</option>
-            <option>Compton</option><option>Culver City</option>
-            <option>Downey</option><option>El Monte</option>
-            <option>Glendale</option><option>Hawthorne</option>
-            <option>Inglewood</option><option>Long Beach</option>
-            <option>Lynwood</option><option>Norwalk</option>
-            <option>Paramount</option><option>Pasadena</option>
-            <option>Santa Monica</option><option>Torrance</option>
-            <option>West Hollywood</option>
+            <option value="">All Cities / Counties</option>
+          </select>
+          <select class="ctrl-sel" id="dt-source">
+            <option value="">All Sources</option>
           </select>
           <span class="data-count" id="dt-cnt"></span>
         </div>
@@ -297,7 +312,7 @@
               <th data-col="Pipe Diameter (inches)">Diam (in)</th>
               <th data-col="No. Of Digs">Digs</th>
               <th data-col="Actuals">Actuals ($)</th>
-              
+              <th data-col="Source">Source</th>
             </tr></thead>
             <tbody id="dt-body"></tbody>
           </table>
@@ -321,11 +336,12 @@
   </div>
   -->
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+  <script src="/js/vendor/xlsx.full.min.js"></script>
   <script src="/js/data.js"></script>
   <script src="/js/ui.js"></script>
   <script src="/js/api.js"></script>
   <script src="/js/export.js"></script>
-  <script src="/js/main.js"></script>
+  <script src="/js/interstate.js"></script>
+<script src="/js/main.js"></script>
 </body>
 </html>

@@ -11,3 +11,12 @@ api/shared/model/model_metadata.json
 # Local dev
 .env
 local.settings.json
+
+build/
+dist/
+
+# Local-only: third-party RFP documents, tool state, large re-downloadable sources
+data/PGI-RFP-RG092619/
+.impeccable/
+data/texas/sources/twdb_UCM.xlsb
+data/texas/sources/twdb_UCM_UserGuide.pdf

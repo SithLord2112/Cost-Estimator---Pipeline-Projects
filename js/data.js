@@ -21,9 +21,22 @@ let dtPage     = 1;
 const PAGE_SIZE = 20;
 
 function initDataTable() {
+  const citySel = document.getElementById('dt-city');
+  if (citySel.options.length <= 1) {
+    [...new Set(DATASET.map(r => r['City']))].sort().forEach(c => citySel.add(new Option(c, c)));
+  }
+  const typeSel = document.getElementById('dt-type');
+  if (typeSel.options.length <= 1) {
+    [...new Set(DATASET.map(r => r['Project Type']))].sort().forEach(t => typeSel.add(new Option(t, t)));
+  }
+  const srcSel = document.getElementById('dt-source');
+  if (srcSel.options.length <= 1) {
+    [...new Set(DATASET.map(r => r['Source']))].sort().forEach(s => srcSel.add(new Option(s, s)));
+  }
   dtFiltered = [...DATASET];
   dtRender();
 
+  srcSel.addEventListener('change', dtFilter);
   document.getElementById('dt-search').addEventListener('input',  dtFilter);
   document.getElementById('dt-type').addEventListener('change',   dtFilter);
   document.getElementById('dt-city').addEventListener('change',   dtFilter);
@@ -42,7 +55,8 @@ function dtFilter() {
     const okQ    = !q    || Object.values(r).some(v => String(v).toLowerCase().includes(q));
     const okType = !type || r['Project Type'] === type;
     const okCity = !city || r['City'] === city;
-    return okQ && okType && okCity;
+    const okSrc = !document.getElementById('dt-source').value || r['Source'] === document.getElementById('dt-source').value;
+    return okQ && okType && okCity && okSrc;
   });
   dtPage = 1;
   dtRender();
@@ -66,7 +80,7 @@ function dtRender() {
     'Pipe Diameter (inches)': 'Pipe Diameter (inches)',
     'No. Of Digs':            'No. Of Digs',
     'Actuals':                'Actuals',
-    'Contingency':            'Contingency - MGMT Reserve',
+    'Source':                 'Source',
   };
   const realCol  = COL[dtSortCol] || dtSortCol;
   const sorted   = [...dtFiltered].sort((a, b) => {
@@ -90,6 +104,7 @@ function dtRender() {
       <td>${r['No. Of Digs']}</td>
       <td class="tc-cost">$${Math.round(r['Actuals']).toLocaleString()}</td>
       
+      <td>${r['Source']}</td>
     </tr>`).join('');
 
   let pHtml = `<button class="pg-b" onclick="dtGo(${dtPage-1})" ${dtPage<=1?'disabled':''}>‹</button>`;

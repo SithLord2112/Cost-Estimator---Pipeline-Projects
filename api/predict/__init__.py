@@ -73,8 +73,8 @@ def main(req: func.HttpRequest) -> func.HttpResponse:
             construction_quarter = int(construction_quarter),
         )
     except RuntimeError as e:
-        logging.error(f"Model not loaded: {e}")
-        return _error(503, "Model not available. Ensure pipeline.joblib is deployed.")
+        logging.error(f"Estimate failed: {e}")
+        return _error(503, "Estimate unavailable.")
     except Exception as e:
         logging.exception("Prediction failed")
         return _error(500, f"Prediction failed: {str(e)}")

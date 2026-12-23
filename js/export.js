@@ -40,11 +40,11 @@ function exportToExcel() {
     ['High Estimate +100% ($)',fmtN(data.aace_range.high)],
     [],
     ['MODEL PERFORMANCE (M5)'],
-    ['Test R² (log)',          0.888],
-    ['Test MAE ($)',           43579],
-    ['Test MAPE (%)',          19.0],
-    ['CV R² (5-fold)',         '0.899 ± 0.015'],
-    ['Training Records',       429],
+    ['Test R² (log), synthetic only', -0.14],
+    ['Test MAE ($), synthetic only', 30748],
+    ['Test MAPE (%), synthetic only', 14.7],
+    ['CV R² (5-fold, pooled)',         '0.819 ± 0.028'],
+    ['Dataset Records',        2493],
   ];
 
   const ws1 = XLSX.utils.aoa_to_sheet(s1);

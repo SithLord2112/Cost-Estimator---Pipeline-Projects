@@ -1,0 +1,255 @@
+Project_ID,Dataset,Region,Project_Type,Year,Capacity_MMcf_d,Length_miles,Diameter_in,MAOP_psig,Compression_hp,Est_Cost_nominal,Est_Cost_adjusted,Actual_Cost_nominal,Actual_Cost_adjusted
+1,Interstate,Southeast,Offshore,,1000.0,208.8,31.93,1370.93,25.7,294.358,430.738,,
+2,Interstate,Northeast,Onshore pipeline,,178.0,246.3,19.87,1200.0,0.0,271.1825,396.825,320.6255,441.859
+3,Interstate,Central,Onshore pipeline,,1226.3,390.1,35.7,1050.0,303.5,794.846,1197.453,893.883,1231.874
+4,Interstate,Southwest,Onshore pipeline,,345.0,85.8,36.0,712.0,11.75,87.467,127.992,,
+5,Interstate,Southwest,Onshore pipeline,,500.0,0.0,0.0,0.0,30.6,57.218,81.85,,
+6,Interstate,Southeast,Offshore,,200.0,65.0,24.0,1760.0,0.0,54.1166,77.413,66.76,92.003
+7,Interstate,Central,Onshore pipeline,,267.161,45.35,17.75,966.9,28.002,85.3975,122.16,91.233,125.73
+8,Interstate,Southwest,Onshore pipeline,,208.0,21.4,24.0,,0.0,15.426,24.51,17.3036,24.373
+9,Interstate,Central,Onshore pipeline,,255.0,880.0,,,50.5,154.0075,225.361,,
+10,Interstate,Midwest,Onshore pipeline,,506.795,96.23,23.0,981.77,64.529,353.469,517.236,249.884,323.952
+11,Interstate,Southwest,Offshore,,600.0,101.0,30.0,1746.53,0.0,128.677,188.295,115.2944,162.398
+12,Interstate,Central,Onshore pipeline,,193.0,0.0,0.0,0.0,28.232,39.933,58.435,,
+13,Interstate,Southwest,Offshore,,600.0,148.21,26.89,1480.0,0.0,187.88,274.927,176.9686,249.27
+14,Interstate,Southwest,Offshore,1998.0,461.0,37.31,30.04,1298.32,0.0,51.153,73.174,,
+15,Interstate,Central,Onshore pipeline,1998.0,1325.0,886.8,36.0,1732.68,310.0,1331.753,1905.062,,
+16,Interstate,Southeast,Offshore,1998.0,180.0,31.44,24.0,2220.0,0.0,37.188,52.381,37.477,51.648
+17,Interstate,Southwest,Onshore pipeline,1998.0,170.0,61.2,20.0,1000.0,0.0,32.22,46.09,27.7205,38.202
+18,Interstate,Southeast,Offshore,1998.0,369.0,12.68,24.0,1760.0,0.0,19.369,27.282,,
+19,Interstate,Southeast,Offshore,1998.0,600.0,94.24,31.11,1340.72,56.0,171.5,245.329,160.3996,221.049
+20,Interstate,Northeast,Onshore pipeline,1999.0,173.0,0.0,0.0,0.0,13.32,28.1434,39.641,27.918,36.193
+21,Interstate,Central,Onshore pipeline,1999.0,269.0,143.0,24.0,1480.0,7.2,80.429,113.288,77.8964,103.859
+22,Interstate,Northeast,Onshore pipeline,1999.0,360.0,107.16,29.13,1440.0,0.0,176.458,258.213,192.016,256.015
+23,Interstate,Northeast,Onshore pipeline,1999.0,360.0,204.91,24.05,1440.0,16.622,434.282,635.491,457.028,609.355
+24,Interstate,Southeast,Onshore pipeline,1999.0,314.555,0.0,0.0,0.0,49.114,37.6,52.962,36.368,47.148
+25,Interstate,Southwest,Offshore,2000.0,400.0,17.8,20.0,1440.0,0.0,14.985,19.979,,
+26,Interstate,Southwest,Onshore pipeline,2000.0,430.0,41.7,30.0,1000.0,0.0,41.076,54.767,41.267,51.493
+27,Interstate,West,Onshore pipeline,2000.0,120.0,767.84,15.91,995.64,18.356,155.339,218.803,,
+28,Interstate,Central,Onshore pipeline,2000.0,120.0,5.6,24.0,1480.0,7.17,12.101,17.045,,
+29,Interstate,Southeast,Onshore pipeline,2000.0,204.099,44.26,36.16,868.72,31.5,108.355,152.624,90.685,117.565
+30,Interstate,Central,Onshore pipeline,2000.0,544.0,34.4,36.0,1050.0,53.0,189.627,267.1,62.642,79.946
+31,Interstate,Southeast,Onshore pipeline,2000.0,272.0,204.77,25.23,1142.56,48.57,350.838,494.174,238.16,308.753
+32,Interstate,Midwest,Onshore pipeline,2000.0,194.0,3.13,41.09,854.39,23.0,37.517,52.845,,
+33,Interstate,Northeast,Onshore pipeline,2001.0,230.0,30.3,24.0,,58.3,170.808,227.738,330.666,401.9
+34,Interstate,Southeast,Onshore pipeline,2001.0,86.0,26.46,18.54,931.48,9.525,44.376,57.529,,
+35,Interstate,Northeast,Onshore pipeline,2001.0,360.0,24.0,30.0,1440.0,0.0,133.995,173.712,173.723,211.147
+36,Interstate,Northeast,Onshore pipeline,2001.0,230.5,34.8,22.76,1440.0,0.0,114.048,147.853,323.363,393.024
+37,Interstate,Northeast,Onshore pipeline,2001.0,200.0,11.92,23.72,1440.0,0.0,36.445,47.248,,
+38,Interstate,Northeast,Onshore pipeline,2001.0,130.0,30.56,41.13,1133.63,2.4,98.0895,127.164,131.632,164.25
+39,Interstate,Southeast,Onshore pipeline,2001.0,700.0,59.0,36.0,1250.0,9.0,94.344,122.308,106.044,132.321
+40,Interstate,Southeast,Onshore pipeline,2001.0,170.0,53.37,20.0,1080.45,12.54,69.39,89.958,74.653,93.152
+41,Interstate,Southeast,Onshore pipeline,2001.0,269.695,231.1,23.91,1121.47,89.765,426.8535,569.123,424.33,529.476
+42,Interstate,West,Onshore pipeline,2001.0,145.5,0.0,0.0,0.0,21.0,31.395,40.701,33.846,43.195
+43,Interstate,West,Onshore pipeline,2001.0,207.0,20.7,42.0,911.0,97.5,121.555,157.585,129.198,161.212
+44,Interstate,Northeast,Onshore pipeline,2001.0,80.0,0.0,0.0,0.0,16.622,11.664,15.121,11.96,15.264
+45,Interstate,Midwest,Onshore pipeline,2001.0,380.0,28.5,36.0,800.0,8.9,79.136,105.512,83.928,104.725
+46,Interstate,West,Onshore pipeline,2001.0,150.0,0.0,0.0,0.0,116.5,92.9,120.436,70.208,91.018
+47,Interstate,West,Onshore pipeline,2001.0,393.15,6.67,23.08,1136.17,0.0,7.662,9.933,,
+48,Interstate,Central,Onshore pipeline,2001.0,272.0,75.6,24.0,1400.0,12.04,80.851,107.799,79.648,101.649
+49,Interstate,Central,Onshore pipeline,2001.0,675.0,155.0,36.0,1480.0,7.17,159.576,212.762,,
+50,Interstate,Central,Onshore pipeline,2001.0,133.0,53.2,24.0,1440.0,6.675,58.18,75.425,,
+51,Interstate,Central,Onshore pipeline,2001.0,324.0,0.0,0.0,0.0,54.8,58.454,75.78,47.704,60.881
+52,Interstate,West,Onshore pipeline,2001.0,230.0,785.0,30.0,,0.0,153.145,204.188,189.101,235.959
+53,Interstate,West,Onshore pipeline,2001.0,135.0,0.0,0.0,0.0,53.9,81.316,105.419,77.913,101.007
+54,Interstate,Southeast,Onshore pipeline,2001.0,236.383,38.03,43.48,800.0,41.225,134.674,179.561,116.602,145.495
+55,Interstate,Southwest,Onshore pipeline,2001.0,85.0,69.0,23.3,1100.0,18.05,56.2925,75.055,52.627,67.164
+56,Interstate,Southeast,Onshore pipeline,2001.0,335.8,72.93,29.13,1187.66,53.79,147.335,196.442,144.954,180.873
+57,Interstate,Midwest,Onshore pipeline,2001.0,750.0,148.8,34.86,1000.0,25.08,237.81,317.072,277.199,345.887
+58,Interstate,Northeast,Onshore pipeline,2001.0,500.0,34.1,28.86,1357.65,14.55,84.07,112.09,87.108,111.17
+59,Interstate,Southeast,Offshore,2001.0,1130.0,744.0,32.95,1892.88,120.0,1653.934,2205.188,1438.54,1795.001
+60,Interstate,Southwest,Onshore pipeline,2002.0,320.0,16.86,27.3,1000.0,9.74,39.794,50.786,34.9996,42.539
+61,Interstate,Northeast,Onshore pipeline,2002.0,270.0,8.6,24.0,,0.0,15.0594,19.219,42.221,51.317
+62,Interstate,Southeast,Onshore pipeline,2002.0,510.0,210.25,23.28,1073.17,64.155,289.07,374.753,353.346,378.145
+63,Interstate,Northeast,Onshore pipeline,2002.0,85.0,0.0,0.0,0.0,10.0,24.637,31.443,29.561,31.636
+64,Interstate,West,Onshore pipeline,2002.0,191.0,91.1,27.04,850.0,24.924,154.296,200.031,137.179,166.731
+65,Interstate,Northeast,Onshore pipeline,2002.0,285.0,50.4,24.0,900.0,0.0,149.62,193.969,,
+66,Interstate,Northeast,Onshore pipeline,2002.0,285.0,0.0,0.0,0.0,10.31,32.32,41.9,,
+67,Interstate,Southeast,Onshore pipeline,2002.0,359.891,123.32,32.26,,70.38,245.452,313.254,258.499,314.186
+68,Interstate,Southeast,Onshore pipeline,2002.0,190.0,18.14,20.0,1216.74,0.0,37.19,47.463,30.091,36.573
+69,Interstate,West,Onshore pipeline,2002.0,885.626,717.5,36.66,1200.0,163.7,1260.325,1633.896,1193.175,1488.836
+70,Interstate,Northeast,Onshore pipeline,2002.0,130.0,0.0,0.0,0.0,4.735,10.3,13.145,7.375,9.202
+71,Interstate,West,Onshore pipeline,2002.0,276.625,27.79,36.0,,107.93,239.812,306.056,231.237,281.051
+72,Interstate,Midwest,Onshore pipeline,2002.0,250.0,9.6,24.0,,0.0,15.08,19.246,17.732,22.126
+73,Interstate,Northeast,Onshore pipeline,2002.0,70.0,0.0,0.0,0.0,10.0,16.484,21.037,,
+74,Interstate,Northeast,Onshore pipeline,2002.0,165.0,23.8,21.53,1076.47,12.0,40.715,52.783,,
+75,Interstate,West,Onshore pipeline,2002.0,161.5,48.9,20.0,960.0,4.7,75.166,97.446,93.375,116.513
+76,Interstate,West,Onshore pipeline,2002.0,282.0,31.6,24.0,1200.0,0.0,28.965,37.55,28.553,35.628
+77,Interstate,Southeast,Onshore pipeline,2002.0,525.896,99.9,43.8,800.0,78.525,299.959,388.869,173.175,210.481
+78,Interstate,West,Onshore pipeline,2002.0,95.912,14.2,20.0,1000.0,24.0,57.811,74.947,39.1305,48.827
+79,Interstate,Central,Onshore pipeline,2002.0,282.0,119.1,21.18,1440.0,4.45,72.139,93.522,71.673,89.433
+80,Interstate,West,Onshore pipeline,2002.0,500.0,79.8,30.86,1000.0,18.81,146.0,189.276,155.7025,194.285
+81,Interstate,Northeast,Onshore pipeline,2003.0,445.0,0.0,0.0,0.0,19.34,43.5,54.279,47.71,56.088
+82,Interstate,Southwest,Onshore pipeline,2003.0,42.0,2.4,12.0,850.0,0.0,0.531,0.663,,
+83,Interstate,Northeast,Onshore pipeline,2003.0,15.1,5.7,16.0,897.0,0.0,8.524,10.636,,
+84,Interstate,Central,Onshore pipeline,2003.0,140.0,0.0,0.0,0.0,7.56,7.307,9.118,6.3801,7.755
+85,Interstate,Northeast,Onshore pipeline,2003.0,223.0,34.64,36.0,,0.0,82.855,103.386,67.811,79.718
+86,Interstate,West,Onshore pipeline,2003.0,5.868,14.5,20.0,960.0,0.0,10.742,13.404,,
+87,Interstate,West,Onshore pipeline,2003.0,320.0,0.0,0.0,0.0,151.6,173.288,216.228,133.123,161.801
+88,Interstate,Central,Onshore pipeline,2003.0,120.0,248.9,15.99,1480.0,12.54,71.043,90.667,78.9925,96.01
+89,Interstate,Midwest,Onshore pipeline,2003.0,35.0,5.33,10.0,974.0,0.0,3.4465,4.301,,
+90,Interstate,Midwest,Onshore pipeline,2003.0,16.2,4.6,8.625,,1.0,5.834,7.446,6.724,8.39
+91,Interstate,Southeast,Onshore pipeline,2003.0,197.147,31.95,36.0,,28.0,66.125,84.391,29.53,31.603
+92,Interstate,Central,Onshore pipeline,2003.0,92.15,0.0,0.0,0.0,9.575,22.991,28.688,18.805,22.856
+93,Interstate,Southwest,LNG-related,2004.0,2700.0,119.7,48.0,1440.0,0.0,460.48,559.679,,
+94,Interstate,Southwest,Onshore pipeline,2004.0,110.0,0.0,0.0,0.0,6.38,9.765,11.869,6.341,7.222
+95,Interstate,Central,Onshore pipeline,2004.0,170.0,0.0,0.0,0.0,10.31,7.8185,9.503,9.6,10.933
+96,Interstate,Southwest,LNG-related,2004.0,1500.0,22.8,30.0,1261.0,0.0,39.886,48.478,47.6755,52.792
+97,Interstate,Southwest,Onshore pipeline,2004.0,60.0,38.6,30.0,973.0,0.0,1.408,1.711,1.247,1.466
+98,Interstate,Southwest,Onshore pipeline,2004.0,375.0,72.6,36.0,1202.0,20.0,138.425,168.245,123.948,145.713
+99,Interstate,Midwest,Onshore pipeline,2004.0,143.4,8.2,20.61,,0.0,18.7085,22.739,17.8665,20.347
+100,Interstate,Midwest,Onshore pipeline,2004.0,107.217,0.0,0.0,0.0,6.0,13.519,16.431,12.484,14.218
+101,Interstate,Northeast,Onshore pipeline,2004.0,60.0,0.095,24.0,750.0,0.0,11.514,13.994,6.001,7.055
+102,Interstate,Central,Onshore pipeline,2004.0,116.0,5.26,16.0,1000.0,2.37,11.558,14.048,9.086,10.348
+103,Interstate,Southwest,Onshore pipeline,2004.0,150.0,2.5,20.0,1052.0,0.0,8.498,10.604,11.679,13.73
+104,Interstate,Central,Onshore pipeline,2004.0,118.3,0.0,0.0,0.0,2.443,4.6386,5.788,6.2631,7.363
+105,Interstate,Central,Onshore pipeline,2004.0,560.0,387.19,29.82,1523.58,30.93,331.8152,414.037,357.808,420.638
+106,Interstate,Central,Onshore pipeline,2004.0,125.0,0.0,0.0,0.0,20.12,32.499,39.5,32.499,38.206
+107,Interstate,Southeast,LNG-related,2004.0,832.0,41.8,24.0,2200.0,0.0,132.0,171.126,,
+108,Interstate,West,Onshore pipeline,2004.0,133.0,9.2,20.0,960.0,0.0,17.212,22.314,24.749,29.095
+109,Interstate,Southeast,LNG-related,2004.0,842.0,52.4,24.0,,0.0,93.069,118.778,,
+110,Interstate,Southwest,Onshore pipeline,2005.0,200.0,6.23,24.0,1440.0,0.0,21.963,25.82,52.334,55.808
+111,Interstate,Midwest,Onshore pipeline,2005.0,168.241,6.86,23.71,,22.99,48.056,56.494,50.496,55.915
+112,Interstate,Northeast,Onshore pipeline,2005.0,171.594,33.1,24.0,,0.0,62.2,73.122,70.015,74.929
+113,Interstate,Southwest,Onshore pipeline,2005.0,200.0,0.058,12.0,1080.0,0.0,2.256,2.652,2.1,2.392
+114,Interstate,Central,Onshore pipeline,2005.0,350.0,141.7,24.0,1480.0,1.65,120.2,141.307,136.415,155.357
+115,Interstate,Central,Onshore pipeline,2005.0,130.0,0.0,0.0,0.0,16.0,20.657,24.284,21.244,24.194
+116,Interstate,Midwest,Onshore pipeline,2005.0,1.785,3.2,30.0,675.0,2.5,7.735,9.093,10.476,11.931
+117,Interstate,Central,Onshore pipeline,2005.0,1500.0,327.0,38.48,1480.0,55.0,664.025,807.073,753.268,803.267
+118,Interstate,Central,Onshore pipeline,2005.0,330.0,20.8,20.0,,0.0,11.252,13.228,15.265,16.903
+119,Interstate,Northeast,Onshore pipeline,2005.0,50.0,0.05,6.0,,0.0,2.295,2.698,2.533,2.805
+120,Interstate,Southwest,LNG-related,2005.0,1000.0,26.4,26.0,1440.0,0.0,53.468,62.857,,
+121,Interstate,Northeast,LNG-related,2005.0,800.0,6.11,24.0,1440.0,0.0,36.924,44.878,,
+122,Interstate,Northeast,Onshore pipeline,2005.0,15.1,5.7,16.0,897.0,0.0,8.524,10.636,,
+123,Interstate,Southwest,LNG-related,2005.0,1500.0,35.4,42.0,,0.0,115.058,135.262,,
+124,Interstate,West,Onshore pipeline,2005.0,502.0,94.4,30.0,1080.0,0.0,73.557,86.473,72.804,80.617
+125,Interstate,Southwest,Onshore pipeline,2005.0,102.0,0.0,0.0,0.0,10.876,18.713,21.999,21.388,24.358
+126,Interstate,Southwest,Onshore pipeline,2005.0,104.6,102.14,18.68,1297.94,1.77,60.595,71.235,52.356,59.626
+127,Interstate,Southwest,Onshore pipeline,2005.0,112.9,0.0,0.0,0.0,28.265,31.88,37.478,29.862,34.009
+128,Interstate,Central,Onshore pipeline,2005.0,300.0,0.42,24.0,,4.061,16.358,19.23,15.323,16.34
+129,Interstate,Southwest,LNG-related,2005.0,2600.0,24.0,48.0,1440.0,0.0,95.19,115.696,,
+130,Interstate,Northeast,Onshore pipeline,2005.0,105.0,3.77,36.0,,0.0,12.98,15.776,14.421,16.423
+131,Interstate,Northeast,Onshore pipeline,2005.0,25.0,5.31,8.0,1440.0,0.0,7.321,8.898,12.549,14.292
+132,Interstate,Central,Onshore pipeline,2005.0,102.0,18.7,24.0,1400.0,15.6,54.614,64.204,54.669,62.26
+133,Interstate,Northeast,Onshore pipeline,2006.0,85.0,0.0,0.0,0.0,10.0,24.637,31.443,,
+134,Interstate,Northeast,Onshore pipeline,2006.0,250.0,78.1,24.0,1440.0,20.62,144.229,164.257,191.051,204.46
+135,Interstate,Northeast,Onshore pipeline,2006.0,325.0,4.8,42.0,,71.81,191.702,218.322,268.71,287.569
+136,Interstate,Northeast,Onshore pipeline,2006.0,700.0,417.0,,,15.002,704.8,992.748,,
+137,Interstate,Southeast,Onshore pipeline,2006.0,130.0,69.9,20.0,1200.0,9.0,150.371,171.251,200.862,205.019
+138,Interstate,Midwest,Onshore pipeline,2006.0,205.2,0.0,0.0,0.0,45.0,70.431,80.211,80.178,85.5
+139,Interstate,Southwest,LNG-related,2006.0,1234.43,122.0,35.8,1480.0,0.0,327.634,398.215,,
+140,Interstate,Southwest,Onshore pipeline,2006.0,1200.0,171.9,42.0,1000.0,41.24,403.497,459.526,479.755,511.599
+141,Interstate,Northeast,Onshore pipeline,2006.0,38.0,3.5,18.0,750.0,0.0,15.954,18.169,15.753,16.799
+142,Interstate,Central,Onshore pipeline,2006.0,550.0,27.1,36.0,,0.0,51.5,58.651,50.816,56.27
+143,Interstate,Central,Onshore pipeline,2006.0,24.56,2.0,17.8,877.0,0.0,9.372,10.673,15.34,16.986
+144,Interstate,Central,Onshore pipeline,2006.0,450.0,37.6,30.0,1443.19,0.0,55.076,62.724,85.94,95.163
+145,Interstate,Northeast,Onshore pipeline,2006.0,82.3,7.8,24.0,,0.0,38.088,43.377,,
+146,Interstate,Northeast,LNG-related,2006.0,900.0,10.9,30.0,,0.0,77.282,93.931,,
+147,Interstate,Southwest,LNG-related,2006.0,1683.56,73.0,36.0,1400.0,0.0,216.883,254.967,,
+148,Interstate,Northeast,Onshore pipeline,2006.0,700.0,114.25,23.63,1221.64,23.585,242.062,284.567,283.1435,303.016
+149,Interstate,Northeast,LNG-related,2006.0,800.0,47.0,36.0,,0.0,159.799,187.859,231.61,247.865
+150,Interstate,Southeast,Onshore pipeline,2006.0,500.0,177.0,24.34,,31.05,320.88,377.225,269.239,287.11
+151,Interstate,Southeast,Onshore pipeline,2006.0,160.0,32.6,36.0,1200.0,9.8,103.75,118.157,62.529,66.679
+152,Interstate,Southwest,LNG-related,2006.0,3015.72,170.5,53.04,1440.0,0.0,791.833,930.876,583.188,621.898
+153,Interstate,Northeast,Onshore pipeline,2006.0,100.0,14.34,42.0,,10.0,121.317,138.163,170.729,182.061
+154,Interstate,Northeast,Onshore pipeline,2006.0,136.3,0.0,0.0,0.0,44.85,110.829,130.29,124.0,132.231
+155,Interstate,Southeast,Onshore pipeline,2006.0,120.0,30.9,16.0,936.0,0.0,26.272,30.885,72.28,77.078
+156,Interstate,Northeast,Onshore pipeline,2006.0,235.0,32.0,20.0,,0.0,53.136,62.466,62.7,69.429
+157,Interstate,Midwest,Onshore pipeline,2007.0,537.2,110.0,27.64,,78.0,261.436,289.493,295.067,315.776
+158,Interstate,West,Onshore pipeline,2007.0,500.0,283.9,38.02,,0.0,711.816,810.658,958.486,1025.756
+159,Interstate,Southwest,Onshore pipeline,2007.0,360.0,3.79,20.0,,0.0,16.514,18.286,15.8,16.849
+160,Interstate,Central,Onshore pipeline,2007.0,330.0,0.0,0.0,0.0,24.93,32.0735,35.516,41.462,44.372
+161,Interstate,West,LNG-related,2007.0,1892.73,126.1,35.67,,0.0,290.963,331.366,,
+162,Interstate,Southwest,Onshore pipeline,2007.0,560.0,110.8,42.0,1333.0,45.08,406.277,449.879,442.732,473.805
+163,Interstate,Southwest,LNG-related,2007.0,1000.0,27.6,35.52,,0.0,62.582,73.571,,
+164,Interstate,Southeast,LNG-related,2007.0,945.0,188.7,39.64,1250.0,0.0,499.156,568.468,600.985,632.785
+165,Interstate,Southeast,Onshore pipeline,2007.0,230.0,0.0,0.0,0.0,10.0,20.069,22.856,,
+166,Interstate,Southwest,Onshore pipeline,2007.0,1140.0,269.0,38.32,1215.43,62.65,842.0,932.364,1364.484,1460.249
+167,Interstate,Southeast,Offshore,2007.0,155.0,17.74,20.0,,45.0,117.007,129.564,187.181,200.318
+168,Interstate,West,Onshore pipeline,2007.0,40.0,0.0,0.0,0.0,5.731,17.419,19.288,20.206,21.547
+169,Interstate,Midwest,Onshore pipeline,2007.0,360.0,3.1,24.0,,0.0,13.336,15.188,19.948,21.272
+170,Interstate,Southwest,LNG-related,2007.0,1000.0,28.9,30.0,1265.23,0.0,64.585,71.516,,
+171,Interstate,Southwest,Onshore pipeline,2007.0,200.0,4.43,36.0,,35.0,66.502,73.639,98.459,105.369
+172,Interstate,Southwest,LNG-related,2007.0,2092.83,135.3,41.65,1440.0,0.0,517.012,588.804,1002.776,1073.155
+173,Interstate,Southwest,Onshore pipeline,2007.0,1700.0,241.9,41.92,1200.0,110.604,766.882,873.371,923.639,984.947
+174,Interstate,Midwest,Onshore pipeline,2007.0,150.0,31.91,36.0,,32.0,170.33,193.982,209.743,224.464
+175,Interstate,Southeast,Onshore pipeline,2007.0,345.0,34.3,30.0,,0.0,129.2585,172.34,112.3384,120.223
+176,Interstate,Central,Onshore pipeline,2007.0,556.0,123.0,24.0,1480.0,20.62,143.2215,158.592,196.2365,210.009
+177,Interstate,Southwest,Onshore pipeline,2007.0,280.0,0.0,0.0,0.0,30.0,38.9,43.075,36.937,39.389
+178,Interstate,Central,Onshore pipeline,2007.0,32.1,1.68,6.0,750.0,0.0,8.083,9.205,9.824,10.476
+179,Interstate,Southwest,Onshore pipeline,2007.0,510.0,58.5,36.0,,30.45,158.948,181.019,253.334,270.149
+180,Interstate,Central,Onshore pipeline,2007.0,175.0,58.6,24.0,1400.0,1.2,107.693,119.251,106.272,113.326
+181,Interstate,Central,Onshore pipeline,2007.0,1500.0,718.0,41.87,1480.0,163.41,1609.425,1832.908,1933.839,2062.2
+182,Interstate,Southwest,Onshore pipeline,2007.0,250.0,0.0,0.0,0.0,15.93,58.183,66.262,58.635,62.527
+183,Interstate,Central,Onshore pipeline,2007.0,687.5,77.33,35.97,1457.57,45.0,202.325,230.42,196.396,209.432
+184,Interstate,Northeast,Onshore pipeline,2007.0,165.0,19.82,42.0,,0.0,73.654,83.882,87.704,93.859
+185,Interstate,Northeast,LNG-related,2007.0,800.0,16.4,24.0,1440.0,0.0,179.6755,211.226,196.5,209.543
+186,Interstate,Northeast,Onshore pipeline,2007.0,418.0,1.74,30.0,1440.0,99.006,326.8,372.179,287.1,302.291
+187,Interstate,Central,Onshore pipeline,2007.0,374.0,67.17,27.28,,0.0,129.222,147.166,144.623,154.223
+188,Interstate,West,LNG-related,2008.0,1300.0,33.93,32.96,1280.0,0.0,132.707,151.135,,
+189,Interstate,Northeast,Onshore pipeline,2008.0,142.0,17.9,42.0,921.96,0.0,154.632,164.896,227.974,240.037
+190,Interstate,Southwest,Onshore pipeline,2008.0,1565.74,502.0,38.68,1476.73,111.72,2332.526,2487.35,2301.919,2423.72
+191,Interstate,Central,Onshore pipeline,2008.0,1800.0,638.0,42.0,1480.0,235.61,3354.803,3714.841,4041.92,4255.79
+192,Interstate,Southwest,Onshore pipeline,2008.0,814.2,262.6,36.0,1198.67,10.65,820.474,908.527,1044.3,1117.593
+193,Interstate,Southwest,Onshore pipeline,2008.0,1732.0,371.0,42.0,1333.0,124.136,1470.03,1627.794,1895.78,1996.091
+194,Interstate,Central,Onshore pipeline,2008.0,899.0,164.0,24.0,,0.0,196.004,217.039,,
+195,Interstate,Northeast,Onshore pipeline,2008.0,200.0,8.4,36.0,1480.0,30.9,163.772,181.348,106.585,112.225
+196,Interstate,Southwest,Onshore pipeline,2009.0,2000.0,184.8,42.0,1368.66,71.645,1257.431,1345.682,975.3565,995.541
+197,Interstate,Central,Onshore pipeline,2009.0,150.0,15.5,30.0,,10.31,59.4,63.569,46.816,47.785
+198,Interstate,Northeast,Onshore pipeline,2009.0,455.0,62.0,33.44,1112.0,84.433,646.618,692.0,540.281,540.281
+199,Interstate,Northeast,Onshore pipeline,2009.0,208.8,3.42,16.0,800.0,0.0,12.528,13.407,10.316,10.529
+200,Interstate,Northeast,Onshore pipeline,2009.0,224.3,9.42,24.0,,0.0,34.71,37.146,,
+201,Interstate,Southwest,Onshore pipeline,2009.0,300.0,0.0,0.0,0.0,28.63,81.762,87.5,48.24,50.793
+202,Interstate,Southeast,Onshore pipeline,2009.0,308.5,22.06,42.0,,63.925,248.227,265.648,216.0,220.47
+203,Interstate,Southeast,Onshore pipeline,2009.0,375.0,88.2,36.9,,42.962,419.4,448.835,337.5625,337.563
+204,Interstate,Central,Onshore pipeline,2009.0,300.0,0.0,0.0,0.0,32.0,41.832,44.768,39.422,41.508
+205,Interstate,Central,Onshore pipeline,2009.0,300.0,0.0,0.0,0.0,38.0,78.1955,83.684,46.777,47.745
+206,Interstate,Southwest,Onshore pipeline,2009.0,600.0,0.3,36.0,1275.0,0.0,3.6,3.853,,
+207,Interstate,West,Onshore pipeline,2009.0,145.0,0.0,0.0,0.0,20.5,33.66,35.894,24.212,25.493
+208,Interstate,Southeast,Onshore pipeline,2009.0,253.5,0.45,30.0,,9.47,36.904,39.354,32.477,34.195
+209,Interstate,Southwest,Onshore pipeline,2009.0,274.0,0.0,0.0,0.0,30.0,67.9785,72.749,48.8698,51.456
+210,Interstate,Southwest,Onshore pipeline,2009.0,691.0,0.0,0.0,0.0,39.99,162.072,172.83,71.923,75.729
+211,Interstate,Central,Onshore pipeline,2009.0,582.0,27.43,24.0,1440.0,0.0,60.373,64.38,58.148,61.225
+212,Interstate,Northeast,Onshore pipeline,2009.0,140.0,2.3,14.0,433.0,0.0,35.307,37.651,31.7,33.377
+213,Interstate,Northeast,Onshore pipeline,2009.0,131.0,1.13,20.0,1000.0,0.0,8.138,8.678,10.644,11.207
+214,Interstate,Northeast,LNG-related,2009.0,1500.0,87.6,30.0,2080.0,0.0,414.999,459.537,,
+215,Interstate,Southwest,Onshore pipeline,2010.0,112.0,8.4,16.0,,0.0,38.125,40.142,26.119,26.66
+216,Interstate,Northeast,Onshore pipeline,2010.0,150.0,1.9,20.0,,4.74,19.67,20.711,23.957,23.957
+217,Interstate,Midwest,Onshore pipeline,2010.0,120.0,8.65,16.0,,0.0,18.415,19.389,18.4,18.4
+218,Interstate,Southeast,Onshore pipeline,2010.0,150.0,27.9,24.0,,0.0,135.054,142.2,107.805,107.805
+219,Interstate,West,Onshore pipeline,2010.0,266.0,28.0,36.0,1333.0,78.0,373.38,393.137,339.825,339.825
+220,Interstate,Central,Onshore pipeline,2010.0,800.0,43.3,36.0,1458.0,0.0,94.288,99.277,82.461,84.167
+221,Interstate,Southeast,Onshore pipeline,2010.0,380.0,0.0,0.0,0.0,8.18,36.323,38.245,33.142,33.828
+222,Interstate,Southeast,Onshore pipeline,2010.0,342.61,8.83,24.0,1380.0,0.0,34.129,36.524,29.31,29.31
+223,Interstate,Southeast,LNG-related,2010.0,810.0,15.54,26.0,1380.0,0.0,58.939,63.076,52.0,52.0
+224,Interstate,Central,Onshore pipeline,2010.0,285.0,2.43,20.0,1440.0,0.0,22.355,23.538,12.835,13.101
+225,Interstate,Northeast,Onshore pipeline,2010.0,350.0,128.7,30.0,1170.0,55.058,634.13,678.636,751.834,751.834
+226,Interstate,Central,Onshore pipeline,2010.0,130.0,118.6,16.0,1408.28,0.0,132.11,141.382,95.0,96.966
+227,Interstate,Central,Onshore pipeline,2010.0,477.0,302.0,30.0,1430.0,4.7,609.6,652.384,,
+228,Interstate,Southwest,Onshore pipeline,2010.0,2000.0,175.0,42.0,1328.23,118.04,1195.59,1279.501,962.02,962.02
+229,Interstate,West,Onshore pipeline,2010.0,1484.6,677.8,42.0,1440.0,157.161,3550.0,3799.152,3712.0,3712.0
+230,Interstate,Central,Onshore pipeline,2010.0,180.0,0.0,0.0,0.0,20.604,48.586,51.996,31.488,32.14
+231,Interstate,Northeast,Onshore pipeline,2010.0,250.0,0.83,20.0,800.0,0.0,17.246,18.456,39.425,39.425
+232,Interstate,Southwest,Onshore pipeline,2010.0,556.0,0.0,0.0,0.0,49.471,161.227,172.543,84.686,86.439
+233,Interstate,Northeast,LNG-related,2010.0,700.0,31.4,27.59,1198.28,15.0,379.943,405.162,,
+234,Interstate,Midwest,Onshore pipeline,2011.0,190.0,17.8,36.0,1112.0,20.72,196.998,201.075,149.142,146.989
+235,Interstate,Northeast,Onshore pipeline,2011.0,550.0,39.0,30.0,1260.0,31.66,257.245,270.857,287.718,287.718
+236,Interstate,Northeast,Onshore pipeline,2011.0,320.0,0.0,0.0,0.0,14.21,59.992,61.234,,
+237,Interstate,Northeast,Onshore pipeline,2011.0,250.0,6.77,30.0,1170.0,0.0,56.045,57.205,38.331,37.778
+238,Interstate,Southeast,Onshore pipeline,2011.0,225.0,22.6,42.0,800.0,47.78,218.749,223.276,,
+239,Interstate,Northeast,Onshore pipeline,2011.0,200.0,0.0,0.0,0.0,32.44,97.347,99.362,91.496,90.175
+240,Interstate,Northeast,Onshore pipeline,2011.0,313.56,47.01,23.3,1167.71,14.205,272.0,277.629,,
+241,Interstate,Northeast,Onshore pipeline,2011.0,142.0,2.78,36.3,,18.95,54.992,56.13,60.261,59.391
+242,Interstate,Northeast,Onshore pipeline,2011.0,484.26,107.4,26.18,1404.52,17.965,633.758,667.292,,
+243,Interstate,Northeast,Onshore pipeline,2011.0,350.0,16.36,24.0,1440.0,0.0,45.945,48.376,55.518,55.518
+244,Interstate,Central,Onshore pipeline,2011.0,160.0,24.6,24.0,1400.0,0.0,46.1,47.054,46.176,46.176
+245,Interstate,Northeast,Onshore pipeline,2011.0,325.0,0.0,0.0,0.0,32.0,76.165,80.195,73.211,73.211
+247,Interstate,Central,Onshore pipeline,2012.0,106.5,79.3,12.0,2160.0,6.0,141.437,141.437,,
+248,Interstate,Southwest,Onshore pipeline,2012.0,366.0,0.284,36.0,1440.0,0.0,4.9,4.9,,
+249,Interstate,Northeast,Onshore pipeline,2012.0,240.0,7.9,30.0,1170.0,0.0,88.79,88.79,,
+250,Interstate,Northeast,Onshore pipeline,2012.0,225.0,0.21,36.0,1200.0,12.26,43.638,44.541,50.866,50.132
+251,Interstate,Northeast,Onshore pipeline,2012.0,636.0,39.5,30.0,1170.0,22.31,376.283,384.07,,
+252,Interstate,Northeast,Onshore pipeline,2012.0,800.0,20.3,32.84,1200.0,0.0,789.494,805.832,,
+253,Interstate,Midwest,Onshore pipeline,2012.0,100.0,0.0,0.0,0.0,22.0,57.586,58.778,,
+254,Interstate,Northeast,Onshore pipeline,2012.0,150.0,4.85,24.0,1440.0,20.62,35.824,36.565,38.661,38.103
+255,Interstate,Northeast,Onshore pipeline,2012.0,246.0,2.47,24.0,,0.0,34.3,35.01,,
